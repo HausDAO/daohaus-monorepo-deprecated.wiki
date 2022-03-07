@@ -1,5 +1,3 @@
-# Projects
-
 ## Invisible Suburbs
 
 DAOhaus v3
