@@ -7,6 +7,11 @@
     - Code Review
     - Design Approval
 
+### ToDo
+
+- [ ] Create descriptions for each column
+- [ ] Create definition of done for each column
+
 ## Issues
 
 - Titles
