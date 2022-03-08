@@ -1,3 +1,7 @@
+## Figma
+
+## HackMD
+
 - [Daohaus v3 Scope](https://hackmd.io/5SC9PYvvRZ-8bIfYGqFSZw?view)
 - [Magesmiths Roadmap](https://docs.google.com/document/d/1oZypPzqHVaJecdtTpAhgYG5D9o3iZKGX7H6CRfzkSOA/edit?usp=sharing)
 - [Feb 2022 - Product Roadmap Meeting Agenda](https://hackmd.io/0LYsx1FCTSKBvFn4hWhE9A?view)
