@@ -11,4 +11,7 @@
 
 - Titles
 - User Stories
+- Links to specs
+- Links to assets
+- BDD Scenarios (Amos)
 - Tags
