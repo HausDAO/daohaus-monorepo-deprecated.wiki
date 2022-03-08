@@ -4,6 +4,8 @@ Welcome to the daohaus-monorepo wiki!
 
 - [Invisible Suburbs](https://github.com/orgs/HausDAO/projects/3/views/3)
 
+## [Docs](https://github.com/HausDAO/daohaus-monorepo/wiki/Docs)
+
 ## [Resources](https://github.com/HausDAO/daohaus-monorepo/wiki/Resources)
 
 ## [Process](https://github.com/HausDAO/daohaus-monorepo/wiki/Process)
