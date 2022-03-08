@@ -13,3 +13,5 @@ Welcome to the daohaus-monorepo wiki!
 ## [Meetings](https://github.com/HausDAO/daohaus-monorepo/wiki/Meetings)
 
 ## [Audits](https://github.com/HausDAO/daohaus-monorepo/wiki/Audits)
+
+## [Contracts](https://github.com/HausDAO/daohaus-monorepo/wiki/Contracts)
