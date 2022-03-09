@@ -1,5 +1,7 @@
 ## Figma
 
+- [Pattern Library](https://www.figma.com/file/R1a1bwODnzCHHHw0EJALAU/Pattern-Library?node-id=0%3A1)
+
 ## HackMD
 
 - [Daohaus v3 Scope](https://hackmd.io/5SC9PYvvRZ-8bIfYGqFSZw?view)
