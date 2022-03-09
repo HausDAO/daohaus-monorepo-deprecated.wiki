@@ -4,8 +4,24 @@
 - Development
 - Testing
 - Review
-    - Code Review
-    - Design Approval
+
+### Design
+
+- How do we sync up on hand off to Development?
+
+### Development
+
+- What do we need to include as documentation?
+
+### Testing
+
+- Automated
+- Manual
+
+### Review
+
+- Code Review
+- Design Approval
 
 ### ToDo
 
