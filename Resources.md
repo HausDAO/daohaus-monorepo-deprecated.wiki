@@ -12,3 +12,5 @@
 - [v3 Haus Keeping 🧹 (Thursday)](https://hackmd.io/RjXVQoJdT7iU1W-H1VaN9w?view)
 - [v3 Haus Keeping 🧹 (Friday) - March 5, 2022](https://hackmd.io/@daohaus/HkdeOhkWq)
 - [v3 Haus Keeping 🧹 (Friday) - March 5, 2022 (jp notes)](https://hackmd.io/-c0hUpnQTiym56C3UXYWvw?view)
+- [Front End Patterns](https://hackmd.io/zpgffHT8SFi6_J5EjDQvuQ)
+- [Blacksmiths v3 Working Session #1](https://hackmd.io/lJS5s5cpRBaQASaut3DDIQ?view)
