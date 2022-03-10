@@ -4,8 +4,8 @@
 - Ready
 - Design
 - Development
-- Testing
 - Review
+- Testing
 - Done
 
 ### Backlog
@@ -20,15 +20,15 @@
 
 - What do we need to include as documentation?
 
-### Testing
-
-- Automated
-- Manual
-
 ### Review
 
 - Code Review
 - Design Approval
+
+### Testing
+
+- Automated
+- Manual
 
 ### Done
 
