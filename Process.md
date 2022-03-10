@@ -1,9 +1,16 @@
 ## Workflow
 
+- Backlog
+- Ready
 - Design
 - Development
 - Testing
 - Review
+- Done
+
+### Backlog
+
+### Ready
 
 ### Design
 
@@ -22,6 +29,8 @@
 
 - Code Review
 - Design Approval
+
+### Done
 
 ### ToDo
 
