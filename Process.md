@@ -41,6 +41,8 @@
 
 ## Issues
 
+When is a draft converted to issue?
+
 - Titles
 - User Stories
 - Links to specs
