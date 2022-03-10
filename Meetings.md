@@ -6,3 +6,9 @@
 - Retro
 
 ## Notes
+
+
+
+## Todo
+
+[ ] agendas
