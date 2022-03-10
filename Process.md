@@ -1,8 +1,10 @@
 ## Workflow
 
+<img width="1263" alt="workflow-screenshot" src="https://user-images.githubusercontent.com/522182/157773449-96dc4d18-9426-4b6c-8254-144c229162a2.png">
+
 - Backlog
-- Ready
 - Design
+- Ready
 - Development
 - Review
 - Testing
@@ -10,11 +12,11 @@
 
 ### Backlog
 
-### Ready
-
 ### Design
 
 - How do we sync up on hand off to Development?
+
+### Ready
 
 ### Development
 
@@ -45,3 +47,7 @@
 - Links to assets
 - BDD Scenarios (Amos)
 - Tags
+
+## Resources
+
+- [Kanban](https://www.dropbox.com/s/846m0wp264qmid6/kanban.pdf?dl=0)
