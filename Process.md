@@ -52,8 +52,6 @@ When is a draft converted to issue?
     - `summoner-poc`
 - Tags
 
-https://github.com/HausDAO/daohaus-monorepo/issues/2
-
 ## Resources
 
 - [Kanban](https://www.dropbox.com/s/846m0wp264qmid6/kanban.pdf?dl=0)
