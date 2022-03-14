@@ -55,3 +55,4 @@ When is a draft converted to issue?
 ## Resources
 
 - [Kanban](https://www.dropbox.com/s/846m0wp264qmid6/kanban.pdf?dl=0)
+- [v3 Project Statuses](https://hackmd.io/j98Ildx4TYK_kN4Gqgmqsg) - WIP for addressing each of the items in the TODO section 
