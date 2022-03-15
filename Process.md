@@ -49,8 +49,12 @@ When is a draft converted to issue?
 - Links to assets
 - BDD Scenarios (Amos)
 - [Milestones](https://github.com/HausDAO/daohaus-monorepo/wiki/Milestones)
-    - `summoner-poc`
+    - `summoner-alpha`
 - Tags
+
+### ToDo
+
+- [ ] Add descriptions of each tag here and in the tag settings.
 
 ## Resources
 
