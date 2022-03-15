@@ -20,6 +20,10 @@ We may have a credit
 
 Request submitted on March 15, 2022. Did not get a confirmation page or email yet.
 
+Reply on March 15:
+
+"Currently our team is fully booked for the next 8+ months so I don't believe we would be in a position to meet your timeline for a manual audit. Another option we should explore is [Fuzzing](https://consensys.net/diligence/fuzzing/)."
+
 ## [Chain Security](https://chainsecurity.com/)
 
 Request submitted on March 15, 2022
