@@ -1,6 +1,13 @@
+## Overview
+
 A place to collect all the cool ideas we have for potential features, additional apps or process improvements.
 
+As we have jam sessions/work sessions throughout the week there are ideas that come up that we want to represent. If anyone wants to run with an idea, and if it's decided as something that fits into the current cycle, we can then create a Backlog item for it.
+
+Additionally, this is a way that we can document things that we want but may not have time or focus for at the current stage. The Wish List can then be used for inspiration for Hackathon projects that we sponsor or for projects for onboarding community contributors. We'll then be able to integrate bounties! 
+
 Feel free to add a bullet below and link any additional resources.
+
 
 ## Wouldn't it be cool if...
 
