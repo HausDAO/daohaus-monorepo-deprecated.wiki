@@ -28,10 +28,14 @@ Reply on March 15:
 
 Request submitted on March 15, 2022
 
-## Others
+## [Hacken](https://hacken.io/)
 
-- Hacken
-- Solidity Finance
-- Solidified
-- Trust Pilot
-- Audit Institute
+Request submitted on March 15, 2022
+
+## [Solidity Finance](https://solidity.finance/)
+
+Request submitted on March 15, 2022
+
+## [Solidified](https://solidified.io/)
+
+Request submitted on March 15, 2022
