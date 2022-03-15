@@ -1,12 +1,33 @@
-Reach out to the following organizations to get the costs and timeline for auditing the Baal.sol contract from MolochMystics
+## Description
 
-- [Quantstamp](https://quantstamp.com/) Bill and Tae have contacts
-- [ConsenSys Diligence](https://consensys.net/diligence/) We may have a credit
-- Gnosis
-- Chain Security
+We use the Moloch.sol contracts for managing a DAO treasury and governance platform. These contracts have recently been updated to v3 and we would like to have the [Baal.sol](https://github.com/HausDAO/Baal/blob/main/contracts/Baal.sol) contract from MolochMystics audited.
+
+**Lines of code**: 1430
+
+## Timeline
+
+06/01/2022
+
+## [Quantstamp](https://quantstamp.com/)
+
+Bill and Tae have contacts
+
+Request submitted on March 15, 2022
+
+## [ConsenSys Diligence](https://consensys.net/diligence/)
+
+We may have a credit
+
+Request submitted on March 15, 2022. Did not get a confirmation page or email yet.
+
+## [Chain Security](https://chainsecurity.com/)
+
+Request submitted on March 15, 2022
+
+## Others
+
 - Hacken
 - Solidity Finance
 - Solidified
 - Trust Pilot
 - Audit Institute
-
