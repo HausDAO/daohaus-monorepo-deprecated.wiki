@@ -23,3 +23,7 @@ We use a Kanban workflow to manage GitHub Issues.
 ## [Contracts](https://github.com/HausDAO/daohaus-monorepo/wiki/Contracts)
 
 ### [Audits](https://github.com/HausDAO/daohaus-monorepo/wiki/Audits)
+
+## [Wish List](https://github.com/HausDAO/daohaus-monorepo/wiki/Wish-List)
+
+A place to collect all the cool ideas we have for potential features, additional apps or process improvements.
