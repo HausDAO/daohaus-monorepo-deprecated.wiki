@@ -74,6 +74,8 @@ Prioritize issue cards in the order the we plan to work on them. Put the highest
 
 ### Keeping Track
 
+For the issues each person has committed to they should add themselves as the Assignee. Cards should not be pulled into Development until they are actively being worked on.
+
 Snapshot the planned issues along with the estimates. At the end of the iteration, compare this historic data with the velocity actually achieved.
 
 ### Checklist
