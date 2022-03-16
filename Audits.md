@@ -20,7 +20,7 @@ We may have a credit
 
 Request submitted on March 15, 2022. Did not get a confirmation page or email yet.
 
-Reply on March 15:
+**Reply on March 15**:
 
 "Currently our team is fully booked for the next 8+ months so I don't believe we would be in a position to meet your timeline for a manual audit. Another option we should explore is [Fuzzing](https://consensys.net/diligence/fuzzing/)."
 
@@ -31,6 +31,16 @@ Request submitted on March 15, 2022
 ## [Hacken](https://hacken.io/)
 
 Request submitted on March 15, 2022
+
+**Reply on March 16**:
+
+> We've checked your code.
+
+> We are performing a code review and analysis that allow to make sure that there are no Reentrancies, Ownership Takeover and tens of other vulnerabilities. Also there is a Business Logic review that the code is 100% matched with the business logic that was described in the documents like Whitepaper or Functional document, and that there is no difference between implementation and business logic.
+
+> The audit duration would be 7-9 business days and the cost would be $21,8k.
+
+> Need to note, that we have a queue of audits within 3 weeks ahead and book a slot after payment.
 
 ## [Solidity Finance](https://solidity.finance/)
 
