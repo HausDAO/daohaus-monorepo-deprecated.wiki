@@ -20,3 +20,4 @@
 - [Blacksmiths v3 Working Session #1](https://hackmd.io/lJS5s5cpRBaQASaut3DDIQ?view)
 - [v3 Project Statuses](https://hackmd.io/j98Ildx4TYK_kN4Gqgmqsg) - WIP before adding to Wiki
 - [Linear Process Overview](https://hackmd.io/fVljK-opQymCqqSrFDHbSw) - WIP of high-level Linear Process Overview
+- [Haus Components Spec](https://hackmd.io/6Ei1TcsdSb2LQeQzW0jumQ)
