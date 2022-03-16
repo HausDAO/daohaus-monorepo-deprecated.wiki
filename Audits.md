@@ -22,7 +22,7 @@ Request submitted on March 15, 2022. Did not get a confirmation page or email ye
 
 **Reply on March 15**:
 
-"Currently our team is fully booked for the next 8+ months so I don't believe we would be in a position to meet your timeline for a manual audit. Another option we should explore is [Fuzzing](https://consensys.net/diligence/fuzzing/)."
+> Currently our team is fully booked for the next 8+ months so I don't believe we would be in a position to meet your timeline for a manual audit. Another option we should explore is [Fuzzing](https://consensys.net/diligence/fuzzing/).
 
 ## [Chain Security](https://chainsecurity.com/)
 
@@ -45,6 +45,18 @@ Request submitted on March 15, 2022
 ## [Solidity Finance](https://solidity.finance/)
 
 Request submitted on March 15, 2022
+
+**Reply on March 15**:
+
+> Thank you for reaching out and expressing interest in our services. We will be happy to support you with an audit of your project!
+ 
+> We appreciate you for sharing your repository with us. We have reviewed the code and have prepared our proposal for the completion of the analysis and audit report, which is attached to this email.
+ 
+> Our audit report will point out if there are security issues discovered within the contracts, any informational / optimization-related findings, and overall analysis and comments related to the mechanisms of the project. If there are issues found within the initial audit report, you can elect to make corrections to address these findings and update your code if needed.
+ 
+> If corrections are made, our team will review your updated code, determine if these findings have been corrected, then update the report to reflect the issues that have been resolved and we will send you the final report. There is no additional charge for our team to complete the second review as long as the modifications to the contract are specific to resolving an issue/optimization based on our report.
+ 
+> Please review the proposal, and feel free to reach out if you have any questions in the meantime. We will allocate our engineers to the work as soon as you provide us with a link to the completed transaction. Please keep in mind that the timeline that was stated in this quote may change if we do not receive confirmation within 24 hours.
 
 ## [Solidified](https://solidified.io/)
 
