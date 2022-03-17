@@ -1,10 +1,9 @@
-## The Rage Machine (Rage App Lifecycle)
+# The Rage Machine (Rage App Lifecycle)
 
-- Create a `rage` tag for us across all repos
-- Rage Identified! -> Rage scoped and added to Project Board -> Identify if the Rage has subtasks
-    - Occurs at the technical speccing for the Rage
+**Process Summary**: Rage Identified! -> Rage scoped and added to Project Board -> Identify if the Rage has subtasks
+- This occurs at the technical speccing for the Rage
 
-### Leading up to a Rage
+## Leading up to a Rage
 
 - "Define" the Rage
     - Add a `rage` label as well as the app you're working on:
@@ -13,15 +12,17 @@
         - Basic Details/Overview
         - Resources Needed
             - Identify what's needed for this Rage: Subgraph? Figma mock? Contracts?
-        - What is the Purpose? / Hyptothesis Being Tested
+        - What is the Purpose? / Hypothesis Being Tested
             - Rage Report can reflect on this hypothesis and learnings along the way
         - Team
             - Certain Rages will likely be a single person, but some may have a team (such as Andy and Jord on the Summoner Rage App)
         
-### Rage is happening
-- 
+## Rage is Raging
 
-### Rage is done
+- During this stage, the Rage is underway and the team works through any issues on the Project Board that are related to the Rage
+- (TBD)
+
+## Rage is Finished
 
 1) Rage finishes
 2) Rage report shared on the Friday after 
@@ -33,7 +34,8 @@
         - Backlog -> Design -> Speccing -> etc
         - Would contain more classic user stories with features
 
-### Rages Needed:
+## Rages Needed (As of 3/17/2022)
+
 - Summon App (done -- report in progress)
 - Hub App
     - Sam for Subgraph work, Jord for frontend
