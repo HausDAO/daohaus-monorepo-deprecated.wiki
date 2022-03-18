@@ -52,10 +52,6 @@ When is a draft converted to issue?
     - `summoner-alpha`
 - Tags
 
-### ToDo
-
-- [ ] Add descriptions of each tag here and in the tag settings.
-
 ## Resources
 
 - [Kanban](https://www.dropbox.com/s/846m0wp264qmid6/kanban.pdf?dl=0)
