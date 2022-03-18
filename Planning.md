@@ -82,8 +82,9 @@ Snapshot the planned issues along with the estimates. At the end of the iteratio
 
 - [ ] Create an agenda with the team for planning meetings, possibly breaking planning into more than one session. Use the agenda in the meeting to refocus conversations when they drift.
 - [ ] Remind the team to work with the Dragons before planning meetings to prepare issues.
-- [ ] Make sure everyone has an opportunity during Planning to ask questions about the experiments.
+- [ ] Make sure everyone has an opportunity during Planning to ask questions about the Issues.
 - [ ] Encourage design discussions before estimating the work.
 - [ ] Do a task breakdown for large issues. Tasks can be added to the card along with the stories during the iteration to help coordinate work.
 - [ ] Work at a sustainable pace and do not make promises that velocity shows we are unlikely to keep. Check capacity before making the final cut of what issues should be in the plan.
 - [ ] Before the meeting breaks take note of what is planned along with the initial estimates so we have a baseline to use when calculating velocity.
+- [ ] Add `week-x` tags to Issues we commit to
