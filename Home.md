@@ -1,5 +1,7 @@
 Moloch! Moloch! Robot apartments! **invisible suburbs**! skeleton treasuries! blind capitals! demonic industries! spectral nations! invincible madhouses! granite cocks! monstrous bombs!
 
+[DAOhaus Manifesto v2.0.0](https://daohaus.mirror.xyz/0NEWxKEKAhR2lDpSaG9aTPTv0Xwo1uynTetajbvurnw)
+
 ## [Projects](https://github.com/HausDAO/daohaus-monorepo/wiki/Projects)
 
 - [Invisible Suburbs](https://github.com/orgs/HausDAO/projects/3/views/3)
