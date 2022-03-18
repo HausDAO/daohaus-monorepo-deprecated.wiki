@@ -1,0 +1,23 @@
+March 21, 2022
+
+## Agenda
+
+### v3 Overview
+
+- Introduce [WiKi](https://github.com/HausDAO/daohaus-monorepo/wiki)
+    - Why WiKi?
+- Discuss Process
+    - What problems are we trying to address?
+    - What behaviors are we attempting to encourage?
+- Introduce [Kanban](https://github.com/orgs/HausDAO/projects/3/views/3) board
+    - What are some best practices?
+- Where do we hope this can become?
+- How can we make this better?
+
+### Week 1 Planning
+
+- Align on priorities for the week
+- Present Issues in [Ready](https://github.com/orgs/HausDAO/projects/3/views/3)
+- Break down tasks and create new Issues if necessary
+- Provide rough estimates
+- Commit to Issues
