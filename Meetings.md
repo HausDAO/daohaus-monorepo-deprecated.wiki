@@ -21,9 +21,3 @@ Bi-weekly meeting where we review the previous two weeks to discuss what has bee
 ## Notes
 
 - [Planning: March 21, 2022](https://github.com/HausDAO/daohaus-monorepo/wiki/Planning:-March-21,-2022)
-
-## ToDo
-
-- [ ] Write descriptions and tl;dr for each meeting type
-- [ ] Write agendas for each meeting type
-- [ ] Create notes templates for each meeting type
