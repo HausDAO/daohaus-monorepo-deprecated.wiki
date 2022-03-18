@@ -12,6 +12,8 @@ Alignment on what to focus on this week. Understand priorities, present designs,
 
 ## Notes
 
+- [Planning: March 21, 2022](https://github.com/HausDAO/daohaus-monorepo/wiki/Planning:-March-21,-2022)
+
 ## Todo
 
 - [ ] Agendas
