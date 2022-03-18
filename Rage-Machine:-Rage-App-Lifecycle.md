@@ -5,22 +5,23 @@
 
 ## Leading up to a Rage
 
-- "Define" the Rage
-    - Add a `rage` label as well as the app you're working on:
-        - Example Labels: `rage` `hub-app`
-    - Create a template with whatever we'd want to include in the speccing for a Rage App
-        - Basic Details/Overview
-        - Resources Needed
+1) "Define" the Rage
+    - Any issue connected with the Rage will include the `rage` label:
+        - Examples: `rage` `hub-app`
+      - Add details to the Rage Template (coming soon - WIP):
+      - Basic Details/Overview
+          - Resources Needed
             - Identify what's needed for this Rage: Subgraph? Figma mock? Contracts?
-        - What is the Purpose? / Hypothesis Being Tested
+          - What is the Purpose? / Hypothesis Being Tested
             - Rage Report can reflect on this hypothesis and learnings along the way
-        - Team
+          - Team
             - Certain Rages will likely be a single person, but some may have a team (such as Andy and Jord on the Summoner Rage App)
+
+2) Team creates issue cards for the Rage and determines priority
         
-## Rage is Raging
+## Rage is Raging (WIP)
 
 - During this stage, the Rage is underway and the team works through any issues on the Project Board that are related to the Rage
-- (TBD)
 
 ## Rage is Finished
 
