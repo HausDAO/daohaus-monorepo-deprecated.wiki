@@ -6,7 +6,7 @@ Moloch! Moloch! Robot apartments! **invisible suburbs**! skeleton treasuries! bl
 
 ### [Milestones](https://github.com/HausDAO/daohaus-monorepo/wiki/Milestones)
 
-- [`summoner-poc`](https://github.com/HausDAO/daohaus-monorepo/wiki/Milestones#summoner-poc)
+- [`summoner-alpha`](https://github.com/HausDAO/daohaus-monorepo/wiki/Milestones#alpha)
 
 ## [Process](https://github.com/HausDAO/daohaus-monorepo/wiki/Process)
 
