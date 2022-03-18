@@ -10,7 +10,7 @@ Preparation for Planning
 
 ## Time
 
-Thursdays at 15:00 CDT
+Thursdays at 16:00 (EDT -04:00)
 
 ## Place
 
