@@ -1,5 +1,3 @@
-# DAOhaus Component Library Spec
-
 ## Goals: 
 
 - Components are readable
