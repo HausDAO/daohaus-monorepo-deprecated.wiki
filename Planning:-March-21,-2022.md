@@ -59,6 +59,7 @@ We are building a machine together.
 ## Todo
 
 - [ ] Break out issues for [Monorepo CI Setup](https://github.com/HausDAO/daohaus-rage/issues/8)
+- [ ] Add tag/milestone for `week-1`
 - [ ] Explore creating a component specific project board
 - [ ] Add issue for Storybook tutorial
 - [ ] Add issue for Redux tutorial
