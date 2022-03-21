@@ -3,6 +3,10 @@
 - [DAOhaus v3](https://www.figma.com/file/9lCwprCNaoAmUDmiMQpFEA/DAOhaus-v3?node-id=31%3A678)
 - [DAOhaus v3 Pattern Library](https://www.figma.com/file/R1a1bwODnzCHHHw0EJALAU/Pattern-Library?node-id=0%3A1)
 
+## Google Docs
+
+- [Magesmiths Roadmap](https://docs.google.com/document/d/1oZypPzqHVaJecdtTpAhgYG5D9o3iZKGX7H6CRfzkSOA/)
+
 ## HackMD
 
 - [v3 Project Management Process](https://hackmd.io/ECumU5-iSXW1Rdqi_10B3A)
