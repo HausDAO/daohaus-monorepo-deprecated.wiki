@@ -52,6 +52,7 @@ We are building a machine together.
 
 - You pull the work
 - Limit work in progress
+- Capture decisions in comments on Issues
 - Push to Done
 - Highlight blockers and swarm to resolve
 - Make improvements as a team
