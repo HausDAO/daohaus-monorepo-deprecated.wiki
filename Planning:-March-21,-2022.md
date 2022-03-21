@@ -22,3 +22,11 @@ March 21, 2022
 - Break down tasks and create new Issues if necessary
 - Provide rough estimates
 - Commit to Issues
+
+## Notes
+
+## Todo
+
+- [ ] Break out issues for [Monorepo CI Setup](https://github.com/HausDAO/daohaus-rage/issues/8)
+- [ ] Add issue for Storybook tutorial
+- [ ] Add issue for Redux tutorial
