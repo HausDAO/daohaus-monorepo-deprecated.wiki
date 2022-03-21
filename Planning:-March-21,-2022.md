@@ -6,7 +6,7 @@ March 21, 2022
 
 - Introduce [WiKi](https://github.com/HausDAO/daohaus-monorepo/wiki)
     - Why WiKi?
-- Discuss Process
+- Discuss [Process](https://github.com/HausDAO/daohaus-monorepo/wiki/Process)
     - What problems are we trying to address?
     - What behaviors are we attempting to encourage?
 - Introduce [Kanban](https://github.com/orgs/HausDAO/projects/3/views/3) board
