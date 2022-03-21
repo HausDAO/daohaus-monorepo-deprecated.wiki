@@ -18,6 +18,10 @@ Bi-weekly Camp 🔥 meeting where we present what has been moved to Done with th
 
 Bi-weekly meeting where we review the previous two weeks to discuss what has been working well, what needs improvement and identify one thing we would like to change.
 
+### Syncs
+
+We have not included standups in the cadence. But would like to encourage some type of daily sync. Even if it is just 10 minutes with one other person that time is extremely valuable.
+
 ## Notes
 
 - [Planning: March 21, 2022](https://github.com/HausDAO/daohaus-monorepo/wiki/Planning:-March-21,-2022)
