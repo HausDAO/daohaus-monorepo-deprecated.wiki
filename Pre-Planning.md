@@ -19,6 +19,7 @@ Thursdays at 16:00 (EDT -04:00)
 ## To Add
 
 - Verify Issue is complete
+- Review Todo from previous Planning meeting
 - [ ] What is the definition of done for a card in the Ready column?
     - Complete instructions, design assets, labels, milestones
 
