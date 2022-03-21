@@ -31,6 +31,10 @@ We're still experimenting with the process and structure, but for now I'm includ
 - [ ] Figma runthrough: design and devs
 - [ ] Rage on Storybook and Ladle to see which we like better
 
+## [Milestones](https://github.com/HausDAO/daohaus-monorepo/wiki/Milestones)
+
+- [ ] Add items from [Magesmiths Roadmap](https://docs.google.com/document/d/1oZypPzqHVaJecdtTpAhgYG5D9o3iZKGX7H6CRfzkSOA/)
+
 ## Meetings
 
 - [ ] Write descriptions and tl;dr for each meeting type
