@@ -14,6 +14,8 @@ Moloch! Moloch! Robot apartments! **invisible suburbs**! skeleton treasuries! bl
 
 We use a Kanban workflow to manage GitHub Issues.
 
+Rage v. Sage
+
 ## [Resources](https://github.com/HausDAO/daohaus-monorepo/wiki/Resources)
 
 ### [Meetings](https://github.com/HausDAO/daohaus-monorepo/wiki/Meetings)
