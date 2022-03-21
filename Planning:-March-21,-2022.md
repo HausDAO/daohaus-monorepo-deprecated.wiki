@@ -11,6 +11,7 @@ March 21, 2022
     - What behaviors are we attempting to encourage?
 - Introduce [Kanban](https://github.com/orgs/HausDAO/projects/3/views/3) board
     - What are some [best practices](https://hackmd.io/fQVvN9_dSXaMXqqo34VXOg?view)?
+- Discuss cadence of [Meetings](https://github.com/HausDAO/daohaus-monorepo/wiki/Meetings)
 - Where do we hope this can become?
 - How can we make this better?
 
