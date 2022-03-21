@@ -25,6 +25,19 @@ March 21, 2022
 
 ## Notes
 
+- Visualization
+- Prioritization
+- Communication
+- Documentation
+
+### Behaviors
+
+- You pull the work
+- Limit work in progress
+- Push to Done
+- Highlight blockers and swarm to resolve
+- Make improvements as a team
+
 ## Todo
 
 - [ ] Break out issues for [Monorepo CI Setup](https://github.com/HausDAO/daohaus-rage/issues/8)
