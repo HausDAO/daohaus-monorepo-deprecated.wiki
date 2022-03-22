@@ -48,6 +48,10 @@ Request submitted on March 15, 2022
 
 [Invoice 2587](https://www.dropbox.com/s/s1xyl1g4l4vaiw6/HausDAO_Invoice_SF-Audit.pdf?dl=0)
 
+**Reply on March 17**:
+
+> That timeline sounds more than reasonable to us, and we can likely complete the work of our analysis and report within 3-4 weeks from the time we receive your final code.
+
 **Reply on March 15**:
 
 > Thank you for reaching out and expressing interest in our services. We will be happy to support you with an audit of your project!
