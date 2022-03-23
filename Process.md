@@ -31,6 +31,7 @@
 
 - Automated
 - Manual
+- User
 
 ### Done
 
