@@ -2,6 +2,7 @@
 
 - [DAOhaus v3](https://www.figma.com/file/9lCwprCNaoAmUDmiMQpFEA/DAOhaus-v3?node-id=31%3A678)
 - [DAOhaus v3 Pattern Library](https://www.figma.com/file/R1a1bwODnzCHHHw0EJALAU/Pattern-Library?node-id=0%3A1)
+- [Developer Cheat Sheet](https://www.figma.com/file/9lCwprCNaoAmUDmiMQpFEA/DAOhaus-v3?node-id=3283%3A16073)
 
 ## Google Docs
 
