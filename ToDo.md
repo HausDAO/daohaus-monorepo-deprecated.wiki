@@ -35,7 +35,7 @@ We're still experimenting with the process and structure, but for now I'm includ
 
 - [ ] Define testing process (as a starting point)
 - [ ] Continue to adding docs to the Wiki
-- [ ] Add Rage Reports
+- [x] Add Rage Reports
 - [x] Think through possibility for the RG cohort about Solidity reviews (peer reviews) - jp
 - [ ] jp and Sam to go through the contract docs prior to audit
 
