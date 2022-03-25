@@ -31,6 +31,14 @@ We're still experimenting with the process and structure, but for now I'm includ
 - [ ] Figma runthrough: design and devs
 - [ ] Rage on Storybook and Ladle to see which we like better
 
+[Dragon's Lair: 3/24/2022](https://hackmd.io/@daohaus/S1TLRH9f9)
+
+- [ ] Define testing process (as a starting point)
+- [ ] Continue to adding docs to the Wiki
+- [ ] Add Rage Reports
+- [x] Think through possibility for the RG cohort about Solidity reviews (peer reviews) - jp
+- [ ] jp and Sam to go through the contract docs prior to audit
+
 ## [Milestones](https://github.com/HausDAO/daohaus-monorepo/wiki/Milestones)
 
 - [ ] Add items from [Magesmiths Roadmap](https://docs.google.com/document/d/1oZypPzqHVaJecdtTpAhgYG5D9o3iZKGX7H6CRfzkSOA/)
