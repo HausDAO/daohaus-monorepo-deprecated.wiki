@@ -11,6 +11,7 @@ Feel free to add a bullet below and link any additional resources.
 
 ## Wouldn't it be cool if...
 
+- we created a DAOhaus Digest to cover news in the space ([CSPAN for DAOs](https://discord.com/channels/709210493549674598/908421435180077106/956725219597381632))
 - individuals were able to add a bounty to issues that were important to us?
 - we had an sdk sandbox to play with dao data fetching? it could act as documentation for the package. similar to swagger for apis.
 - there was a bot with a slash command `/cool` allowing people to add ideas to include in this list?
