@@ -10,6 +10,38 @@ Our monorepos use [Nx](https://nx.dev/) as a build system and for scaffolding. A
 
 ## Creating Rage Apps
 
-TBD -- the purpose of this section is to provide quick _Getting Started_ steps including useful `nx` commands. We may decide this makes more sense to include as it's own Wiki page.
+This is split up by package. We've created *generators* that leverage `nx` with predetermined option flags.
+
+### React Library
+
+Our stack uses [Vite](https://vitejs.dev/) as our React build tool. This generator will scaffold a new React library, such as a component library with styled components.
+
+ `nx g @nxext/react:application --name <name of app> --pascalCaseFiles true --routing true --style styled-components`
+
+### React App
+
+Our stack uses [Vite](https://vitejs.dev/) as our React build tool. This generator will scaffold a new React app with `vite`.
+
+- `nx g @nxext/react:library --name here --importPath @daohaus/<package_name> --buildable true --publishable true --style styled-components`
+
+Notes:
+    - use the `--publishable` flag for external libraries
+    - use the `--buildable` flag for internal libraries
+
+### TypeScript Library
+
+- `nx g @nrwl/js:lib <lib_name> --importPath @daohaus/<package_name> --publishable true`
+
+Notes:
+    - use the `--publishable` flag for external libraries
+    - use the `--buildable` flag for internal libraries
+
+### Node Application
+
+- `nx g @nrwl/node:application <app_name>`
+
+### Lamdba Application
+
+- `nx generate @ns3/nx-serverless:app <name> --plugin @ns3/nx-serverless/plugin`
 
 ## Resources
