@@ -47,11 +47,11 @@ Carry over last week's if unfinished and still priorities
 - [ ] Rage Templates v1
 - [ ] Review/QA/PR process for moving from Review -> Done
 - [ ] 1st set of sage issues (summon + components)
+- [ ] Explore creating a component specific project board
 
 ### Last Week
 
 - [ ] Break out issues for [Monorepo CI Setup](https://github.com/HausDAO/daohaus-rage/issues/8)
-- [ ] Explore creating a component specific project board
 - [x] Add issue for Storybook tutorial
 - [x] Add issue for Redux tutorial
 - [x] Break out Sage monorepo DevOps/CI tasks into separate cards
