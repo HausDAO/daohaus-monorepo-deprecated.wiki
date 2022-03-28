@@ -29,6 +29,8 @@ March 28, 2022
     - When do we expect to get these in Review?
 - Ready
     - Let's pause on adding to Ready until we get some of this cleared out.
+- Other
+    - Review [PR Template](https://hackmd.io/jsYBAdPrR6awoQQ4v6_dvA)
 
 ### Keep in Mind
 
@@ -38,6 +40,12 @@ March 28, 2022
 ## Todo
 
 ### This Week
+
+Carry over last week's if unfinished and still priorities
+
+- [ ] Round out Wiki page for Local Dev/Creating a Rage
+- [ ] Rage Templates v1
+- [ ] Review/QA/PR process for moving from Review -> Done
 
 ### Last Week
 
