@@ -73,11 +73,7 @@ Carry over last week's if unfinished and still priorities
 
 ## Magesmiths Sync and Planning Meeting Notes
 
----
-tags: magesmiths, v3, project management
----
-
-## Magesmiths Product Roadmap
+### Magesmiths Product Roadmap
 
 - Ensure that v2 is maintained (customer service, bug fixes, critical updates, etc.) while working on v3
 - DevRel workstream
@@ -101,27 +97,27 @@ tags: magesmiths, v3, project management
 - Bigger priority after this timeline is accomplished
 - Helpful to have a docs page that would represent general v3 roadmap (Contributors Handbook)
 
-## Workstreams and Teams
+### Workstreams and Teams
 
 - Skills would be role, but folks working on projects would be made up of these people
 - Working to identify a lead and owner for each of these projects
 
-## v3 Planning Meeting
+### v3 Planning Meeting
 
-### Feedback and Thoughts
+#### Feedback and Thoughts
 
 - Process is good so far, easy to use, and more accessible than ClickUp
     - Structure and stages working well
 - v3 Retro will be on a bi-weekly basis alternating with Campfire
 - Need to create a component library board and meet with Jord and Sam as we move into Sage for this
 
-### General Notes
+#### General Notes
 
 - Rages emphasize shipping speed, but Sage will be more systematic and refined
 - Refine our PR and review processes to help facilitate moving things forward to Done
     - Poster is in Code Review
 
-### Baal Audit
+#### Baal Audit
 
 - Schedule with Bill to review the Baal related tickets on board
     - What else do we need/want to explore before getting an audit locked in?
@@ -134,7 +130,7 @@ tags: magesmiths, v3, project management
         - [Ethdoc](https://ethdoc.io/)
         - Also may be a Hardhat plugin for docs autogen
 
-### Summoner Design and Component Library
+#### Summoner Design and Component Library
 
 - Components:
     - **Connect Wallet, Network Switch, Wrong Network**
@@ -153,7 +149,7 @@ tags: magesmiths, v3, project management
     - Context sensitive status indicator
     - Link to docs page for Frequent Questions such as "Why is my DAO not showing?"
 
-### Other Ideas
+#### Other Ideas
 
 - DAO Console separate from Core UI
     - Would we want to link to Snapshot?
@@ -169,7 +165,7 @@ tags: magesmiths, v3, project management
 - Designers doing a sub-sprint on inter-app navigation and exploration
     - Divergently exploring, but could surface to a shared nav
 
-## Review Stage
+### Review Stage
 
 - How do we move these forward?
 - What are the processes we want to do here?
@@ -178,7 +174,7 @@ tags: magesmiths, v3, project management
     - We're still in this stage where we're not integrating specific features so our Review -> Done process is a bit more amorphous
 - Are we getting to the point where we need separate dev docs instead of having it all in the Wiki?
 
-## Component Library Discussion
+### Component Library Discussion
 
 - This needs to start becoming its own team
 - Developers and designers need to be more in sync as we build this out
