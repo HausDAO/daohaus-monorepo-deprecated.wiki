@@ -1,0 +1,50 @@
+March 28, 2022
+
+## Agenda
+
+### v3 Overview
+
+- Gather feedback on WiKi and [Invisible Suburbs](https://github.com/orgs/HausDAO/projects/3) Kanban board
+- Discuss v3 Retro on Friday at 15:00 CDT
+
+### Current Goals
+
+- Familiarize and improve process and tools
+- Intentional building
+- Quality over quantity
+- Feel what it is like to clear the board (celebrate, not endless supply of work)
+- This meeting is not mandatory
+
+### Designs
+
+- [Summoner Alpha UX/UI](https://github.com/HausDAO/daohaus-monorepo/issues/12)
+- [Wallet UX/UI](https://github.com/HausDAO/daohaus-monorepo/issues/13)
+
+### Review [Invisible Suburbs](https://github.com/orgs/HausDAO/projects/3)
+
+- Done
+- Review
+    - What do we need to do to move these to Done?
+- Development
+    - When do we expect to get these in Review?
+- Ready
+    - Let's pause on adding to Ready until we get some of this cleared out.
+
+### Keep in Mind
+
+- Limit your work-in-progress
+- Don't assign until in Development
+
+## Todo
+
+### This Week
+
+### Last Week
+
+- [ ] Break out issues for [Monorepo CI Setup](https://github.com/HausDAO/daohaus-rage/issues/8)
+- [ ] Explore creating a component specific project board
+- [x] Add issue for Storybook tutorial
+- [ ] Add issue for Redux tutorial
+- [ ] Break out Sage monorepo DevOps/CI tasks into separate cards
+- [ ] Add additional component library cards to more accurately represent the work being done this week
+- [ ] Brainstorm/test Storybook and Design Ops/Processes in the Rage component library
