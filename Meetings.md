@@ -24,5 +24,10 @@ We have not included standups in the cadence. But would like to encourage some t
 
 ## Notes
 
-- [Pre Planning: March 24, 2022](https://github.com/HausDAO/daohaus-monorepo/wiki/Pre-Planning:-March-24,-2022)
-- [Planning: March 21, 2022](https://github.com/HausDAO/daohaus-monorepo/wiki/Planning:-March-21,-2022)
+### Pre Planning
+- [March 24, 2022](https://github.com/HausDAO/daohaus-monorepo/wiki/Pre-Planning:-March-24,-2022)
+
+### Planning
+
+- [March 28, 2022](https://github.com/HausDAO/daohaus-monorepo/wiki/Planning:-March-28,-2022)
+- [March 21, 2022](https://github.com/HausDAO/daohaus-monorepo/wiki/Planning:-March-21,-2022)
