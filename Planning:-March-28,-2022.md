@@ -44,7 +44,7 @@ March 28, 2022
 - [ ] Break out issues for [Monorepo CI Setup](https://github.com/HausDAO/daohaus-rage/issues/8)
 - [ ] Explore creating a component specific project board
 - [x] Add issue for Storybook tutorial
-- [ ] Add issue for Redux tutorial
-- [ ] Break out Sage monorepo DevOps/CI tasks into separate cards
+- [x] Add issue for Redux tutorial
+- [x] Break out Sage monorepo DevOps/CI tasks into separate cards
 - [ ] Add additional component library cards to more accurately represent the work being done this week
-- [ ] Brainstorm/test Storybook and Design Ops/Processes in the Rage component library
+- [x] Brainstorm/test Storybook and Design Ops/Processes in the Rage component library
