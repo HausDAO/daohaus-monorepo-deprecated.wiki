@@ -31,6 +31,7 @@ March 28, 2022
     - When do we expect to get these in Review?
 - Ready
     - Let's pause on adding to Ready until we get some of this cleared out.
+    - Let's do what we to to ensure Ready is good to go.
 - Other
     - Review [PR Template](https://hackmd.io/jsYBAdPrR6awoQQ4v6_dvA)
 
