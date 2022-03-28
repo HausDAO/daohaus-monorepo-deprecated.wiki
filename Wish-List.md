@@ -18,3 +18,5 @@ Feel free to add a bullet below and link any additional resources.
 - if we forked [Solidly](https://github.com/solidlyexchange) onto Gnosis Chain? idk if this would actually be cool but it certainly qualifies as an idea
 - Fair Launch NFTs (Daogroni style)
 - Harberger DAO game 
+- Potential Rage to explore [Vitest](https://vitest.dev/) for testing
+  - [Syntax FM Episode About Vitest](https://syntax.fm/show/443/what-s-up-with-vitest)
