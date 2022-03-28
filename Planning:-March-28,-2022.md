@@ -47,7 +47,7 @@ March 28, 2022
 Carry over last week's if unfinished and still priorities
 
 - [ ] Jot down notes on these types of questions for component library
-- [ ] Component library sync and setup Project Board
+- [ ] Component library sync and setup Project Board (Should this be it's own team?)
 - [ ] Summoner Sage sync and scoping/card creation
 - [ ] Add more notes to components identified in today's design review
 - [ ] Identify v1 of Rage Report pipeline (how do we count things as done?)
