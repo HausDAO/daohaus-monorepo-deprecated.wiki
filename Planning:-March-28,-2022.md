@@ -11,6 +11,8 @@ March 28, 2022
 
 - Familiarize and improve process and tools
 - Intentional building
+- Rage is about shipping
+- Sage is slower
 - Quality over quantity
 - Feel what it is like to clear the board (celebrate, not endless supply of work)
 - This meeting is not mandatory
