@@ -54,7 +54,7 @@ Carry over last week's if unfinished and still priorities
 - [ ] Reach out to Rowdy for component library work
 - [ ] Baal audit docs need to be ready in next 2 weeks for Auryn
 - [ ] Start with a Button for the Rage component library
-- [ ] "Start with why" about design processes and structures
+- [ ] "Start with why" about component library processes and structures (Learning report from Society of Champs)
 - [ ] Lots of priority going to the Hub and Summoner, but we need equal attention to the component library for Sage
 - [ ] Round out Wiki page for Local Dev/Creating a Rage
 - [ ] Rage Templates v1
