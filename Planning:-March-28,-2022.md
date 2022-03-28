@@ -46,6 +46,7 @@ Carry over last week's if unfinished and still priorities
 - [ ] Round out Wiki page for Local Dev/Creating a Rage
 - [ ] Rage Templates v1
 - [ ] Review/QA/PR process for moving from Review -> Done
+- [ ] 1st set of sage issues (summon + components)
 
 ### Last Week
 
