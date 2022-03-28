@@ -11,7 +11,7 @@ Mondays at 12:00 (EDT -04:00)
 
 ## Place
 
-[Gather](https://gather.town/)
+Discord
 
 ## Basic Steps:
 
