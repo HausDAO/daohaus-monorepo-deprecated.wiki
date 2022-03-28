@@ -178,20 +178,6 @@ tags: magesmiths, v3, project management
     - We're still in this stage where we're not integrating specific features so our Review -> Done process is a bit more amorphous
 - Are we getting to the point where we need separate dev docs instead of having it all in the Wiki?
 
-## Next Steps and TODOs
-
-- [ ] Jot down notes on these types of questions for component library
-- [ ] Component library sync and setup Project Board
-- [ ] Summoner Sage sync and scoping/card creation
-- [ ] Add more notes to components identified in today's design review
-- [ ] Identify v1 of Rage Report pipeline (how do we count things as done?)
-- [ ] Document Proposal Details Schema (add to Wiki)
-- [ ] Reach out to Rowdy for component library work
-- [ ] Baal audit docs need to be ready in next 2 weeks for Auryn
-- [ ] Start with a Button for the Rage component library
-- [ ] "Start with why" about design processes and structures
-- [ ] Lots of priority going to the Hub and Summoner, but we need equal attention to the component library for Sage
-
 ## Component Library Discussion
 
 - This needs to start becoming its own team
