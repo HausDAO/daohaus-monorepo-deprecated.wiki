@@ -28,7 +28,6 @@ We intend to start with this approach and refine and iterate and see if we exper
 ### Design
 
 - Design has their own processes and workflows, so this is mainly indicators about how to sync up on hand off to Development
-
 - Purpose:
     - Issues here require design work such as Figma wireframes
     - Examples: UX/UI designs for specific features, UI mockups for specific components
@@ -41,7 +40,8 @@ We intend to start with this approach and refine and iterate and see if we exper
 ### Ready
 - Purpose:
 - Progression:
-  - When work is picked up and started, this moves to **In Progress**
+  - When work is picked up and started, this moves to **Development**
+  - Cards wills only ever be self-assigned -- if you're interested in working on a card from **Ready**, self-assign and then move to **Development** once you begin working on it
 
 ### Development
 
