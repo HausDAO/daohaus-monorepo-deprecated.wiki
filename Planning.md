@@ -4,6 +4,7 @@ Alignment on what to focus on this week. Understand priorities, present designs,
 
 - Move cards from Design to Ready columns on Kanban board
 - Determine who will be responsible for each issue on GitHub
+- Update Warcamp deck
 
 ## Time
 
