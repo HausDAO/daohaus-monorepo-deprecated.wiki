@@ -4,8 +4,6 @@ Engage the team in improving their process in direct response to problems that t
 
 “Without retrospectives you will find that the team keeps making the same mistakes over and over again.” -Henrik Kniberg
 
-Alignment on what to focus on this week. Understand priorities, present designs, provide rough estimates and commit to issues on GitHub.
-
 ## Goals
 
 - Determine what is working well
