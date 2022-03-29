@@ -2,9 +2,25 @@
 
 **Driving Change with Retrospectives**
 
+Engage the team in improving their process in direct response to problems that they face.
+
 “Without retrospectives you will find that the team keeps making the same mistakes over and over again.” -Henrik Kniberg
 
-Engage the team in improving their process in direct response to problems that they face.
+Alignment on what to focus on this week. Understand priorities, present designs, provide rough estimates and commit to issues on GitHub.
+
+## Goals
+
+- Determine what is working well
+- Prioritize what needs improvement
+- Identify one change to make in the next two weeks
+
+## Time
+
+Alternating Fridays at 16:00 (EDT -04:00)
+
+## Place
+
+Discord
 
 ## Facilitating a Retrospective
 
