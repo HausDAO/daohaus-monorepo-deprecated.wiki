@@ -10,21 +10,21 @@ Thursdays at 16:00 (EDT -04:00)
 
 ### [Planning](https://github.com/HausDAO/daohaus-monorepo/wiki/Planning)
 
-Mondays at 12:00 (EDT -04:00)
-
 Alignment on what to focus on this week. Understand priorities, present designs, provide rough estimates and commit to issues on GitHub.
+
+Mondays at 12:00 (EDT -04:00)
 
 ### Demo
 
-Alternating Fridays at 16:00 (EDT -04:00)
-
 Bi-weekly Camp 🔥 meeting where we present what has been moved to Done with the DAOhaus community.
+
+Alternating Fridays at 16:00 (EDT -04:00)
 
 ### [Retro](https://github.com/HausDAO/daohaus-monorepo/wiki/Retro)
 
-Alternating Fridays at 16:00 (EDT -04:00)
-
 Bi-weekly meeting where we review the previous two weeks to discuss what has been working well, what needs improvement and identify one thing we would like to change.
+
+Alternating Fridays at 16:00 (EDT -04:00)
 
 ### Syncs
 
