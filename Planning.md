@@ -14,7 +14,7 @@ Mondays at 12:00 (EDT -04:00)
 
 Discord
 
-## Basic Steps:
+## Basic Steps
 
 - **Understand priorities:** Start with a conversation about issues to complete in the next iteration.
 - **Review designs:** Discuss each feature and make sure everyone is aligned and has what they need to proceed.
