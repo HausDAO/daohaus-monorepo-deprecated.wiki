@@ -1,5 +1,3 @@
-# Retro
-
 **Driving Change with Retrospectives**
 
 Engage the team in improving their process in direct response to problems that they face.
