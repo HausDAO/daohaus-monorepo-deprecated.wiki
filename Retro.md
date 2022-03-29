@@ -101,7 +101,7 @@ Retrospectives are not the best place to discuss individual performance issues. 
 
 Post the prime directive on the wall and explain it to the team.
 
-## 13.4 Hurdles
+## Hurdles
 
 ### Same Actions Come Up
 
