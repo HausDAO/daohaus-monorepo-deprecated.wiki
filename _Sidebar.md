@@ -15,6 +15,7 @@
 ## Projects
 
 - [Invisible Suburbs](https://github.com/HausDAO/daohaus-monorepo/wiki/Projects#invisible-suburbs)
+- [DAOhaus Explore](https://hackmd.io/NDUfN3ynQeayyTBLSOTt9g?view)
 - [Milestones](https://github.com/HausDAO/daohaus-monorepo/wiki/Milestones)
 - [ToDo](https://github.com/HausDAO/daohaus-monorepo/wiki/ToDo)
 
