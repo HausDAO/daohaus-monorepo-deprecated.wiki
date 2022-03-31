@@ -1,3 +1,19 @@
+## Events
+
+## Subgraphs
+
+- [Daohaus V3 Kovan](https://thegraph.com/hosted-service/subgraph/hausdao/daohaus-v3-kovan)
+- [Daohaus V3 Rinkeby](https://thegraph.com/hosted-service/subgraph/hausdao/daohaus-v3-rinkeby)
+
+## Components
+
+## Libraries
+
+- [Radix UI](https://www.radix-ui.com/)
+- [Stitches](https://stitches.dev/)
+
+## SDK
+
 ## Figma
 
 - [DAOhaus v3](https://www.figma.com/file/9lCwprCNaoAmUDmiMQpFEA/DAOhaus-v3?node-id=31%3A678)
