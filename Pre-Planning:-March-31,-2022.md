@@ -6,6 +6,7 @@
 
 ### Priorities for Next Week
 
+- All aboard the component train
 - Clear out Development queue
 - Start preparing for contract audit
 
