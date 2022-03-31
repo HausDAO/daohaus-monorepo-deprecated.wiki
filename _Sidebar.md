@@ -15,7 +15,6 @@
 ## Projects
 
 - [Invisible Suburbs](https://github.com/HausDAO/daohaus-monorepo/wiki/Projects#invisible-suburbs)
-- [DAOhaus Explore](https://hackmd.io/NDUfN3ynQeayyTBLSOTt9g?view)
 - [Milestones](https://github.com/HausDAO/daohaus-monorepo/wiki/Milestones)
 - [ToDo](https://github.com/HausDAO/daohaus-monorepo/wiki/ToDo)
 
@@ -24,6 +23,7 @@
 - [Modes](https://github.com/HausDAO/daohaus-monorepo/wiki/Process#modes)
 - [Workflow](https://github.com/HausDAO/daohaus-monorepo/wiki/Process#workflow)
 - [Rage Reports](https://github.com/HausDAO/daohaus-monorepo/wiki/Rage#rage-reports)
+- [Research](https://github.com/HausDAO/daohaus-monorepo/wiki/Research)
 
 ## Meetings
 
