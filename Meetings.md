@@ -34,6 +34,7 @@ Have not included standups in the cadence but encourage some type of daily sync.
 
 ### Pre Planning
 
+- [March 31, 2022](https://github.com/HausDAO/daohaus-monorepo/wiki/Pre-Planning:-March-31,-2022
 - [March 24, 2022](https://github.com/HausDAO/daohaus-monorepo/wiki/Pre-Planning:-March-24,-2022)
 
 ### Planning
