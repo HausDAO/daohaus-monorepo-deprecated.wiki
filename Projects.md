@@ -3,3 +3,10 @@
 DAOhaus v3
 
 - [Kanban Board](https://github.com/orgs/HausDAO/projects/3/views/3)
+
+## Priorities
+
+- [HAUS Components](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3A%22haus-components%22)
+- [HAUS SDK](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3A%22haus-sdk%22)
+
+So much of our work has dependancies on the Components and SDK. We need to make sure to focus on these first to improve or ability to build everything else consistently and minimize re-work.
