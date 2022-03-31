@@ -15,6 +15,6 @@
 - **Baal (template)**: `0x51498dDdd2A8cdeC82932E08A37eBaF346C38EFd`
 - **BaalSummoner (factory)**: `0x8C0463EAfc0B91d7A246CA391Dc4f81E9E6Bd029`
 - **TributeEscrow**: `0xcC3fE4c9F976167db373DEe88EB9b0E1Dc834c6B`
-- **Poster** (only needed on Kovan)**: `0x37A2080f275E26fFEfB6E68F3005826368156C5C`
+- **Poster (only needed on Kovan)**: `0x37A2080f275E26fFEfB6E68F3005826368156C5C`
 
 ## [Audits](https://github.com/HausDAO/daohaus-monorepo/wiki/Audits)
