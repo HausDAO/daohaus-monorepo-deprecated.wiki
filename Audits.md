@@ -67,3 +67,7 @@ Request submitted on March 15, 2022
 ## [Solidified](https://solidified.io/)
 
 Request submitted on March 15, 2022
+
+## Gnosis Audit Team
+
+Auryen said they would be ready to rock in two-weeks on March 28, 2022
