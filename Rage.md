@@ -1,4 +1,12 @@
-Rage to build the machine.
+We rage to build the machine.
+
+Rages are about testing new ideas, tools and processes fast! They are about learning to cut a new path through the jungle and sharing what you figure out to make it easier for those who come after you.
+
+## Rage Reports
+
+- [Summoner](https://github.com/HausDAO/daohaus-monorepo/wiki/Rage-Report:-Summoner)
+- [DAO Content through Poster, Contract Events, and The Graph.](https://github.com/HausDAO/daohaus-monorepo/wiki/Rage-Report:-DAO-Content-through-Poster,-Contract-Events,-and-The-Graph.) 
+- [Polling, Subscribing, urql, and Apollo](https://github.com/HausDAO/daohaus-monorepo/wiki/Rage-Report:-Polling,-Subscribing,-urql,-and-Apollo)
 
 ## Rages Needed (As of 3/17/2022)
 
