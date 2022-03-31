@@ -4,7 +4,7 @@ Then Sage to dial it in...
 
 ## Modes
 
-- Rage
+- [Rage](https://github.com/HausDAO/daohaus-monorepo/wiki/Rage)
 - [Sage](https://github.com/HausDAO/daohaus-monorepo/wiki/Sage)
 
 ## Workflow
