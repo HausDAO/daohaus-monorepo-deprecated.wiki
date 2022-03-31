@@ -19,9 +19,13 @@ Keep the component work on Invisible Suburbs board unless it becomes an issue.
 - [Process](https://hackmd.io/Wk5hjmerSqKfXx0dp0DJfA?view) in progress
 - [Component](https://github.com/orgs/HausDAO/projects/3/views/8) project view
 
+### Target Segment
+
+For Q2 our primary target segments are the developers and designers using our tools. We need to prioritize improving their experience with the design systems, component libraries and documentation. How can we look at these personas and craft good flows and interactions?
+
 ### Planning Meeting Feedback
 
-Design may need to determine how to incorporate feedback from the group into their process. Could recurring or ad-hoc. Should reserve design time in Planning to present what is ready for development
+Reserve design time in Planning to present what is ready for development. Let's figure out how to capture design feedback into the process. Could recurring or ad-hoc. 
 
 - Planning: March 28, 2022 meeting [ToDo](https://github.com/HausDAO/daohaus-monorepo/wiki/Planning:-March-28,-2022#todo)
 
