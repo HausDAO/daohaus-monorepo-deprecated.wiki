@@ -7,7 +7,6 @@
 ### Priorities for Next Week
 
 - Clear out Development queue
-- Get Storybook set-up
 - Start preparing for contract audit
 
 ### Component Library
@@ -16,6 +15,8 @@ Has to be a priority for design and development. This is the foundation for so m
 
 Keep the component work on Invisible Suburbs board unless it becomes an issue.
 
+- [Complete Storybook Tutorial](https://github.com/HausDAO/daohaus-rage/issues/32)
+- [Setup Storybook](https://github.com/HausDAO/daohaus-rage/issues/22)
 - [Process](https://hackmd.io/Wk5hjmerSqKfXx0dp0DJfA?view) in progress
 - [Component](https://github.com/orgs/HausDAO/projects/3/views/8) project view
 
