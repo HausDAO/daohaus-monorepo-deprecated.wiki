@@ -1,3 +1,12 @@
+We rage to build the machine!
+
+Then Sage to dial it in...
+
+## Modes
+
+- Rage
+- [Sage](https://github.com/HausDAO/daohaus-monorepo/wiki/Sage)
+
 ## Workflow
 
 Our initial approach is oriented around the [Invisible Suburbs GitHub Project](https://github.com/orgs/HausDAO/projects/3/views/1) Kanban view and the associated issues that can be created/connected to repos in our DAOhaus GitHub organization.
