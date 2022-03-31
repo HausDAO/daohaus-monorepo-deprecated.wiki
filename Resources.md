@@ -1,3 +1,25 @@
+## [Local Development Environment](https://github.com/HausDAO/daohaus-monorepo/wiki/Local-Development-Environment)
+
+## [Contracts](https://github.com/HausDAO/daohaus-monorepo/wiki/Contracts)
+
+### Events
+
+## Subgraphs
+
+- [Daohaus V3 Kovan](https://thegraph.com/hosted-service/subgraph/hausdao/daohaus-v3-kovan)
+- [Daohaus V3 Rinkeby](https://thegraph.com/hosted-service/subgraph/hausdao/daohaus-v3-rinkeby)
+
+## Components
+
+- [Component Library Specification](https://github.com/HausDAO/daohaus-monorepo/wiki/Component-Library-Specification)
+
+## Libraries
+
+- [Radix UI](https://www.radix-ui.com/)
+- [Stitches](https://stitches.dev/)
+
+## [Contracts]
+
 ## Events
 
 ## Subgraphs
