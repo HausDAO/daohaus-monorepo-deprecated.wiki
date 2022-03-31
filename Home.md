@@ -10,7 +10,6 @@ We are currently building version three (v3) of the [DAOhaus App](https://app.da
 ## [Projects](https://github.com/HausDAO/daohaus-monorepo/wiki/Projects)
 
 - [Invisible Suburbs](https://github.com/orgs/HausDAO/projects/3/views/3)
-- [DAOhaus Explore](https://hackmd.io/NDUfN3ynQeayyTBLSOTt9g?view)
 
 ### Priorities
 
