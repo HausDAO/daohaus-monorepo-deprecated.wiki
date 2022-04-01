@@ -18,7 +18,33 @@ Request submitted on March 15, 2022
 
 We may have a credit
 
-Request submitted on March 15, 2022. Did not get a confirmation page or email yet.
+### [Fuzzing](https://consensys.net/diligence/fuzzing/)
+
+From call with Igor on April 1, 2022
+
+- Releasing a million monkeys on our contracts
+- Automated bug and vulnerability detection
+- Delivers vulnerability report
+
+#### Costs
+
+$2000 for 100 hours
+
+Should be an adequate amount of time to deliver meaningful data.
+
+#### Requirements
+
+- Add [Scribble](https://consensys.net/diligence/scribble/) annotation to code
+
+#### Next Steps
+
+- Meet with ConsenSys Product Manager
+
+### Audit
+
+Igor said they may be able to move us up on the wait list because we are actually building something cool.
+
+Request submitted on March 15, 2022
 
 **Reply on March 15**:
 
