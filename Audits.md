@@ -32,6 +32,12 @@ Request submitted on March 15, 2022
 
 Request submitted on March 15, 2022
 
+**Reply on March 29**:
+
+> I would like to suggest that you reserve a slot on the waiting list in order to start the audit at the appointed time.
+
+> Also, I would like to note that there is a waiting list for 3 weeks.
+
 **Reply on March 16**:
 
 > We've checked your code.
