@@ -1,4 +1,10 @@
-**Current repo**: [baalZodiac](https://github.com/HausDAO/Baal/tree/feat/baalZodiac)
+## Repo
+
+- [baalZodiac](https://github.com/HausDAO/Baal/tree/feat/baalZodiac)
+
+## Docs
+
+- [TributeEscrow](https://github.com/HausDAO/Baal/wiki/TributeEscrow)
 
 ## Rinkeby
 
