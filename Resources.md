@@ -8,6 +8,7 @@
 
 - [Daohaus V3 Kovan](https://thegraph.com/hosted-service/subgraph/hausdao/daohaus-v3-kovan)
 - [Daohaus V3 Rinkeby](https://thegraph.com/hosted-service/subgraph/hausdao/daohaus-v3-rinkeby)
+- `TributeEscrow` [Subgraph mapping](https://github.com/HausDAO/daohaus-v3-subgraph-sandbox/blob/master/src/tribute-escrow-mapping.ts)
 
 ## Components
 
