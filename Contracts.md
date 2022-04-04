@@ -4,7 +4,7 @@
 
 ## Docs
 
-- [TributeEscrow](https://github.com/HausDAO/Baal/wiki/TributeEscrow)
+- [TributeEscrow](https://github.com/HausDAO/daohaus-monorepo/wiki/TributeEscrow)
 
 ## Rinkeby
 
