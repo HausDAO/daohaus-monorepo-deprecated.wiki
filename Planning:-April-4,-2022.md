@@ -7,7 +7,7 @@
 ### Priorities
 
 - All aboard the component train
-- Clear out Development queue
+- Clear out Development and Review queues
 - Start preparing for contract audit
 
 ### Component Library
