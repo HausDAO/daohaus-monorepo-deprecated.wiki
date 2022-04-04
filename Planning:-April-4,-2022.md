@@ -35,4 +35,4 @@ Reserve design time in Planning to present what is ready for development. Let's 
 
 ### Review [Invisible Suburbs](https://github.com/orgs/HausDAO/projects/3/views/3) Kanban board
 
-- [ ] Close out Issues in Done
+## Notes
