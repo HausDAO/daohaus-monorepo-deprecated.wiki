@@ -94,8 +94,8 @@
 
 ### Design/Development Integration
 
-- Component library meetings
+- [Add Component Library Meetings](https://github.com/HausDAO/daohaus-monorepo/issues/30)
 
 ### Review Process
 
-- Define review for the different types of tasks
+- [Define Review Process]()
