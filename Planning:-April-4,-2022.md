@@ -25,6 +25,8 @@ Keep the component work on Invisible Suburbs board unless it becomes an issue.
 
 For Q2 our primary target segments are the developers and designers using our tools. We need to prioritize improving their experience with the design systems, component libraries and documentation. How can we look at these personas and craft good flows and interactions?
 
+Do we lean into becoming a DAO Factory?
+
 ### Planning Meeting Feedback
 
 Reserve design time in Planning to present what is ready for development. Let's figure out how to capture design feedback into the process. Could recurring or ad-hoc. 
