@@ -7,7 +7,7 @@
 ### Priorities
 
 - All aboard the component train
-- Clear out Development and Review queues
+- Clear out [Development and Review queues](https://github.com/orgs/HausDAO/projects/3/views/3)
 - Start preparing for contract audit
 
 ### Component Library
