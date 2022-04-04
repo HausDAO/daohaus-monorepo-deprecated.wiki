@@ -35,4 +35,10 @@ Reserve design time in Planning to present what is ready for development. Let's 
 
 ### Review [Invisible Suburbs](https://github.com/orgs/HausDAO/projects/3/views/3) Kanban board
 
+## Questions
+
+- Should [Robot Apartments](https://github.com/orgs/HausDAO/projects/4/views/2) v2 board be included in Invisible Suburbs?
+
+Only issues we need addressed by the v3 team
+
 ## Notes
