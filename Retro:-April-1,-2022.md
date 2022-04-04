@@ -98,4 +98,4 @@
 
 ### Review Process
 
-- [Define Review Process]()
+- [Define Review Process](https://github.com/HausDAO/daohaus-monorepo/issues/32)
