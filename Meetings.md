@@ -26,9 +26,11 @@ Bi-weekly meeting where we review the previous two weeks to discuss what has bee
 
 **Alternating Fridays at 16:00 (EDT -04:00)**
 
-### Syncs
+### Component Sync
 
-Have not included standups in the cadence but encourage some type of daily sync. Even if it is just 10 minutes with one other person that time is extremely valuable.
+Discuss component library and align design and development teams.
+
+**Tuesdays at 16:00 (EDT -04:00)**
 
 ## Notes
 
