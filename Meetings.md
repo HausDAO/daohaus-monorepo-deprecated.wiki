@@ -49,5 +49,5 @@ Have not included standups in the cadence but encourage some type of daily sync.
 
 ### Component Library Sync
 
-- [April 5, 2022]()
+- [April 5, 2022](https://github.com/HausDAO/daohaus-monorepo/wiki/Component-Library-Sync-Notes-(4-5-2022))
 
