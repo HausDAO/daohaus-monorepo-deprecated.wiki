@@ -46,3 +46,8 @@ Have not included standups in the cadence but encourage some type of daily sync.
 - [April 4, 2022](https://github.com/HausDAO/daohaus-monorepo/wiki/Planning:-April-4,-2022)
 - [March 28, 2022](https://github.com/HausDAO/daohaus-monorepo/wiki/Planning:-March-28,-2022)
 - [March 21, 2022](https://github.com/HausDAO/daohaus-monorepo/wiki/Planning:-March-21,-2022)
+
+### Component Library Sync
+
+- [April 5, 2022]()
+
