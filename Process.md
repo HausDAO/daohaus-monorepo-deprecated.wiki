@@ -63,6 +63,12 @@ We intend to start with this approach and refine and iterate and see if we exper
 - Code Review
 - Design Approval
 
+#### Inputs
+
+For code changes:
+
+- Pull Request with completed template
+
 ### Testing
 
 - Automated
