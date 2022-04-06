@@ -6,7 +6,7 @@
 - [Local Development Environment](https://github.com/HausDAO/daohaus-monorepo/wiki/Local-Development-Environment)
 - [Contracts](https://github.com/HausDAO/daohaus-monorepo/wiki/Contracts)
 - [Subgraphs](https://github.com/HausDAO/daohaus-monorepo/wiki/Resources#subgraphs)
-- [Components](https://github.com/HausDAO/daohaus-monorepo/wiki/Resources#components)
+- [Components](https://github.com/HausDAO/daohaus-monorepo/wiki/Components)
 - [Libraries](https://github.com/HausDAO/daohaus-monorepo/wiki/Resources#libraries)
 - [SDK](https://github.com/HausDAO/daohaus-monorepo/wiki/Resources#sdk)
 - [Figma](https://github.com/HausDAO/daohaus-monorepo/wiki/Resources#figma)
