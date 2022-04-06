@@ -67,9 +67,9 @@
 
 - [ ] Create Milestones and split out cards for the component library and pattern library
 - [ ] Create Card for Creating Global Styles Object for Color and scaffolding with the values (100 - 900)
-- [ ] Move the current component cards into Backlog and move each one through our design workflow
-- [ ] Deploy Rage version of Storybook to GitHub Pages or Chromatic
-- [ ] Deploy Sage version of Storybook to GitHub Pages or Chromatic
+- [x] Move the current component cards into Backlog so we can then move each one through our design workflow
+- [x] Create card for deploying Rage version of Storybook to GitHub Pages or Chromatic
+- [x] Create card for deploying Sage version of Storybook to GitHub Pages or Chromatic
 - [ ] Add cards for everything at the global level as a starting point
     - [ ] Colors
     - [ ] Typography
