@@ -54,6 +54,8 @@ We intend to start with this approach and refine and iterate and see if we exper
 
 ### Development
 
+- What branch is the work in?
+- Where is the pull request?
 - What do we need to include as documentation?
 
 ### Review
