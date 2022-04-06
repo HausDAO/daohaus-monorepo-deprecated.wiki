@@ -66,13 +66,10 @@
 ## Specific TODOs
 
 - [ ] Create Milestones and split out cards for the component library and pattern library
-- [ ] Create Card for Creating Global Styles Object for Color and scaffolding with the values (100 - 900)
+- [x] Create Card for Creating Global Styles Object for Color and scaffolding with the values (100 - 900)
+- [x] Add cards for everything at the global level as a starting point
 - [x] Move the current component cards into Backlog so we can then move each one through our design workflow
 - [x] Create card for deploying Rage version of Storybook to GitHub Pages or Chromatic
 - [x] Create card for deploying Sage version of Storybook to GitHub Pages or Chromatic
-- [ ] Add cards for everything at the global level as a starting point
-    - [ ] Colors
-    - [ ] Typography
-    - [ ] Spacing
 - [ ] Add cards for common atoms/molecules that aren't already represented
 - [x] Add Design Review lane back into the Kanban board
