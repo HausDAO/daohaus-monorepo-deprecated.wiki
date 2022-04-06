@@ -10,12 +10,7 @@
 - [Daohaus V3 Rinkeby](https://thegraph.com/hosted-service/subgraph/hausdao/daohaus-v3-rinkeby)
 - `TributeEscrow` [Subgraph mapping](https://github.com/HausDAO/daohaus-v3-subgraph-sandbox/blob/master/src/tribute-escrow-mapping.ts)
 
-## Components
-
-- [Component Library Specification](https://github.com/HausDAO/daohaus-monorepo/wiki/Component-Library-Specification)
-- [For Component Library Meeting](https://hackmd.io/iFjUJ0bXQf20UavOUob7ew)
-
-[Component Sync Meeting Notes](https://github.com/HausDAO/daohaus-monorepo/wiki/Meetings#component-sync-1)
+## [Components](https://github.com/HausDAO/daohaus-monorepo/wiki/Components)
 
 ## Libraries
 
