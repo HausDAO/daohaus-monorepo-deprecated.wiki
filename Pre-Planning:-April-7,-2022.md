@@ -26,6 +26,7 @@
 - [ ] Verify issues are complete
     - Should any issues be moved to Backlog?
 - [ ] Determine how to indicate the Ready process is complete and the issue is ready for Development
+- [ ] What might be a better name for this column?
 
 #### Design
 
