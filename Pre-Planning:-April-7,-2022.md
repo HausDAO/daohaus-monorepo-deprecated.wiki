@@ -17,6 +17,7 @@
 
 - [ ] What needs to be done to move these issues to Review?
 - [ ] Determine how to indicate the issue is ready for Review
+    - Can we create a GitHub Action to automate this?
 
 #### Ready
 
