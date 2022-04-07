@@ -81,12 +81,27 @@ Review looks different for each category of work being done. As we move toward s
 - Link to the Rage Report (or Research document) and the GitHub issue
 - Clear questions and next steps
 
+#### Outputs (Code Changes)
+
+- Code changes that are reviewed and approved are merged into the `develop` branch (of Rage or Sage) and then the branch is deleted
+  - Note: We can decide if we want to squash or not
+- Near the end of the Sprint cycle we can do QA and testing across *all* of the changes that we merged in during the Sprint
+
+
 ### Testing
+
+We can leverage several types of testing. For now, this section will focus on **Manual** testing while we establish other methods.
 
 - Automated
 - Manual
 - User
 
+#### Inputs
+
+- All PRs from the code changes (on feature branches) merged into our `develop` (or QA) branch
+- QA Team (ideally comprised of various stakeholders across DAOhaus) conduct thorough and holistic tests across all impacted apps
+  - This step may look different for the SDK, Subgraphs, etc. but we'd still want to test all of the changes instead of individual feature changes
+  - Another area we'll want to think about is when we want to move issues to done. We can do it once the initial review happens (such as the feature branch is merged into `develop`) or we can wait until *all* feature changes are merged into prod. This will change over time since right now we're not quite at the feature release stage in prod.
 
 ### Done
 
