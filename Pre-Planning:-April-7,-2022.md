@@ -53,12 +53,16 @@ What is required for:
 - [Issue Template](https://github.com/HausDAO/daohaus-monorepo/issues/34)
 - [Define Global Styles](https://github.com/HausDAO/daohaus-monorepo/issues/35)
 - Review Process
+
+### Thoughts
+
+- Pull rather than push
+- Each step adds enough information to the Issue for the next phase
 - Patience (will start cooking soon)
 
-### Process Observations
+### Process Questions
 
-- Issues are getting pushed (rather than pulled)
-- New issues are getting added (When do drafts get converted to Issues?)
+- When do drafts get converted to Issues?
 
 ### Outstanding
 
