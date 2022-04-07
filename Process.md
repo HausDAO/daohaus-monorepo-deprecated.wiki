@@ -60,20 +60,30 @@ We intend to start with this approach and refine and iterate and see if we exper
 
 ### Review
 
-- Code Review
-- Design Approval
+Review looks different for each category of work being done. As we move toward specific feature work this may change, but for now we'll have different inputs and outputs for each category. Additionally, we'll refine the differences between Rage reviews and Sage reviews.
 
-#### Inputs
+#### Inputs (Code Changes)
 
-For code changes:
+- Pull Request with completed template (be sure to link the connected GitHub issue as well)
+- Folks will self-assign to review the PR, and we can determine how many reviewers we would like for Rage and Sage
 
-- Pull Request with completed template
+#### Review Process (Code Changes)
+
+- Reviewer pulls down the specific branch on the PR and runs locally (for example, pull down and run a feature branch such as `feature/component-library-input` and test the following:
+  - Does the branch run without errors?
+  - Does the branch build locally without errors? (Check each package impacted by the change)
+
+#### Inputs (Research and Rage Reports)
+
+- Link to the Rage Report (or Research document) and the GitHub issue
+- Clear questions and next steps
 
 ### Testing
 
 - Automated
 - Manual
 - User
+
 
 ### Done
 
