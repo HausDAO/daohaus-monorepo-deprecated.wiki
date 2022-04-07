@@ -72,6 +72,9 @@ Review looks different for each category of work being done. As we move toward s
 - Reviewer pulls down the specific branch on the PR and runs locally (for example, pull down and run a feature branch such as `feature/component-library-input` and test the following:
   - Does the branch run without errors?
   - Does the branch build locally without errors? (Check each package impacted by the change)
+- For Rage, we should aim to check that the Rage experiment covers the areas set out in the Rage Report
+- For Sage, we should be taking a deeper look at code quality, scalability, and sustainability
+- For any changes involving UI, we'll want to include the Design team either synchronously (in a pair session for larger changes) or asynchronously (via a deployed Storybook or preview branch, if possible)
 
 #### Inputs (Research and Rage Reports)
 
