@@ -12,6 +12,7 @@
 
 - [ ] Review issues in column
 - [ ] [Define Review Process](https://github.com/HausDAO/daohaus-monorepo/issues/32)
+  - Updates have been made to the Review section on the Process page that we can talk about: https://github.com/HausDAO/daohaus-monorepo/wiki/Process#Review
 
 #### Development
 
