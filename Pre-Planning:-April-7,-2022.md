@@ -48,12 +48,17 @@ What is required for:
 
 ### Priorities for Next Week
 
-- ?
+- Sage set-up for Storybook
+- Sage set-up for SDK
+- [Issue Template](https://github.com/HausDAO/daohaus-monorepo/issues/34)
+- [Define Global Styles](https://github.com/HausDAO/daohaus-monorepo/issues/35)
+- Review Process
+- Patience (will start cooking soon)
 
 ### Process Observations
 
 - Issues are getting pushed (rather than pulled)
-- New issues are getting added
+- New issues are getting added (When do drafts get converted to Issues?)
 
 ### Outstanding
 
