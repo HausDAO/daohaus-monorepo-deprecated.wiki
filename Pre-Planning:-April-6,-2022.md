@@ -14,6 +14,7 @@
 #### Development
 
 - [ ] What needs to be done to move these issues to Review?
+- [ ] Determine how to indicate the issue is ready for Review
 
 #### Ready
 
@@ -43,6 +44,11 @@ What is required for:
 ### Priorities for Next Week
 
 - ?
+
+### Process Observations
+
+- Issues are getting pushed (rather than pulled)
+- New issues are getting added
 
 ### Outstanding
 
