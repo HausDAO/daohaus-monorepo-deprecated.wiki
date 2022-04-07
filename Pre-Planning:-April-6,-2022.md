@@ -1,0 +1,49 @@
+## Agenda
+
+### [Invisible Suburbs](https://github.com/orgs/HausDAO/projects/3/views/3)
+
+#### Done
+
+- [ ] Close out Issues in Done
+
+#### Review
+
+- [ ] Review issues in column
+- [ ] [Define Review Process](https://github.com/HausDAO/daohaus-monorepo/issues/32)
+
+#### Development
+
+- [ ] What needs to be done to move these issues to Review?
+
+#### Ready
+
+- [ ] Prioritize
+- [ ] Verify issues are complete
+    - Should any issues be moved to Backlog?
+- [ ] Determine how to indicate the Ready process is complete and the issue is ready for Development
+
+#### Design
+
+- [ ] Determine which issues should be pulled into Review
+- [ ] Are there any designs to present in Planning?
+
+#### Backlog
+
+- [ ] Prioritize
+- [ ] Determine how to indicate the issue is ready for Design 
+
+### [Create Issue Template for Components](https://github.com/HausDAO/daohaus-monorepo/issues/34)
+
+What is required for:
+
+- Design
+- Development
+- Review
+
+### Priorities for Next Week
+
+- ?
+
+### Outstanding
+
+- Planning: March 28, 2022 meeting [ToDo](https://github.com/HausDAO/daohaus-monorepo/wiki/Planning:-March-28,-2022#todo)
