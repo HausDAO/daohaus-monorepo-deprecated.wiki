@@ -17,7 +17,7 @@ We intend to start with this approach and refine and iterate and see if we exper
 
 - Backlog
 - Design
-- Ready
+- Specification
 - Development
 - Review
 - Testing
@@ -25,30 +25,40 @@ We intend to start with this approach and refine and iterate and see if we exper
 
 ### Backlog
 
-- Purpose:
-  - Issues start here and detail is gradually added as it's available
-  - These can be bugs, feature requests, general ideas, etc.
-- Progression:
-  - Moves when it's decided that the team should work on these
-   - If design is already available (or it doesn't need design) -> **Spec**
-   - If it needs design and there aren't already design files -> **Design**
-            - Not all issues may require design, so some may move into **Spec** right away
+#### Purpose
+
+- Issues start here and detail is gradually added as it's available
+- These can be bugs, feature requests, general ideas, etc.
+
+#### Progression
+
+- Moves when it's decided that the team should work on these
+    - If design is already available (or it doesn't need design) -> **Spec**
+    - If it needs design and there aren't already design files -> **Design**
+        - Not all issues may require design, so some may move into **Spec** right away
 
 ### Design
 
-- Design has their own processes and workflows, so this is mainly indicators about how to sync up on hand off to Development
-- Purpose:
-    - Issues here require design work such as Figma wireframes
-    - Examples: UX/UI designs for specific features, UI mockups for specific components
-    - Design team will largely work within these issues and own the processes around managing this work and handoff
-    - Design team may have an internal process for estimating and scoping, and would add these estimates to the effort level/issue details
-- Progression:
-    - Once there is a Figma design associated with the issue, this moves into **Spec**
-    - Design team can decide if they want their work to also move to **In Progress**
+Design has their own processes and workflows, so this is mainly indicators about how to sync up on hand off to Development
 
-### Ready
-- Purpose:
-- Progression:
+#### Purpose
+
+- Issues here require design work such as Figma wireframes
+- Examples: UX/UI designs for specific features, UI mockups for specific components
+- Design team will largely work within these issues and own the processes around managing this work and handoff
+- Design team may have an internal process for estimating and scoping, and would add these estimates to the effort level/issue details
+
+#### Progression
+
+- Once there is a Figma design associated with the issue, this moves into **Spec**
+- Design team can decide if they want their work to also move to **In Progress**
+
+### Specification
+
+#### Purpose
+
+#### Progression
+
   - When work is picked up and started, this moves to **Development**
   - Cards wills only ever be self-assigned -- if you're interested in working on a card from **Ready**, self-assign and then move to **Development** once you begin working on it
 
@@ -86,7 +96,6 @@ Review looks different for each category of work being done. As we move toward s
 - Code changes that are reviewed and approved are merged into the `develop` branch (of Rage or Sage) and then the branch is deleted
   - Note: We can decide if we want to squash or not
 - Near the end of the Sprint cycle we can do QA and testing across *all* of the changes that we merged in during the Sprint
-
 
 ### Testing
 
