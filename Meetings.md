@@ -46,6 +46,7 @@ Discuss component library and align design and development teams.
 
 ### Planning
 
+- [April 11, 2022](https://github.com/HausDAO/daohaus-monorepo/wiki/Planning:-April-11,-2022)
 - [April 4, 2022](https://github.com/HausDAO/daohaus-monorepo/wiki/Planning:-April-4,-2022)
 - [March 28, 2022](https://github.com/HausDAO/daohaus-monorepo/wiki/Planning:-March-28,-2022)
 - [March 21, 2022](https://github.com/HausDAO/daohaus-monorepo/wiki/Planning:-March-21,-2022)
