@@ -11,6 +11,7 @@
 - Sage set-up for SDK
 - [Issue Template](https://github.com/HausDAO/daohaus-monorepo/issues/34)
 - [Define Global Styles](https://github.com/HausDAO/daohaus-monorepo/issues/35)
+- Consensus on Baal updates made last week
 
 ### Priorities
 
