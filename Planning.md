@@ -89,3 +89,4 @@ Snapshot the planned issues along with the estimates. At the end of the iteratio
 - [ ] Work at a sustainable pace and do not make promises that velocity shows we are unlikely to keep. Check capacity before making the final cut of what issues should be in the plan.
 - [ ] Before the meeting breaks take note of what is planned along with the initial estimates so we have a baseline to use when calculating velocity.
 - [ ] Add `week-x` tags to Issues we commit to
+- [ ] Review issues with `blocked` tag
