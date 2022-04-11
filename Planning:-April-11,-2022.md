@@ -26,4 +26,6 @@ What is everyone's priorities for the week?
 
 ## Questions
 
+- Will WIP limits defeat our goals for reducing context switching if we have to change gears to swarm?
+
 ## Notes
