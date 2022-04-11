@@ -15,7 +15,7 @@
 
 ### Priorities
 
-What is everyone's priorities for the week?
+What are everyone's priorities for the week?
 
 ### Process Feedback
 
@@ -23,6 +23,10 @@ What is everyone's priorities for the week?
 - Each step adds enough information to the Issue for the next phase
 
 ### Review [Invisible Suburbs](https://github.com/orgs/HausDAO/projects/3/views/3) Kanban board
+
+#### Blocked
+
+- Discuss issues that are currently [blocked](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3Ablocked)
 
 ## Questions
 
