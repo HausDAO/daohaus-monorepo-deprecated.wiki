@@ -20,3 +20,4 @@ Feel free to add a bullet below and link any additional resources.
 - Harberger DAO game 
 - Potential Rage to explore [Vitest](https://vitest.dev/) for testing
   - [Syntax FM Episode About Vitest](https://syntax.fm/show/443/what-s-up-with-vitest)
+- you could [link to an existing Discorse forum](https://discord.com/channels/709210493549674598/735524730328711188/963029119602409502) from the DAOhaus app
