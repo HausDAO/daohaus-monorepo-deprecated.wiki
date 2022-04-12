@@ -21,3 +21,11 @@ Feel free to add a bullet below and link any additional resources.
 - Potential Rage to explore [Vitest](https://vitest.dev/) for testing
   - [Syntax FM Episode About Vitest](https://syntax.fm/show/443/what-s-up-with-vitest)
 - you could [link to an existing Discorse forum](https://discord.com/channels/709210493549674598/735524730328711188/963029119602409502) from the DAOhaus app
+
+## Boost/Bolt-on Ideas for post v3 beta bounty lists
+- New HAUS bot managed by the commujnity
+  - add more notifications types (prop submitted, in voting, in grace, ready to process, processed, failed, about to leave voting)
+  - interface/commands with bot for managing for your dao
+- DAO2DAO OTC/Treasury Diversification Boost
+  - With more DAOs looking to do OTC trades & treasury diversification, there seem to be the need to do these OTC trades through the DAO interface trustlessly (instead of via humans & multi-sigs). 
+- 
