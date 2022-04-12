@@ -28,4 +28,16 @@ Feel free to add a bullet below and link any additional resources.
   - interface/commands with bot for managing for your dao
 - DAO2DAO OTC/Treasury Diversification Boost
   - With more DAOs looking to do OTC trades & treasury diversification, there seem to be the need to do these OTC trades through the DAO interface trustlessly (instead of via humans & multi-sigs). 
-- 
+- Supply liquidity Proposal
+- Swap Proposal
+- Alchemix Boost
+  - https://app.alchemix.fi/
+  - Vault (Basic request, maybe V1?):
+    - Deposit DAI
+    - Withdraw 50% as alUSD
+    - Loan pays itself off
+    - Withdraw Collateral
+  - Farms, Transmute (More functions, maybe V2?):
+    - Stake alUSD, harvest ALCX
+    -  Stake ALCX, harvest ALCX
+    - Transmute
