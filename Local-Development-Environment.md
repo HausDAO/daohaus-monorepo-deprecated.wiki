@@ -44,4 +44,8 @@ Notes:
 
 - `nx generate @ns3/nx-serverless:app <name> --plugin @ns3/nx-serverless/plugin`
 
+### Common Issues
+
+- Sometimes vite applications will have trouble finding dependencies with a depth greater than 1. To resolve this create a custom vite config like the one mentioned in [this](https://github.com/aleclarson/vite-tsconfig-paths/issues/12#issuecomment-1081160667) issue, and update the build and serve commands in the project.json to point to the new vite config path. Now your issues should be resolved.
+
 ## Resources
