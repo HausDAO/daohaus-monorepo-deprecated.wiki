@@ -55,11 +55,7 @@ Design has their own processes and workflows, so this is mainly indicators about
 
 ### [Specification](https://github.com/HausDAO/daohaus-monorepo/wiki/Specification)
 
-### Development
-
-- What branch is the work in?
-- Where is the pull request?
-- What do we need to include as documentation?
+### [Development](https://github.com/HausDAO/daohaus-monorepo/wiki/Development)
 
 ### [Review](https://github.com/HausDAO/daohaus-monorepo/wiki/Review)
 
