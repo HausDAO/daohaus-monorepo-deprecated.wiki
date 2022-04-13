@@ -1,0 +1,5 @@
+- What branch is the work in?
+- Where is the pull request?
+- What do we need to include as documentation?
+- What steps are required for the Issue to be considered "Done"
+- Do we want to @ mention someone for review
