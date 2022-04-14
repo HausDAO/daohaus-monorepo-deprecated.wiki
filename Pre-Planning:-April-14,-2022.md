@@ -2,12 +2,61 @@
 
 ### Feedback
 
+- A lot of progress this week
+- Kickstart Summon and Hub flows with Jord and Keating as leads of independent streams
+- Sam will lead the SDK and data library
+- Component library package in place may need an owner
+- Schedule dev/design sync to break down Hub and decide what we want to do for this first version
+
+### Questions
+
+- How are we setting up the color system?
+
 ### Blockers
+
+- How can we be sure that the component library is set up in a way that is flexible and resilient?
 
 ### Retro Updates
 
 - [Add Component Sync Meetings](https://github.com/HausDAO/daohaus-monorepo/issues/30)
-- [Define Review Process](https://github.com/HausDAO/daohaus-monorepo/issues/32)
+- [ ] Make updates to [Define Review Process](https://github.com/HausDAO/daohaus-monorepo/issues/32)
+
+### Git Practices
+
+- [ ] Establish Git practices in show-and-tell and create Wiki page
+
+#### Topics
+
+    - Git process for commits
+    - Git process for branching
+    - Git process for PRs
+    - Review: inputs and outputs
+
+### Design
+
+- How can design work with Ven acting as a director and delegate
+    - What can we do to support this?
+        - Bigger product vision meetings
+        - Pre-emptive discussions (such as the upcoming Hub meeting) where we define specific features
+            - We can do this for Core UI as well
+
+### Core UI
+
+- How do we start chunking this?
+    - Do we need a Gantt chart for each project/week?
+- What do we want to do next?
+    - Do we need/want to introduce Linear projects/cycles at this point?
+        - Chart view for a week by week focus
+        - Linear has project/cycle mapping -- 
+            - May want to look into this. JP will import our issues as an exploration point
+- How do we want to break this up?
+    - Proposal View
+        - Description, Basic info, Action Details
+        - How does Baal show this?
+    - MetaOS and Core UI -- distinctions
+        - Solving this as a problem in the DAO space, but is MetaOS a distraction?
+    - DAO Overview isn't the MetaOS and is still useful to include in the Core UI
+    - Member Details Page
 
 ### [Invisible Suburbs](https://github.com/orgs/HausDAO/projects/3/views/3)
 
@@ -55,6 +104,8 @@ What is required for:
 
 ### Priorities for Next Week
 
+- Component Library
+- Kickoff Hub
 - Sage set-up for Storybook
 - Sage set-up for SDK
 - [Issue Template](https://github.com/HausDAO/daohaus-monorepo/issues/34)
@@ -63,13 +114,8 @@ What is required for:
 
 ### Thoughts
 
-- Pull rather than push
-- Each step adds enough information to the Issue for the next phase
-- Patience (will start cooking soon)
-
-### Process Questions
-
-- When do drafts get converted to Issues?
+- Process for each column on the Kanban board
+- Look at the next phase in the process as customers
 
 ### Outstanding
 
