@@ -18,7 +18,7 @@ We intend to start with this approach and refine and iterate and see if we exper
 - Backlog
 - Design
 - [Specification](https://github.com/HausDAO/daohaus-monorepo/wiki/Specification)
-- Development
+- [Development](https://github.com/HausDAO/daohaus-monorepo/wiki/Development)
 - [Review](https://github.com/HausDAO/daohaus-monorepo/wiki/Review)
 - Testing
 - Done
