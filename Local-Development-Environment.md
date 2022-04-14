@@ -12,17 +12,21 @@ Our monorepos use [Nx](https://nx.dev/) as a build system and for scaffolding. A
 
 This is split up by package. We've created *generators* that leverage `nx` with predetermined option flags.
 
-### React Library
+### React App
 
-Our stack uses [Vite](https://vitejs.dev/) as our React build tool. This generator will scaffold a new React library, such as a component library with styled components.
+Our stack uses [Vite](https://vitejs.dev/) as our React build tool. This generator will scaffold a new React app, such as a frontend app, using `vite` and `styled-components`.
 
  `nx g @nxext/react:application --name <name of app> --pascalCaseFiles true --routing true --style styled-components`
 
-### React App
+TypeScript is enabled and included by default.
 
-Our stack uses [Vite](https://vitejs.dev/) as our React build tool. This generator will scaffold a new React app with `vite`.
+### React Library
+
+Our stack uses [Vite](https://vitejs.dev/) as our React build tool. This generator will scaffold a new React library (such as a component library) with `vite` and `styled-components`.
 
 - `nx g @nxext/react:library --name here --importPath @daohaus/<package_name> --buildable true --publishable true --style styled-components`
+
+TypeScript is enabled and included by default.
 
 Notes:
     - use the `--publishable` flag for external libraries
