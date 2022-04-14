@@ -1,5 +1,9 @@
 ## Agenda
 
+## Feedback
+
+## Blockers
+
 ### Retro Updates
 
 - [Add Component Sync Meetings](https://github.com/HausDAO/daohaus-monorepo/issues/30)
