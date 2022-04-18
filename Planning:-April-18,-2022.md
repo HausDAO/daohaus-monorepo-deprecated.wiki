@@ -24,6 +24,10 @@
 - Sage set-up for SDK
 - Finish up [Review Process](https://github.com/HausDAO/daohaus-monorepo/issues/32)
 
+### [Robot Apartments](https://github.com/orgs/HausDAO/projects/4/views/2)
+
+Are there any high priority bugs that need to be squashed this week?
+
 ### [Invisible Suburbs](https://github.com/orgs/HausDAO/projects/3/views/3)
 
 #### Done
