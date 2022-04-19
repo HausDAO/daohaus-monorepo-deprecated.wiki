@@ -4,6 +4,8 @@ Not technically running sprints but working in a weekly cadence with Fridays alt
 
 ### Product Vision
 
+**Alternating Fridays at 12:00 (EDT -04:00)**
+
 [Meeting Agenda & Notes](https://hackmd.io/MYklAK8iSMefpMjTMiR5rw) (HackMD)
 
 ### [Pre-planning](https://github.com/HausDAO/daohaus-monorepo/wiki/Pre-Planning)
