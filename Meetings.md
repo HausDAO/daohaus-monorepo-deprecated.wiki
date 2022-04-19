@@ -2,6 +2,10 @@
 
 Not technically running sprints but working in a weekly cadence with Fridays alternating between Camp 🔥 Demos and 👾 v3 Retros.
 
+### Product Vision
+
+[Meeting Agenda & Notes](https://hackmd.io/MYklAK8iSMefpMjTMiR5rw) (HackMD)
+
 ### [Pre-planning](https://github.com/HausDAO/daohaus-monorepo/wiki/Pre-Planning)
 
 Preparation for Planning
