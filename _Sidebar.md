@@ -3,6 +3,7 @@
 ## [Resources](https://github.com/HausDAO/daohaus-monorepo/wiki/Resources)
 
 - [Roadmap](https://docs.google.com/document/d/1oZypPzqHVaJecdtTpAhgYG5D9o3iZKGX7H6CRfzkSOA/)
+- [GitHub](https://github.com/HausDAO/daohaus-monorepo/wiki/GitHub)
 - [Local Development Environment](https://github.com/HausDAO/daohaus-monorepo/wiki/Local-Development-Environment)
 - [Contracts](https://github.com/HausDAO/daohaus-monorepo/wiki/Contracts)
 - [Subgraphs](https://github.com/HausDAO/daohaus-monorepo/wiki/Resources#subgraphs)
