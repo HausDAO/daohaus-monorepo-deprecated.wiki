@@ -38,6 +38,10 @@ Discuss component library and align design and development teams.
 
 **Tuesdays at 16:00 (EDT -04:00)**
 
+### Protect the Hump
+
+To help us focus and have time to get shit done Magesmiths boycott meetings on Wednesdays
+
 ## Notes
 
 ### Retro
