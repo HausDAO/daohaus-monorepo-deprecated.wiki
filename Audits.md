@@ -20,7 +20,14 @@ We may have a credit
 
 ### [Fuzzing](https://consensys.net/diligence/fuzzing/)
 
-From call with Igor on April 1, 2022
+#### Call with Tobias and Liz on April 21, 2022
+
+- They will get a contract sent our way (Individual plan: 100 hours $20/hour)
+- They do accept crypto (ETH/DAI/USDC) but we have to have a human with a passport on the contract
+- We need to get the [Scribble annotations](https://github.com/HausDAO/daohaus-monorepo/issues/24) in place before sending payment
+- Will kickoff with an hour long call between Tobias and anyone who will be using the tool
+
+#### Call with Igor on April 1, 2022
 
 - Releasing a million monkeys on our contracts
 - Automated bug and vulnerability detection
