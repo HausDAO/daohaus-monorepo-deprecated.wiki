@@ -1,0 +1,1 @@
+**Purpose**: Outline the current iteration of our git workflow.
