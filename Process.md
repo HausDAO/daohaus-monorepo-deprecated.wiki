@@ -23,6 +23,8 @@ We intend to start with this approach and refine and iterate and see if we exper
 - Testing
 - Done
 
+For developer focused information about our git processes, check out the [Git Workflow](https://github.com/HausDAO/daohaus-monorepo/wiki/Git-Workflow) docs page.
+
 ### Backlog
 
 #### Purpose
