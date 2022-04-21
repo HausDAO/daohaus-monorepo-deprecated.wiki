@@ -13,43 +13,6 @@
 - [Add Component Sync Meetings](https://github.com/HausDAO/daohaus-monorepo/issues/30)
 - Make updates to [Define Review Process](https://github.com/HausDAO/daohaus-monorepo/issues/32)
 
-### Git Practices
-
-- [ ] Establish Git practices in show-and-tell and create Wiki page
-
-#### Topics
-
-    - Git process for commits
-    - Git process for branching
-    - Git process for PRs
-    - Review: inputs and outputs
-
-### Design
-
-- How can design work with Ven acting as a director and delegate
-    - What can we do to support this?
-        - Bigger product vision meetings
-        - Pre-emptive discussions (such as the upcoming Hub meeting) where we define specific features
-            - We can do this for Core UI as well
-
-### Core UI
-
-- How do we start chunking this?
-    - Do we need a Gantt chart for each project/week?
-- What do we want to do next?
-    - Do we need/want to introduce Linear projects/cycles at this point?
-        - Chart view for a week by week focus
-        - Linear has project/cycle mapping -- 
-            - May want to look into this. JP will import our issues as an exploration point
-- How do we want to break this up?
-    - Proposal View
-        - Description, Basic info, Action Details
-        - How does Baal show this?
-    - MetaOS and Core UI -- distinctions
-        - Solving this as a problem in the DAO space, but is MetaOS a distraction?
-    - DAO Overview isn't the MetaOS and is still useful to include in the Core UI
-    - Member Details Page
-
 ### [Invisible Suburbs](https://github.com/orgs/HausDAO/projects/3/views/3)
 
 #### Done
