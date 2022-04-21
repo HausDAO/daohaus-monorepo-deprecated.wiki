@@ -1,10 +1,49 @@
 ## Agenda
 
+### Priorities for Next Week
+
+- Aligning global styles
+- Continue design on Hub
+- Increase velocity of components
+- Begin Summon features
+- Continue scaffolding Hub
+
 ### Feedback
+
+#### Protect Wednesdays
+
+- May need to be able to log off of Discord to make this actually work
+- Should we have escalation levels
+
+#### Product Vision Meetings
+
+- First one tomorrow
+- Align internal teams
+- Focus on what is right for the target segment
 
 ### Questions
 
+- Will contributors/users be disappointed if the app we release is not fully featured?
+- Have we tested the assumptions of building tools?
+- Have we considered the migration path for DAOs on v2?
+
 ### Blockers
+
+- [Devconnect](https://devconnect.org/)
+
+### Issues
+
+- Back and forth on GitHub messaging
+- Added overhead and context switching
+- Waiting to make design decisions
+- Storybook on local machines
+
+### Opportunities
+
+- dan13ram, Rowdy (Components), Brightir (Subgraphs)
+- Plor
+
+Be patient with on-boarding as we are getting the process and tools in place. 
 
 ### Retro Updates
 
@@ -48,9 +87,3 @@
 
 - [ ] Prioritize
 - [ ] Determine how to indicate the issue is ready for Design 
-
-### Priorities for Next Week
-
-### Thoughts
-
-### Outstanding
