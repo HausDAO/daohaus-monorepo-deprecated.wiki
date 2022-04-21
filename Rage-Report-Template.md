@@ -14,9 +14,10 @@ What are your thoughts as you're approaching the Rage?
 
 Do you have any thoughts on the expected results for this Rage? Are you testing any of your thoughts/assumptions on the expected results?
 
-## Actual Results
+## Learnings/Actual Results
 
-What were the actual results? How did this compare to what was expected?
+What were the learnings/actual results? How did this compare to what was expected? 
+This section is likely the bulk of the Rage Report and can be split into multiple sections.
 
 ## Next Steps / Future Rages
 
