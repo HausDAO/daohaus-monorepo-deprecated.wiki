@@ -11,7 +11,6 @@
 - **Loot (template)**: `0x1b94221EB2bC8dc9F16660EA5be9dcd92b0ae862`
 - **Baal (template)**: `0x7ba594f137954cd5f61aace9687e7bdc76ccc77d`
 - **BaalSummoner (factory)**: `0x37A2080f275E26fFEfB6E68F3005826368156C5C`
-
 - **MultiSend**: `0xA238CBeb142c10Ef7Ad8442C6D1f9E89e07e7761`
 - **TributeEscrow**: ``
 - **Poster**: `0x000000000000cd17345801aa8147b8d3950260ff`
