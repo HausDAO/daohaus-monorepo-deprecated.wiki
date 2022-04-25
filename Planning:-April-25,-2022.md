@@ -1,0 +1,53 @@
+## Agenda
+
+### Retro Results
+
+- Product Vision Meeting
+- Protect Wednesday
+
+### Priorities for This Week
+
+- Aligning global styles
+- Deploy Storybook
+- Continue design on Hub
+- Increase velocity of components
+- Begin Summon features
+- Continue scaffolding Hub
+
+### [Robot Apartments](https://github.com/orgs/HausDAO/projects/4/views/2)
+
+- Are there any high priority bugs that need to be squashed this week?
+- Working on getting a process in place.
+
+### [Invisible Suburbs](https://github.com/orgs/HausDAO/projects/3/views/3)
+
+#### Done
+
+<img width="318" alt="41-done" src="https://user-images.githubusercontent.com/522182/165117543-775edd83-a707-43e7-8753-57d8dd2dc5a5.png">
+
+#### Testing
+
+- [Subgraph: Add shamans and Ragequits to dao entity](https://github.com/HausDAO/daohaus-monorepo/issues/83)
+
+#### Review
+
+- [ ] Review issues in column
+
+#### Development
+
+- [ ] Review issues in column
+
+#### Ready
+
+- [ ] Review issues in column
+
+#### Design
+
+- [ ] Review issues in column
+- [ ] Are there any designs to present?
+
+#### Backlog
+
+### Thoughts
+
+### Notes
