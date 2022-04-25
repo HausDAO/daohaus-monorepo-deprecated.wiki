@@ -62,3 +62,7 @@ One big happy family
 - Make sure we are capturing decisions in the WiKi (Component and Feature Sync Meetings)
 
 ### Notes
+
+#### ToDo
+
+- [ ] Provide Rangers a heads up to ready comms around Connect Wallet
