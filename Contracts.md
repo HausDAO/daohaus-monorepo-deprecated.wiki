@@ -15,6 +15,7 @@
 - **Poster**: 0x000000000000cd17345801aa8147b8d3950260ff
 - **gnosisSingleton**: "0xd9db270c1b5e3bd161e8c8503c55ceabee709552",
 - **gnosisFallbackLibrary**: "0xf48f2b2d2a534e402487b3ee7c18c33aec0fe5e4",
+- **TributeEscrow**: `0x85D7E338EFdAf29b1bD7109De08454457ECaf3c4
 
 
 
