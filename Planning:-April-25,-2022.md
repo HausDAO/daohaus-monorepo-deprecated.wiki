@@ -66,3 +66,4 @@ One big happy family
 #### ToDo
 
 - [ ] Provide Rangers a heads up to ready comms around Connect Wallet
+- [ ] Update Priorities based on Connect Wallet meeting 
