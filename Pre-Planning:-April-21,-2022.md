@@ -3,6 +3,7 @@
 ### Priorities for Next Week
 
 - Aligning global styles
+- Deploy Storybook
 - Continue design on Hub
 - Increase velocity of components
 - Begin Summon features
