@@ -34,6 +34,8 @@ One big happy family
 
 <img width="318" alt="41-done" src="https://user-images.githubusercontent.com/522182/165117543-775edd83-a707-43e7-8753-57d8dd2dc5a5.png">
 
+<img width="1053" alt="pull-requests-and-issues" src="https://user-images.githubusercontent.com/522182/165137008-281cc0d7-f9e1-41b2-b7a4-f25e3b0355a3.png">
+
 #### Testing
 
 - [Subgraph: Add shamans and Ragequits to dao entity](https://github.com/HausDAO/daohaus-monorepo/issues/83)
