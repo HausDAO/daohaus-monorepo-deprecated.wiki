@@ -42,19 +42,19 @@ One big happy family
 
 #### Review
 
-- [ ] Review issues in column
+- [x] Review issues in column
 
 #### Development
 
-- [ ] Review issues in column
+- [x] Review issues in column
 
 #### Ready
 
-- [ ] Review issues in column
+- [x] Review issues in column
 
 #### Design
 
-- [ ] Review issues in column
+- [x] Review issues in column
 - [ ] Are there any designs to present?
 
 #### Backlog
@@ -67,6 +67,6 @@ One big happy family
 
 #### ToDo
 
-- [ ] Provide Rangers a heads up to ready comms around Connect Wallet
+- [x] Provide Rangers a heads up to ready comms around Connect Wallet
 - [ ] Update Priorities based on Connect Wallet meeting 
-- [ ] Check with BillW on status of contracts
+- [x] Check with BillW on status of contracts
