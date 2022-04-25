@@ -67,3 +67,4 @@ One big happy family
 
 - [ ] Provide Rangers a heads up to ready comms around Connect Wallet
 - [ ] Update Priorities based on Connect Wallet meeting 
+- [ ] Check with BillW on status of contracts
