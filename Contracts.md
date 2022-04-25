@@ -8,12 +8,15 @@
 
 ## Xdai
 
-- **Loot (template)**: `0x1b94221EB2bC8dc9F16660EA5be9dcd92b0ae862`
-- **Baal (template)**: `0x7ba594f137954cd5f61aace9687e7bdc76ccc77d`
-- **BaalSummoner (factory)**: `0x37A2080f275E26fFEfB6E68F3005826368156C5C`
-- **MultiSend**: `0xA238CBeb142c10Ef7Ad8442C6D1f9E89e07e7761`
-- **TributeEscrow**: ``
-- **Poster**: `0x000000000000cd17345801aa8147b8d3950260ff`
+- **Loot (template)**: 0xa9Cb6F1Dad6E0202379364c6Af0BDED6e8409cC6
+- **Baal (template)**: 0x10eDBBf600Ad0E374C83095f5597105F678E654B
+- **BaalSummoner (factory)**: 0xd3160C463E01535c4937AF6f46161EE0b0469A4E
+- **MultiSend**: 0xA238CBeb142c10Ef7Ad8442C6D1f9E89e07e7761
+- **Poster**: 0x000000000000cd17345801aa8147b8d3950260ff
+- **gnosisSingleton**: "0xd9db270c1b5e3bd161e8c8503c55ceabee709552",
+- **gnosisFallbackLibrary**: "0xf48f2b2d2a534e402487b3ee7c18c33aec0fe5e4",
+
+
 
 ## Rinkeby
 
