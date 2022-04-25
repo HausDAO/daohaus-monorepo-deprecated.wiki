@@ -7,16 +7,19 @@
 
 ### Priorities for This Week
 
+One big happy family
+
+- Wallet connect
+- Contract ish
+
+#### Revisit
+
 - Aligning global styles
 - Deploy Storybook
 - Continue design on Hub
 - Increase velocity of components
 - Begin Summon features
 - Continue scaffolding Hub
-
-One big happy family
-
-- Wallet connect
 
 ### [Robot Apartments](https://github.com/orgs/HausDAO/projects/4/views/2)
 
