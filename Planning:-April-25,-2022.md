@@ -14,6 +14,10 @@
 - Begin Summon features
 - Continue scaffolding Hub
 
+One big happy family
+
+- Wallet connect
+
 ### [Robot Apartments](https://github.com/orgs/HausDAO/projects/4/views/2)
 
 <img width="828" alt="issues-closed-issues-opened" src="https://user-images.githubusercontent.com/522182/165122997-03f2e5d9-6cc1-45bd-a093-f9282cb9291d.png">
@@ -51,5 +55,7 @@
 #### Backlog
 
 ### Thoughts
+
+- Make sure we are capturing decisions in the WiKi (Component and Feature Sync Meetings)
 
 ### Notes
