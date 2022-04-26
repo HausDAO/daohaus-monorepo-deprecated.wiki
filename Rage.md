@@ -2,7 +2,7 @@ We rage to build the machine.
 
 Rages are about testing new ideas, tools and processes fast! They are about learning to cut a new path through the jungle and sharing what you figure out to make it easier for those who come after you.
 
-## [Rage Report Template](https://github.com/HausDAO/daohaus-monorepo/wiki/Rage-Report-Template)
+## [Rage Report Template](https://github.com/HausDAO/daohaus-rage/blob/master/.github/ISSUE_TEMPLATE/rage-report.md)
 
 ## Rage Reports
 
