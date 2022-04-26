@@ -68,5 +68,6 @@ To help us focus and have time to get shit done Magesmiths boycott meetings on W
 
 ### Component Sync
 
+- [April 26, 2022](https://github.com/HausDAO/daohaus-monorepo/wiki/Component-Sync:-April-26,-2022)
 - [April 5, 2022](https://github.com/HausDAO/daohaus-monorepo/wiki/Component-Sync:-April-5,-2022)
 
