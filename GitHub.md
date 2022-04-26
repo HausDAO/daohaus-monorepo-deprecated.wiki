@@ -6,6 +6,7 @@
 
 - [daohaus-monorepo/components](https://github.com/HausDAO/daohaus-monorepo/blob/develop/.github/ISSUE_TEMPLATE/component-library-spec.md)
 - [daohaus-rage/components](https://github.com/HausDAO/daohaus-rage/blob/master/.github/ISSUE_TEMPLATE/component-library-spec.md)
+- [daohaus-rage/rage-report](https://github.com/HausDAO/daohaus-rage/blob/master/.github/ISSUE_TEMPLATE/rage-report.md)
 
 ### Pull Requests
 
