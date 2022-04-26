@@ -12,7 +12,7 @@ _Consider writing a hypothesis in the format "If we do `X`, then `Z` will be the
 
 ### Thoughts Going In
 
-- What are your thoughts approaching the wage?
+- What are your thoughts approaching the rage?
 - What assumptions are we making?
 
 ## Expected Results 
