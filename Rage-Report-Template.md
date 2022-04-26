@@ -1,3 +1,5 @@
+[Issue Template](https://github.com/HausDAO/daohaus-rage/blob/master/.github/ISSUE_TEMPLATE/rage-report.md)
+
 ## Goals
 
 - What are the goals for the rage?
