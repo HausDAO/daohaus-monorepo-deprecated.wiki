@@ -1,35 +1,43 @@
 ## Goals
 
-What are the Goals for the Rage? Try to make these as concrete and measurable as possible.
+- What are the goals for the rage?
+
+_Try to make these as concrete and measurable as possible._
 
 ## Experiment Design
 
-What is the Experiment Design?
+- What is the experiment design?
+
+_Consider writing a hypothesis in the format "If we do `X`, then `Z` will be the result."_
 
 ### Thoughts Going In
 
-What are your thoughts as you're approaching the Rage? 
+- What are your thoughts approaching the wage?
+- What assumptions are we making?
 
 ## Expected Results 
 
-Do you have any thoughts on the expected results for this Rage? Are you testing any of your thoughts/assumptions on the expected results?
+- What do you expect to happen in this rage?
+- Are you testing any of your thoughts/assumptions for the expected results?
 
 ## Learnings/Actual Results
 
-What were the learnings/actual results? How did this compare to what was expected? 
-This section is likely the bulk of the Rage Report and can be split into multiple sections.
+- What were the learnings/actual results of this rage?
+- How did this compare to what was expected? 
 
-## Next Steps / Future Rages
+_This section is likely the bulk of the Rage Report and can be split into multiple sections._
 
-What are the next steps now that this is complete?
-Does this inform any future Rages?
-Is this ready for Sage, or is it finished after this initial Rage?
+## Next Steps/Future Rages
 
-## (Optional) Technical Notes / Obstacles Overcome
+- What are the next steps now that this is complete?
+- Does this inform any future rages?
+- Is this ready for sage, or is it finished after this initial rage?
 
-What key technical challenges were overcome? What are notes to future developers who are building from this Rage?
+## (Optional) Technical Notes/Obstacles Overcome
 
-## Key Observations
+- What key technical challenges were overcome?
+- What are notes to future developers who are building from this rage?
 
-What are the key takeaways for folks skimming the Rage Report?
+## Key Observations (tl;dr)
 
+- What are the key takeaways for folks skimming the Rage Report?
