@@ -39,7 +39,23 @@ For developer focused information about our git processes, check out the [Git Wo
     - If it needs design and there aren't already design files -> **Design**
         - Not all issues may require design, so some may move into **Spec** right away
 
+<img width="244" alt="image" src="https://user-images.githubusercontent.com/522182/165830271-3077a6bd-c807-4edd-bf76-af832d5d96ae.png">
+
+- Description: Short description of the feature
+- Criteria: How will we know it is done?
+- Requirements:  (Components, Data)
+
+### Discovery
+
+- User Story
+- Scenarios
+- Considerations
+
 ### Design
+
+- Flows
+- Mockups
+- Specifications
 
 Design has their own processes and workflows, so this is mainly indicators about how to sync up on hand off to Development
 
