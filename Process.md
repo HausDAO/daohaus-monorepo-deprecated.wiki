@@ -48,7 +48,6 @@ For developer focused information about our git processes, check out the [Git Wo
 ### Discovery
 
 - User Story
-- Scenarios
 - Considerations
 
 ### Design
@@ -72,6 +71,8 @@ Design has their own processes and workflows, so this is mainly indicators about
 - Design team can decide if they want their work to also move to **In Progress**
 
 ### [Specification](https://github.com/HausDAO/daohaus-monorepo/wiki/Specification)
+
+- Scenarios
 
 ### [Development](https://github.com/HausDAO/daohaus-monorepo/wiki/Development)
 
