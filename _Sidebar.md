@@ -18,6 +18,7 @@
 - [Invisible Suburbs](https://github.com/HausDAO/daohaus-monorepo/wiki/Projects#invisible-suburbs)
 - [Milestones](https://github.com/HausDAO/daohaus-monorepo/wiki/Milestones)
 - [ToDo](https://github.com/HausDAO/daohaus-monorepo/wiki/ToDo)
+- [Future Specs](https://github.com/HausDAO/daohaus-monorepo/wiki/Future-Specs)
 
 ## [Process](https://github.com/HausDAO/daohaus-monorepo/wiki/Process)
 
