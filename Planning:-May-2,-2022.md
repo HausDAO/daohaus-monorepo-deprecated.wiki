@@ -35,7 +35,7 @@
 
 - [blocked](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3Ahub+label%3Ablocked)
 - [ready-for-dev](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3A%22ready-for-dev%22)
-- [connect-wallet](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3A%22connect-wallet%22)
+- [daohaus-connect](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3A%22daohaus-connect%22)
 - [hub](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3Ahub)
 - [contracts](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3Acontracts)
 - [haus-components](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3A%22haus-components%22)
@@ -48,6 +48,30 @@
 
 ### Notes
 
+#### [daohaus-connect](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3A%22daohaus-connect%22)
+
+- Should make it a goal to aim for smaller packages
+- DAOhaus Connect should probably stand alone
+- Considering what can be done to install parts of the Feature UI package rather than the whole thing
+- [x] Change `connect-wallet` tags to `daohaus-connect`
+
+#### [hub](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3Ahub)
+
+- @Keating#5157 is blocked on [Data: Ceramic (Basic Profile)](https://github.com/HausDAO/daohaus-monorepo/issues/92)
+- [ ] Schedule meeting to discuss updates and sync with Design
+
+#### [contracts](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3Acontracts)
+
+- Function for [estimated gas](https://github.com/HausDAO/daohaus-monorepo/issues/90) is in Review
+- MCV has offered to sponsor an audit
+- @dan13ram#7722 is getting up-to-speed on contracts and adding Scribble annotation for Consensys Fuzzing
+- @billw#2534 is interested in helping out with [docs](https://baal-docs.vercel.app/)
+
+#### [haus-components](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3A%22haus-components%22)
+
+- [ ] Schedule meeting to make some decisions on state management
+- [ ] Break down [daohaus-connect UI states](https://github.com/HausDAO/daohaus-monorepo/issues/113) into multiple issues
+
 ### ToDo
 
-- [ ] Share notes in Magesmiths
+- [x] Share notes in Magesmiths
