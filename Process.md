@@ -16,6 +16,7 @@ We intend to start with this approach and refine and iterate and see if we exper
 <img width="1263" alt="workflow-screenshot" src="https://user-images.githubusercontent.com/522182/157773449-96dc4d18-9426-4b6c-8254-144c229162a2.png">
 
 - Backlog
+- Discovery
 - Design
 - [Specification](https://github.com/HausDAO/daohaus-monorepo/wiki/Specification)
 - [Development](https://github.com/HausDAO/daohaus-monorepo/wiki/Development)
@@ -38,8 +39,6 @@ For developer focused information about our git processes, check out the [Git Wo
     - If design is already available (or it doesn't need design) -> **Spec**
     - If it needs design and there aren't already design files -> **Design**
         - Not all issues may require design, so some may move into **Spec** right away
-
-<img width="244" alt="image" src="https://user-images.githubusercontent.com/522182/165830271-3077a6bd-c807-4edd-bf76-af832d5d96ae.png">
 
 - Description: Short description of the feature
 - Criteria: How will we know it is done?
