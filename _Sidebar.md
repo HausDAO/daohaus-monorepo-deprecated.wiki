@@ -24,6 +24,7 @@
 
 - [Modes](https://github.com/HausDAO/daohaus-monorepo/wiki/Process#modes)
 - [Workflow](https://github.com/HausDAO/daohaus-monorepo/wiki/Process#workflow)
+- [Git Workflow](https://github.com/HausDAO/daohaus-monorepo/wiki/Git-Workflow)
 - [Rage Reports](https://github.com/HausDAO/daohaus-monorepo/wiki/Rage#rage-reports)
 - [Research](https://github.com/HausDAO/daohaus-monorepo/wiki/Research)
 
