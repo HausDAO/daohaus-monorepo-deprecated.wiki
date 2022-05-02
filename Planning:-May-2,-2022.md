@@ -39,6 +39,7 @@
 ### Thoughts
 
 - Notify team when creating new issues
+- Make sure decisions are documented and shared with team
 
 ### Notes
 
