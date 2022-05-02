@@ -15,11 +15,15 @@
 
 <img width="239" alt="invisible-suburbs-done" src="https://user-images.githubusercontent.com/522182/166258544-1724c6e1-95c1-45fd-bdaf-7b5791c4f183.png">
 
-#### `daohaus-monorepo`
+#### [`daohaus-monorepo`](https://github.com/HausDAO/daohaus-monorepo/)
+
+- [Pulse](https://github.com/HausDAO/daohaus-monorepo/pulse)
 
 <img width="908" alt="daohaus-monorepo-insights" src="https://user-images.githubusercontent.com/522182/166257795-2e818e5d-b356-4993-b875-7680e24baf8d.png">
 
-#### `daohaus-rage`
+#### [`daohaus-rage`](https://github.com/HausDAO/daohaus-rage/)
+
+- [Pulse](https://github.com/HausDAO/daohaus-rage/pulse)
 
 <img width="908" alt="daohaus-rage-insights" src="https://user-images.githubusercontent.com/522182/166258058-1c87ca9a-24fd-43ae-86f6-6f7634abeb7b.png">
 
