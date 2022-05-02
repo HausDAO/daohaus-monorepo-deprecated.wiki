@@ -4,7 +4,7 @@
 ### Priorities for This Week
 
 - [ready-for-dev](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3A%22ready-for-dev%22)
-- [connect-wallet](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3A%22connect+wallet%22)
+- [connect-wallet](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3A%22connect-wallet%22)
 - [hub](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3Ahub)
 - [contracts](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3Acontracts)
 - [haus-components](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3A%22haus-components%22)
