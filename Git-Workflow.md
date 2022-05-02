@@ -28,6 +28,13 @@ We don't have any set styleguide in place for commit messages, but we try to kee
 
 ## Pull Requests
 
+- Generally, try to keep pull requests as small as possible. This helps with review and legibility
+- When ready to make a PR, fill out the PR template and **please link the issue closed by the PR**
+- Keeping your feature branch up to date and having clean, descriptive commits will help with review and legibility
 
-## 
+## Review
+
+For an overview of our review process, check out [our Wiki page on our Review process](https://github.com/HausDAO/daohaus-monorepo/wiki/Review).
+
+
 
