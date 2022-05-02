@@ -6,6 +6,8 @@ Our git workflow is evolving as our team and processes change, so this will alwa
 
 ## Branching Process
 
+Before starting make sure that you have the most recent codebase running locally! Our default branch is `develop` regardless of which package you're working on in the monorepo!
+
 - Create feature branches from `develop` -- this is our default branch in both the Sage and Rage monorepos
 - Prefix feature branches such as `feature/{name}` where `{name}` is what you're working on:
   - Example: `feature/haus-price-component`
@@ -29,12 +31,15 @@ We don't have any set styleguide in place for commit messages, but we try to kee
 ## Pull Requests
 
 - Generally, try to keep pull requests as small as possible. This helps with review and legibility
-- When ready to make a PR, fill out the PR template and **please link the issue closed by the PR**
 - Keeping your feature branch up to date and having clean, descriptive commits will help with review and legibility
+- When ready to make a PR, fill out the PR template and **please link the issue closed by the PR**
+  - One of the most important pieces of information in the template is if you've installed specific packages. Noting this (and any other instructions for reviewers) will help streamline our process!
+
 
 ## Review
 
 For an overview of our review process, check out [our Wiki page on our Review process](https://github.com/HausDAO/daohaus-monorepo/wiki/Review).
 
+Ideally we're able to review and merge within 24 hours so that feature branches don't get too far behind. One way to help move this process a long is to keep PRs focused on a single issue/feature/fix. This way we'll be able to review and merge in much faster, and it also makes the reversion process smoother if we need to revert.
 
 
