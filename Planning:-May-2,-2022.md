@@ -34,7 +34,7 @@
 - [hub](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3Ahub)
 - [contracts](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3Acontracts)
 - [haus-components](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3A%22haus-components%22)
-- Process updates
+- Process updates (Discovery, [Git Workflow](https://github.com/HausDAO/daohaus-monorepo/wiki/Git-Workflow), [Review Process](https://github.com/HausDAO/daohaus-monorepo/issues/32)
 
 ### Thoughts
 
