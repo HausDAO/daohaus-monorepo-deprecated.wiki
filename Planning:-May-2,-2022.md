@@ -29,6 +29,10 @@
 
 ### Priorities for This Week
 
+#### Design
+
+#### Development
+
 - [blocked](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3Ahub+label%3Ablocked)
 - [ready-for-dev](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3A%22ready-for-dev%22)
 - [connect-wallet](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3A%22connect-wallet%22)
@@ -44,4 +48,6 @@
 
 ### Notes
 
-#### ToDo
+### ToDo
+
+- [ ] Share notes in Magesmiths
