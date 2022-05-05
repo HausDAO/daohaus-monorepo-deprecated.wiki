@@ -1,9 +1,9 @@
 ## Agenda
 
-- [Strategy Session]()
-- [Feedback on Planning]()
-- [Discovery Process]()
-- [Priorities for Next Week]()
+- [Strategy Session](https://github.com/HausDAO/daohaus-monorepo/wiki/Pre-Planning:-May-5,-2022#strategy-session)
+- [Feedback on Planning](https://github.com/HausDAO/daohaus-monorepo/wiki/Pre-Planning:-May-5,-2022#feedback-on-planning)
+- [Discovery Process](https://github.com/HausDAO/daohaus-monorepo/wiki/Pre-Planning:-May-5,-2022#discovery-process)
+- [Priorities for Next Week](https://github.com/HausDAO/daohaus-monorepo/wiki/Pre-Planning:-May-5,-2022#priorities-for-next-week)
 
 ## Strategy Session
 
