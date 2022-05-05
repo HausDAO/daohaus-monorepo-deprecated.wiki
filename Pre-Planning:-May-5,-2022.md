@@ -1,6 +1,11 @@
 ## Agenda
 
-### Strategy Session
+- [Strategy Session]()
+- [Feedback on Planning]()
+- [Discovery Process]()
+- [Priorities for Next Week]()
+
+## Strategy Session
 
 - Was more related to organizational structure than product vision and strategy
 - Good conversation but hard to follow
@@ -14,7 +19,7 @@
 - Ultimately there are multiple roads we can go down
 - RevGen needs prioritization
 
-#### What do Dragon's need from Product Vision & Strategy
+### What do Dragon's need from Product Vision & Strategy
 
 This group may become our Stakeholder
 
@@ -25,13 +30,13 @@ Need time in bi-weekly agenda to present the outputs of Pre-planning
 
 **Pre-planning > Product Vision & Strategy > Planning**
 
-### Feedback on Planning
+## Feedback on Planning
 
 - New format by project made it much more consumable
 - Was nice to include v2
 - Pulse screenshots are best proxy for work done in previous week
 
-### Discovery Process
+## Discovery Process
 
 - Synchronous conversation is the best way to get these ideas out
 - This is the Dragon magic
@@ -40,17 +45,17 @@ Need time in bi-weekly agenda to present the outputs of Pre-planning
 - Flows, views, features
 - Consider adding target segment to Discovery portion of the issue template
 
-#### ToDo
+## ToDo
 
 - [ ] Add headings from issues in Discovery to the issue template 
 - [ ] Schedule recurring Discovery meeting
 
-### Blockers
+## Blockers
 
 - Ceramic does not play well with Jest
 - Keating is talking to Ceramic
 
-### Issues
+## Issues
 
 - Self-assigning Issue in Specification
 - A lot of work ready
@@ -59,20 +64,20 @@ Need time in bi-weekly agenda to present the outputs of Pre-planning
 - Eventually consider WIP limits
 - May need estimation to account for some of the Issues that have been expanding in scope
 
-### Opportunities
+## Opportunities
 
 - Speak to Brian next week
 
-### Priorities for Next Week
+## Priorities for Next Week
 
 - Ship [`daohaus-connect`](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3A%22daohaus-connect%22)
 - Continue building [`haus-components`](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3A%22daohaus-connect%22+label%3A%22haus-components%22)
 - Clear the board
 
-### Questions
+## Questions
 
 - How do we account for Vision, Missions and Projects in an non-hierarchical and decentralized way?
 
-### Notes
+## Notes
 
-### Issues
+## Issues
