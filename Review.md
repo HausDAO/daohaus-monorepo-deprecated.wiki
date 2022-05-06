@@ -18,6 +18,11 @@ Review looks different for each category of work being done. As we move toward s
 - If there is need for a larger discussion [create a Discussion thread](https://github.com/HausDAO/daohaus-monorepo/discussions)
   - If a larger concern comes up in Review, we can leverage these discussion threads for a conversation about next steps and what we may want to change to get the PR through Review
 
+**Upon Successful Review** 
+- We're not currently moving into Testing, so if the PR passes Review and is *Approved* by *at least 1* reviewer, then the PR can be merged into `develop`
+- When merging, add a comment to the PR that references the initial Issue with a message such as "This PR closes #1"
+- After doing that the original Issue can be moved to **Done**
+
 #### Inputs (Research and Rage Reports)
 
 - Link to the Rage Report (or Research document) and the GitHub issue
