@@ -15,6 +15,7 @@ Review looks different for each category of work being done. As we move toward s
 - For Rage, we should aim to check that the Rage experiment covers the areas set out in the Rage Report
 - For Sage, we should be taking a deeper look at code quality, scalability, and sustainability
 - For any changes involving UI, we'll want to include the Design team either synchronously (in a pair session for larger changes) or asynchronously (via a deployed Storybook or preview branch, if possible)
+- If there is need for a larger discussion [create a Discussion thread](https://github.com/HausDAO/daohaus-monorepo/discussions)
 
 #### Inputs (Research and Rage Reports)
 
