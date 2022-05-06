@@ -3,6 +3,8 @@ Review looks different for each category of work being done. As we move toward s
 #### Inputs (Code Changes)
 
 - Pull Request with completed template (be sure to link the connected GitHub issue as well)
+  - The PR template is automatically used when making a PR from `develop` -- here's a [link if you want to check it out](https://github.com/HausDAO/daohaus-monorepo/blob/develop/.github/pull_request_template.md)
+  - Please be sure to fill out the details, especially linking to the connected issue
 - Folks will self-assign to review the PR, and we can determine how many reviewers we would like for Rage and Sage
 
 #### Review Process (Code Changes)
