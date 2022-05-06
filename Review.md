@@ -16,6 +16,7 @@ Review looks different for each category of work being done. As we move toward s
 - For Sage, we should be taking a deeper look at code quality, scalability, and sustainability
 - For any changes involving UI, we'll want to include the Design team either synchronously (in a pair session for larger changes) or asynchronously (via a deployed Storybook or preview branch, if possible)
 - If there is need for a larger discussion [create a Discussion thread](https://github.com/HausDAO/daohaus-monorepo/discussions)
+  - If a larger concern comes up in Review, we can leverage these discussion threads for a conversation about next steps and what we may want to change to get the PR through Review
 
 #### Inputs (Research and Rage Reports)
 
