@@ -13,7 +13,7 @@
 - [daohaus-monorepo](https://github.com/HausDAO/daohaus-monorepo/blob/develop/.github/pull_request_template.md)
 - [daohaus-rage](https://github.com/HausDAO/daohaus-rage/blob/master/.github/pull_request_template.md)
 
-## Workflows
+## [Workflows](https://github.com/HausDAO/daohaus-monorepo/wiki/Git-Workflow)
 
 - [daohaus-rage/deploy](https://github.com/HausDAO/daohaus-rage/blob/master/.github/workflows/deploy.yaml)
 - [daohaus-monorepo/ci/develop](https://github.com/HausDAO/daohaus-monorepo/blob/develop/.github/workflows/ci_develop.yaml)
