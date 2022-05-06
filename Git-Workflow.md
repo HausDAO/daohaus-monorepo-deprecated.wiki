@@ -34,6 +34,7 @@ We don't have any set styleguide in place for commit messages, but we try to kee
 - Keeping your feature branch up to date and having clean, descriptive commits will help with review and legibility
 - When ready to make a PR, fill out the PR template and **please link the issue closed by the PR**
   - One of the most important pieces of information in the template is if you've installed specific packages. Noting this (and any other instructions for reviewers) will help streamline our process!
+  - Here is a [link to our PR template](https://github.com/HausDAO/daohaus-monorepo/blob/develop/.github/pull_request_template.md).
 
 
 ## Review
