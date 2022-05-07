@@ -9,6 +9,7 @@ Rages are about testing new ideas, tools and processes fast! They are about lear
 - [Summoner](https://github.com/HausDAO/daohaus-monorepo/wiki/Rage-Report:-Summoner)
 - [DAO Content through Poster, Contract Events, and The Graph.](https://github.com/HausDAO/daohaus-monorepo/wiki/Rage-Report:-DAO-Content-through-Poster,-Contract-Events,-and-The-Graph.) 
 - [Polling, Subscribing, urql, and Apollo](https://github.com/HausDAO/daohaus-monorepo/wiki/Rage-Report:-Polling,-Subscribing,-urql,-and-Apollo)
+- [Subgraph in monorepo](https://github.com/HausDAO/daohaus-monorepo/wiki/Subgraph-in-monorepo-rage-report)
 - [Baal CLI](https://hackmd.io/@daohaus/B1IltXsmc) (HackMD)
 - [Haus SDK Spec](https://hackmd.io/wtDwRLeVTsepeDjeiQ0lyg?view) (HackMD)
 - [Minion Safe WalletConnect](https://hackmd.io/@Dekan/ryb01HnV9) (HackMD)
