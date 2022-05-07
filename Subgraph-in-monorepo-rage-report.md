@@ -1,52 +1,28 @@
 ---
-name: Rage Report
-about: Document the madness of your research
-title: ''
+name: Subgraph in the monorepo
+about: Supporting a new development use case in nx
+title: 'Subgraph in the monorepo'
 labels: rage, report
-assignees: ''
+assignees: 'Keating'
 
 ---
 
 ## Goals
 
-- What are the goals for the rage?
-
-_Try to make these as concrete and measurable as possible._
-
-## Experiment Design
-
-- What is the experiment design?
-
-_Consider writing a hypothesis in the format "If we do `X`, then `Z` will be the result."_
+- Determine whether we can support a subgraph in the monorepo
+- Determine how difficult it is to support advanced use cases with custom plugins
 
 ### Thoughts Going In
 
-- What are your thoughts approaching the rage?
-- What assumptions are we making?
-
-## Expected Results 
-
-- What do you expect to happen in this rage?
-- Are you testing any of your thoughts/assumptions for the expected results?
+- That it would be relatively easy to implement existing tooling for subgraphs with a custom nx plugin
 
 ## Learnings/Actual Results
 
-- What were the learnings/actual results of this rage?
-- How did this compare to what was expected? 
+There were two main learnings
 
-_This section is likely the bulk of the Rage Report and can be split into multiple sections._
+1. Leveraging the "@nrwl/workspace:run-commands" plugin can be a quick way to validate a workflow with nx. Also, custom plugin commands can be built after the flow is fully understood with "@nrwl/workspace:run-commands".
+1. When creating complex executors for a new technology like the graph it is helpful to create generators first and work off of an example within the plugins repo. In this rage I built the plugins in a separate repo from the rage repo. It may also be helpful to build the plugins within the monorepo.
 
 ## Next Steps/Future Rages
 
-- What are the next steps now that this is complete?
-- Does this inform any future rages?
-- Is this ready for sage, or is it finished after this initial rage?
-
-## (Optional) Technical Notes/Obstacles Overcome
-
-- What key technical challenges were overcome?
-- What are notes to future developers who are building from this rage?
-
-## Key Observations (tl;dr)
-
-- What are the key takeaways for folks skimming the Rage Report?
+- Integrate the subgraph in the sage monorepo
