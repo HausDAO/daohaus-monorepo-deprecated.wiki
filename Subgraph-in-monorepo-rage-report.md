@@ -1,11 +1,10 @@
----
+```
 name: Subgraph in the monorepo
 about: Supporting a new development use case in nx
 title: 'Subgraph in the monorepo'
 labels: rage, report
 assignees: 'Keating'
-
----
+```
 
 ## Goals
 
