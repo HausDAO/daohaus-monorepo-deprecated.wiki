@@ -8,3 +8,9 @@
 - Components are getting customized
 - Maybe we should take a rage approach first and then come back through to clean up
 - Rage pass will help identify components that are not yet in Figma or Storybook
+
+### New Projects
+
+- UberHaus on-boarding app
+- Hydra DAO user interface
+
