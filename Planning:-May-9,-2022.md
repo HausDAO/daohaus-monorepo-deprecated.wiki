@@ -72,6 +72,56 @@ Are there any high priority bugs that need to be squashed this week?
 
 ### Notes
 
+#### Robot Apartments
+
+- Lit Protocol Integration: 
+    - Blocked -- Keating has reached out to Lit but hasn't heard back yet and is going to follow up
+- Website:
+    - Documentation is ongoing
+
+#### Invisible Suburbs
+
+- 10 issues closed out last week and 7 merged PRs
+- 15 issues added
+- **DAOhaus Connect** and **Hub**
+    - Having issue with Ceramic, but Sam and Keating have figured a way to move forward with Hub development without needing to fully resolve the Jest issues
+    - For Connect there are functions to get ENS domains but we'll have to add the Ceramic functionality after this is resolved
+    - Create new issue for what can't be resolved (Jest)
+    - Goal is to ship the DAOhaus Connect Alpha feature package this week
+
+#### Design
+
+- Summoner
+    - Color explorations for Summoner
+        - Will be sharing the colors in a poll for folks to see
+    - Sam and JP doing fully detailed feature speccing for the user stories and scenarios
+- Hub:
+    - Iterations based on feedback from last week's sync
+        - After this, will be ready for detailed Figma specs and component library work
+    - Exploration with `react-table` this week
+
+#### Contracts
+
+- PRs have been merged into the main branch but Bill has another branch with cleanup that needs to be detangled and merged into `baal-zodiac`
+    - May be worth deploying to Rinkeby to make sure it's not too big
+    - Contains `Events` that'll likely need subgraph updates
+
+#### Uberhaus
+
+- Uberhaus flow has changed, so will need updates around removal of the *Allies* page in v2
+    - Let's remove it!
+- May need to get some dedicated time to get some updates
+    - Updates may be able to be made as a separate onboarding app
+    - Basically the Yeeter with a few more options
+    - Jam session this week to spec about deprecating things in v2 and start speccing this out
+
+
 ### ToDo
 
 - [ ] Share notes in Magesmiths
+- [ ] Create Ceramic/Jest issue
+- [ ] Create component naming issue
+- [ ] Ensure that the Hub specs are updated and see what can be pulled out into the component library as molecules
+- [ ] Create `react-table` exploration issue
+- [ ] v2: Card to remove the *Allies* page due to UberHaus updates
+- [ ] Schedule time to deprecate/spec out onboarding app for the v2 based on UberHaus updates
