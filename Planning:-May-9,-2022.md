@@ -10,7 +10,7 @@
 
 ##### Last Week
 
-- 1 Issue Opene
+- 1 Issue Open
 - 0 Issues Closed
 
 ##### Total
