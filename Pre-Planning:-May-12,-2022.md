@@ -2,7 +2,7 @@
 
 ### Rage v. Sage
 
-- Still some concerns about dev being ahead of design
+- Still some [concerns](https://discord.com/channels/709210493549674598/946177876905037894/973274420695142400) about dev being ahead of design
 - Increasing coordination costs with back and forth communication and waiting on decisions
 - Devs are having to coordinate across apps
 - Components are getting customized
