@@ -129,7 +129,7 @@ Are there any high priority bugs that need to be squashed this week?
 
 ### ToDo
 
-- [ ] Share notes in Magesmiths
+- [x] Share notes in Magesmiths
 - [x] Create Ceramic/Jest issue
 - [ ] Create component naming issue
 - [ ] Ensure that the Hub specs are updated and see what can be pulled out into the component library as molecules
