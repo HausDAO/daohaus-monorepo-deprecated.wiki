@@ -55,8 +55,11 @@ Are there any high priority bugs that need to be squashed this week?
 
 #### Design
 
-- [summoner](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=summoner+label%3Asummoner)
 - [hub](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3Ahub)
+
+#### Specification
+
+- [summoner](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=summoner+label%3Asummoner)
 
 #### Development
 
@@ -93,9 +96,10 @@ Are there any high priority bugs that need to be squashed this week?
 
 - Summoner
     - Color explorations for Summoner
+        - Close to final options
         - Will be sharing the colors in a poll for folks to see
     - Sam and JP doing fully detailed feature speccing for the user stories and scenarios
-- Hub:
+- Hub
     - Iterations based on feedback from last week's sync
         - After this, will be ready for detailed Figma specs and component library work
     - Exploration with `react-table` this week
@@ -103,6 +107,7 @@ Are there any high priority bugs that need to be squashed this week?
 #### Contracts
 
 - PRs have been merged into the main branch but Bill has another branch with cleanup that needs to be detangled and merged into `baal-zodiac`
+    - Still have some conflicts to resolve in Bill's branch (Can't get tests to run)
     - May be worth deploying to Rinkeby to make sure it's not too big
     - Contains `Events` that'll likely need subgraph updates
 
@@ -113,8 +118,14 @@ Are there any high priority bugs that need to be squashed this week?
 - May need to get some dedicated time to get some updates
     - Updates may be able to be made as a separate onboarding app
     - Basically the Yeeter with a few more options
+    - May use v2 components or a RaidGuild design
     - Jam session this week to spec about deprecating things in v2 and start speccing this out
 
+#### Hydra
+
+- MCV
+- Willing to pay for audit
+- Need 1-off UI
 
 ### ToDo
 
