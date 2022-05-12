@@ -1,4 +1,11 @@
-## Topics
+## Agenda
+
+- Emotional Check-in
+- Open Discussion (comments, questions, and concerns)
+- Are we making progress?
+- Priorities for Next Week
+
+## Potential Topics
 
 ### Rage v. Sage
 
@@ -14,3 +21,34 @@
 - UberHaus on-boarding app
 - Hydra DAO user interface
 
+## ToDo
+
+- [ ] Add headings from issues in Discovery to the issue template 
+- [ ] Schedule recurring Discovery meeting
+
+## Blockers
+
+## Issues
+
+- Self-assigning Issue in Specification
+- A lot of work ready
+- Do not have to feel pressure to create more work
+- Focus on clearing up bottlenecks
+- Eventually consider WIP limits
+- May need estimation to account for some of the Issues that have been expanding in scope
+
+## Opportunities
+
+- Speak to Brian next week
+
+## Priorities from Last Week
+
+- Ship [`daohaus-connect`](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3A%22daohaus-connect%22)
+- Continue building [`haus-components`](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3A%22daohaus-connect%22+label%3A%22haus-components%22)
+- Clear the board
+
+## Priorities for Next Week
+
+## Questions
+
+## Notes
