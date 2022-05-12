@@ -8,7 +8,7 @@ This document outlines how to setup your local development environment when work
 
 Our monorepos use [Nx](https://nx.dev/) as a build system and for scaffolding. A good place to start if you've never used.
 
-`npm i -g nx`
+`npm install -g nx`
 
 ## Creating Rage Apps
 
