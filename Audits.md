@@ -110,3 +110,32 @@ Request submitted on March 15, 2022
 ## Gnosis Audit Team
 
 Auryen said they would be ready to rock in two-weeks on March 28, 2022
+
+## [Macro](https://0xmacro.com/)
+
+Conversation with David Goldberg on May 11, 2022
+
+Has long history in the space. They run a school and provide auditing services.
+
+Cannot provide an estimate until code is locked.
+
+- Do not have bandwidth until July
+- Most likely will take two weeks to product preliminary report with recommended changes
+- Final report with resolutions
+- ~$25,000 per audit week
+- 1 Lead Engineer
+
+## [Spearbit](https://spearbit.com/)
+
+Conversation with Moise (Lead Account Manager) and Moise on May 13, 2022
+
+Core team services a community of researchers. Do not book further than two months out. Can generally start two weeks from pitch. Teams are composed of Lead Researchers, Security Researchers and Apprentices.
+
+- Lock code
+- Provide timeline and budget
+- Pitch to the community
+- Review complexity and scope
+- After project kicks off communication and updates are done in real-time over Discord and GitHub.
+- Team remains available for two-weeks after report is published
+
+
