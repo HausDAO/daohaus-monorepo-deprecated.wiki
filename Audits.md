@@ -113,7 +113,11 @@ Auryen said they would be ready to rock in two-weeks on March 28, 2022
 
 ## [Macro](https://0xmacro.com/)
 
-Conversation with David Goldberg on May 11, 2022
+### Reply from DG on May 13, 2022
+
+"we estimate 3 weeks for the audit. We'd be able to get started first week of July (since July 4 is a holiday, Tuesday July 5) finishing on Tuesday July 26. I messaged Peter Pan about it and he said the timing works and that he's good with it and at the end of the day its your call whether you want to move forward. Would this timing work for you? Let me know your thoughts. Happy to jump on another call if you want"
+
+### Conversation with David Goldberg on May 11, 2022
 
 Has long history in the space. They run a school and provide auditing services.
 
@@ -127,7 +131,7 @@ Cannot provide an estimate until code is locked.
 
 ## [Spearbit](https://spearbit.com/)
 
-Conversation with Moise (Lead Account Manager) and Alex on May 13, 2022
+### Conversation with Moise (Lead Account Manager) and Alex on May 13, 2022
 
 Core team services a community of researchers. Do not book further than two months out. Can generally start two weeks from pitch. Teams are composed of Lead Researchers, Security Researchers and Apprentices.
 
