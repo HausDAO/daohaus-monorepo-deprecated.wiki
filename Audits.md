@@ -127,7 +127,7 @@ Cannot provide an estimate until code is locked.
 
 ## [Spearbit](https://spearbit.com/)
 
-Conversation with Moise (Lead Account Manager) and Moise on May 13, 2022
+Conversation with Moise (Lead Account Manager) and Alex on May 13, 2022
 
 Core team services a community of researchers. Do not book further than two months out. Can generally start two weeks from pitch. Teams are composed of Lead Researchers, Security Researchers and Apprentices.
 
