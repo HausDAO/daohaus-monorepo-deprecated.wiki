@@ -135,23 +135,17 @@ Are there any high priority bugs that need to be squashed this week?
 #### Design
 
 - Implementing global styles into the Pattern Library
-- Finalizing Hub designs and different states
-- [Transaction Pending UX/U](https://github.com/HausDAO/daohaus-monorepo/issues/17)
-
-- Summoner refinements
-- Discovery work being done for the Proposals for Core UI
-- Hub Alpha sync in design meeting
-    - Going through all of the different states that were identified in the initial user stories sync
-- Working on the global styles and UI 
     - Global banners, notifications, etc.
     - General layout
+- Finalizing Hub designs and different states
+- [Transaction Pending UX/U](https://github.com/HausDAO/daohaus-monorepo/issues/17)
 - What do we want to do for spinners for loading states?
     - Spinners? Skeletons?
     - Skeletons are useful when there is a data shape, but we'll still want to leverage spinners when we don't know what the data shape is / when an entire page is loading
 
 #### Discovery
 
-- Working on prototypes around proposals
+- Working on prototypes around proposals for Core UI
 
 ### Priorities for This Week
 
