@@ -1,8 +1,12 @@
 ## Agenda
 
-### [Robot Apartments](https://github.com/orgs/HausDAO/projects/4/views/2)
+### v2: [Robot Apartments](https://github.com/orgs/HausDAO/projects/4/views/2)
 
 #### Moloch Token Wrapper
+
+- Wraps around shares to integrate with tools such as Clarity
+- Usecase: Tools that support ERC20 but not Moloch shares
+- Has been used in Wargames by wrapping the FederationDAO so that Collabland detects the Loot
 
 ![new-boost](https://user-images.githubusercontent.com/522182/168634893-44f1ee37-e4e9-4592-8c1c-43a6c2844a87.png)
 
@@ -23,6 +27,16 @@
 
 Are there any high priority bugs that need to be squashed this week?
 
+- Ceramic node we're using is no longer working so we may need to deploy our own node -- we may want to spin up our own node for this
+- Switch to new endpoint so that we're functional today
+
+### Other
+
+#### Poster UX Review
+
+- Still in triage, but looking for interested folks on this
+- Lower priority than bug triage but could be good first issue for new devs
+
 #### [daohaus-website](https://github.com/HausDAO/daohaus-website)
 
 - [Pulse](https://github.com/HausDAO/daohaus-website/pulse)
@@ -38,7 +52,7 @@ Are there any high priority bugs that need to be squashed this week?
 
 - 6 Open Issues
 
-### [Invisible Suburbs](https://github.com/orgs/HausDAO/projects/3/views/3)
+### v3: [Invisible Suburbs](https://github.com/orgs/HausDAO/projects/3/views/3)
 
 #### Done
 
@@ -67,17 +81,22 @@ Are there any high priority bugs that need to be squashed this week?
 
 ##### [`daohaus-connect`](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3A%22daohaus-connect%22)
 
-**This Week**
-
 - [Create Daohaus Connect Unconnected/Connected States](https://github.com/HausDAO/daohaus-monorepo/issues/120)
-- [Create Daohaus Connect Wrong Network States](https://github.com/HausDAO/daohaus-monorepo/issues/121)
+- [Wrong Network States](https://github.com/HausDAO/daohaus-monorepo/issues/121) is built but needs integrating into the context
+- Can be used as it is to connect, so we can roll it out for testing and also build & refine the atoms in parallel
+- PRs coming through soon
+- Will be moving into error handling, toasts, and avatars after these
 - Have a list of new issues that need to be created
+- State spec brainstorming
 
 ##### [`hub`](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3Ahub)
 
 - Making good progress
-- Sync with design this Tuesday
+- Main UI components implemented
+- Design review during component sync
 - Sync on ops this Wednesday
+- This week focusing on data pipeline (working on handling the aggregated data points)
+    - Potentially via Lambdas or a Kubernetes config to do the processing
 - Missing toolbar
 - Connect to real data with DAOhaus Connect
 
@@ -85,6 +104,8 @@ Are there any high priority bugs that need to be squashed this week?
 
 - Draft PR from Agnes
 - Refactor wrapper
+    - Rowdy and Jord synced with question on passing arrays into the wrapper components
+- Checkbox is ready to go -- will make a PR without the wrapped version
 - Sync on table component 
 
 ##### [`contracts`](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3Acontracts)
@@ -108,12 +129,25 @@ Are there any high priority bugs that need to be squashed this week?
 
 - Working on getting aligned on Summoner details
     - Will require outputs from this week's Ops sync
+- Detailed issues for Summoner Alpha this week
+- Reviewing component library tickets to ensure consistency
 
 #### Design
 
 - Implementing global styles into the Pattern Library
 - Finalizing Hub designs and different states
 - [Transaction Pending UX/U](https://github.com/HausDAO/daohaus-monorepo/issues/17)
+
+- Summoner refinements
+- Discovery work being done for the Proposals for Core UI
+- Hub Alpha sync in design meeting
+    - Going through all of the different states that were identified in the initial user stories sync
+- Working on the global styles and UI 
+    - Global banners, notifications, etc.
+    - General layout
+- What do we want to do for spinners for loading states?
+    - Spinners? Skeletons?
+    - Skeletons are useful when there is a data shape, but we'll still want to leverage spinners when we don't know what the data shape is / when an entire page is loading
 
 #### Discovery
 
