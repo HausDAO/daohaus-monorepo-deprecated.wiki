@@ -27,10 +27,13 @@
 
 Are there any high priority bugs that need to be squashed this week?
 
-- Ceramic node we're using is no longer working so we may need to deploy our own node -- we may want to spin up our own node for this
-- Switch to new endpoint so that we're functional today
-
 ### Other
+
+#### Ceramic Node
+
+- No longer working
+- May need our own 
+- Switch to new endpoint so that we're functional today
 
 #### Poster UX Review
 
