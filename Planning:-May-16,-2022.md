@@ -60,28 +60,76 @@ Are there any high priority bugs that need to be squashed this week?
 
 #### [Review](https://github.com/orgs/HausDAO/projects/3/views/3)
 
+- In good shape
+- [Create DAOs Table Component](https://github.com/HausDAO/daohaus-monorepo/issues/107) needs to be merged
+
 #### Development
 
 ##### [`daohaus-connect`](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3A%22daohaus-connect%22)
 
+**This Week**
+
+- [Create Daohaus Connect Unconnected/Connected States](https://github.com/HausDAO/daohaus-monorepo/issues/120)
+- [Create Daohaus Connect Wrong Network States](https://github.com/HausDAO/daohaus-monorepo/issues/121)
+- Have a list of new issues that need to be created
+
 ##### [`hub`](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3Ahub)
 
-##### [`haus-components`](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3A%22daohaus-connect%22+label%3A%22haus-components%22)
+- Making good progress
+- Sync with design this Tuesday
+- Sync on ops this Wednesday
+- Missing toolbar
+- Connect to real data with DAOhaus Connect
+
+##### [`haus-components`](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3A%22haus-components%22)
+
+- Draft PR from Agnes
+- Refactor wrapper
+- Sync on table component 
 
 ##### [`contracts`](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3Acontracts)
 
-##### [`blocked`](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3Ahub+label%3Ablocked)
+- Delaying audits
+- Impact Summoner
+- Will require Subgraph updates
+
+##### `blocked`
+
+**[v2](https://github.com/orgs/HausDAO/projects/4/views/2?filterQuery=label%3Ablocked)**
+
+- [Lit Integration Boost](https://github.com/HausDAO/daohaus-app/issues/1774)
+- [DAOHaus + Harmony One Integration](https://github.com/HausDAO/daohaus-app/pull/1433)
+
+**[v3](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3A%22blocked%22)**
+
+- None
 
 #### Specification
 
+- Working on getting aligned on Summoner details
+    - Will require outputs from this week's Ops sync
+
 #### Design
+
+- Implementing global styles into the Pattern Library
+- Finalizing Hub designs and different states
+- [Transaction Pending UX/U](https://github.com/HausDAO/daohaus-monorepo/issues/17)
+
+#### Discovery
+
+- Working on prototypes around proposals
 
 ### Priorities for This Week
 
-- Ship [`daohaus-connect`](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3A%22daohaus-connect%22)
-- Continue building [`hub`](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3Ahub)
-- Finish some [`haus-components`](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3A%22daohaus-connect%22+label%3A%22haus-components%22)
+- Getting close with [`daohaus-connect`](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3A%22daohaus-connect%22)
+- Continue building [`hub`](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3Ahub), sync with design, extract components
+- Finish some [`haus-components`](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3A%22haus-components%22)
 - Resolve merge issues with [`contracts`](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3Acontracts)
+
+### Other Projects
+
+- Rangers working on website update
+    - Will require some comms around what Magesmiths are up to
 
 ### Thoughts
 
@@ -98,6 +146,9 @@ Are there any high priority bugs that need to be squashed this week?
 
 - [ ] Share Planning notes in Magesmiths
 - [ ] Share [May 13 Retro](https://miro.com/app/board/uXjVOASC9bk=/?share_link_id=873136296338) notes
+- [ ] Create issue to connect Hub to real data with DAOhaus Connect
+- [ ] Create issue to refactor wrapper for components
+- [ ] Create new daohaus-connect issues from Jord's list
 
 #### Last Week
 
