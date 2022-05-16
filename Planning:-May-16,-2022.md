@@ -2,6 +2,10 @@
 
 ### [Robot Apartments](https://github.com/orgs/HausDAO/projects/4/views/2)
 
+#### Moloch Token Wrapper
+
+![new-boost](https://user-images.githubusercontent.com/522182/168634893-44f1ee37-e4e9-4592-8c1c-43a6c2844a87.png)
+
 #### [daohaus-app](https://github.com/HausDAO/daohaus-app/)
 
 - [Pulse](https://github.com/HausDAO/daohaus-app/pulse)
