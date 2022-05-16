@@ -175,11 +175,12 @@ Are there any high priority bugs that need to be squashed this week?
 
 #### This Week
 
-- [ ] Share Planning notes in Magesmiths
+- [x] Share Planning notes in Magesmiths
+- [x] Update [Warcamp Weekly](https://hackmd.io/I9Nn3ZVWTmiJ4dbqsljtQA?view) slide
 - [ ] Share [May 13 Retro](https://miro.com/app/board/uXjVOASC9bk=/?share_link_id=873136296338) notes
 - [ ] Create issue to connect Hub to real data with DAOhaus Connect
 - [ ] Create issue to refactor wrapper for components
-- [ ] Create new daohaus-connect issues from Jord's list
+- [ ] Create new `daohaus-connect` issues from Jord's list
 
 #### Last Week
 
