@@ -141,3 +141,6 @@ Core team services a community of researchers. Do not book further than two mont
 - Review complexity and scope
 - After project kicks off communication and updates are done in real-time over Discord and GitHub.
 - Team remains available for two-weeks after report is published
+
+<img width="547" alt="spearbit-quote" src="https://user-images.githubusercontent.com/522182/169326595-1588fbfe-d900-41ea-b52e-c455b6af7216.png">
+
