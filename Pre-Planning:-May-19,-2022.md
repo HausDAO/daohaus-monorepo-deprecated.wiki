@@ -35,7 +35,7 @@
 
 ## Issues
 
-- 
+- Issues missing verbs in issue names are difficult to understand what needs to be done at a glance
 
 ## Opportunities
 
