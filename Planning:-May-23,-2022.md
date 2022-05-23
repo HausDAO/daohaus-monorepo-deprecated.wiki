@@ -10,8 +10,8 @@
 
 ##### Last Week
 
-- 6 New Issues
-- 4 Issues Closed
+- 13 New Issues
+- 6 Issues Closed
 
 **Commits**
 
@@ -22,7 +22,7 @@
 
 ##### Total
 
-- 30 Open Issues
+- 35 Open Issues
 
 Are there any high priority bugs that need to be squashed this week?
 
@@ -92,35 +92,47 @@ Are there any high priority bugs that need to be squashed this week?
 
 ##### [`daohaus-connect`](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3A%22daohaus-connect%22)
 
-- 
+- Clean up board for [`daohaus-connect`](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3A%22daohaus-connect%22)
+- Get Wallet Connect working with `daohaus-connect` [#169](https://github.com/HausDAO/daohaus-monorepo/issues/169)
+- Add tickets for App Switcher
 
 ##### [`haus-components`](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3A%22haus-components%22)
 
-- 
+- All `summoner` components are accounted for
+- Rowdy out this week
 
 ##### [`hub`](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3Ahub)
 
-- 
+- Integrated DAOhaus Connect
+- Indexer infrastructure blocked on account for Kubernetes cluster
+- Woking on table
+- Need to break out hub components and create Issues
 
 ##### [`summoner`](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3Asummoner)
 
-- 
-
-##### [`haus-components`](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3A%22haus-components%22)
-
-- 
+- Focus on specification
+- Slight changes to transaction
+- Need to jam on leveraging TypeChain to handle contracts and ABIs
+- Should jam on state management
 
 ##### [`haus-data`](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3A%22haus-data%22)
 
--
+- Hydration
+- Polling
 
 ##### [`contracts`](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3Acontracts) and [`subgraphs`](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3Asubgraphs)
 
-- 
+- All changes merged into [baalZodiac](https://github.com/HausDAO/Baal)
+- Follow-up with Bill Re: Quantstamp
+- Reply to auditors
+- Follow-up with dan13ram Re: Fuzzing
+- [`milestone/apr0822`](https://github.com/HausDAO/Baal/tree/milestone/apr0822) branch is for the Gnosis review
+- Subgraph update tickets have been added
 
 ##### [`core-ui`](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3A%22core-ui%22)
 
--
+- Currently in Discovery
+- Design working on proposals prototype
 
 ##### `blocked`
 
@@ -135,15 +147,20 @@ Are there any high priority bugs that need to be squashed this week?
 
 #### Specification
 
-- 
+- Focused on Summoner this week
 
 #### Design
 
-- 
+- Transaction pending and transaction history
+- Proposals prototype for Core UI
+- Breaking hub down into components
+- Working on app switcher
 
 #### Discovery
 
-- 
+- Need to break out hub components and create Issues
+- Core UI
+- May need to add tickets for form, transaction and proposal builders
 
 ### Milestones
 
@@ -177,12 +194,21 @@ Are there any high priority bugs that need to be squashed this week?
 
 ### Notes
 
+- Need to have a conversation about what networks we want to officially support
+- Need to be realistic about our milestones
+- Consider using EthCC (July 19) as a target date
+
 ### ToDo
 
 #### This Week
 
-- [ ] Share Planning notes in Magesmiths
+- [x] Share Planning notes in Magesmiths
 - [ ] Update Warcamp Weekly slide
+- [ ] Clean up board for [`daohaus-connect`](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3A%22daohaus-connect%22)
+- [ ] Create ticket for leveraging TypeChain to handle contracts and ABIs
+- [ ] Jam on state management
+- [ ] Reply to auditors
+- [ ] Create issue to Complete Design Audit of Storybook
 
 #### Last Week
 
