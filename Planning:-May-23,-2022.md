@@ -203,11 +203,11 @@ Are there any high priority bugs that need to be squashed this week?
 #### This Week
 
 - [x] Share Planning notes in Magesmiths
-- [ ] Update Warcamp Weekly slide
+- [x] Update [Warcamp Weekly](https://hackmd.io/KXegSTwaRoqU2ZKEm-uV5Q?view) slides
 - [ ] Clean up board for [`daohaus-connect`](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3A%22daohaus-connect%22)
 - [ ] Create ticket for leveraging TypeChain to handle contracts and ABIs
 - [ ] Jam on state management
-- [ ] Reply to auditors
+- [x] Reply to auditors
 - [ ] Create issue to Complete Design Audit of Storybook
 
 #### Last Week
