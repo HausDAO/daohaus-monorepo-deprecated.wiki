@@ -15,6 +15,7 @@
 
 **Commits**
 
+- 6 Brian
 - 3 Keating
 - 2 Sam
 - 1 Plor
@@ -30,6 +31,8 @@ Are there any high priority bugs that need to be squashed this week?
 #### Allies Deprecation
 
 #### Poster UX
+
+#### Poster Meta Data
 
 #### [daohaus-website](https://github.com/HausDAO/daohaus-website)
 
