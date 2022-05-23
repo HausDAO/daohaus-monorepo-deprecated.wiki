@@ -111,7 +111,7 @@ Are there any high priority bugs that need to be squashed this week?
 
 -
 
-##### [`contracts`](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3Acontracts)
+##### [`contracts`](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3Acontracts) and [`subgraphs`](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3Asubgraphs)
 
 - 
 
