@@ -142,6 +142,10 @@ Are there any high priority bugs that need to be squashed this week?
 
 - 
 
+### Milestones
+
+<img width="1112" alt="milestones" src="https://user-images.githubusercontent.com/522182/169851474-5538e4ae-3636-444e-8cd2-4f58e76d9985.png">
+
 ### Priorities for This Week
 
 - Finish up [`daohaus-connect`](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3A%22daohaus-connect%22)
