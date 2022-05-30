@@ -32,9 +32,16 @@ Are there any high priority bugs that need to be squashed this week?
 
 #### Allies Deprecation
 
+- Ready for Dev
+
 #### Poster UX
 
+- Design has some updates to incorporate
+
 #### Poster Meta Data
+
+- Currently in Planning
+- Using poster to update meta data will require a transaction rather than a signature
 
 #### [daohaus-website](https://github.com/HausDAO/daohaus-website)
 
@@ -57,6 +64,9 @@ Are there any high priority bugs that need to be squashed this week?
 - 8 Open Issues
 
 ### v3: [Invisible Suburbs](https://github.com/orgs/HausDAO/projects/3/views/3)
+
+- Not slowing down
+- Getting more precise
 
 #### Done
 
@@ -98,61 +108,85 @@ Are there any high priority bugs that need to be squashed this week?
 #### [Review](https://github.com/orgs/HausDAO/projects/3/views/3)
 
 - [Create Summoner Form](https://github.com/HausDAO/daohaus-monorepo/issues/162)
-- Contracts & Subgraphs
+- 3 PR's related to Contracts & Subgraphs in Review
+- Can close out some additional issues after merge
 
 #### Development
 
 ##### [`daohaus-connect`](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3A%22daohaus-connect%22)
 
-- Get Wallet Connect working with `daohaus-connect` [#169](https://github.com/HausDAO/daohaus-monorepo/issues/169)
-- Add Ceramic images to DAOhaus Connect and Hub [#209](https://github.com/HausDAO/daohaus-monorepo/issues/209) (not needed?)
+- Keating working on [Get Wallet Connect working with `daohaus-connect` #169](https://github.com/HausDAO/daohaus-monorepo/issues/169)
 
 ##### [`haus-components`](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3A%22haus-components%22)
 
-- 
+- Getting into good flow
+- Rowdy and Agnes are feeling more comfortable
+- Rowdy is working on spec for import order in HackMD
+- Rowdy also wants to help clean up theming and styles to [Update Color System + Global Styles (summon)](https://github.com/HausDAO/daohaus-monorepo/issues/143)
 
 ##### [`hub`](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3Ahub)
 
-- 
+- Keating focused on Helm and infrastructure work
+- Will move to jobs and UI next
+- Should pair on jobs this week
+- Design finishing up extracting components
 
 ##### [`summoner`](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3Asummoner)
 
-- 
+- Form ready for review
+- Should be getting into transactions soon
 
 ##### [`haus-data`](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3A%22haus-data%22)
 
-- 
+- Pair with Jord on polling
+- Getting to pagination is a stretch goal
 
 ##### [`contracts`](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3Acontracts) and [`subgraphs`](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3Asubgraphs)
 
-- 
+- Brain is exploring [Slither](https://github.com/crytic/slither) static analyzer
+- Gnosis is no longer supporting how we create safes
+    - Need to use their verified factory
+    - Minions need to be updated
+    - Subgraphs need to be redeployed
+    - Do we need to provide an upgrade path?
 
 ##### [`core-ui`](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3A%22core-ui%22)
 
-- 
+- 6 issues ready for design
 
 ##### `blocked`
 
 **[v2](https://github.com/orgs/HausDAO/projects/4/views/2?filterQuery=label%3Ablocked)**
 
-- [Lit Integration Boost](https://github.com/HausDAO/daohaus-app/issues/1774)
+- [Lit Integration Boost](https://github.com/HausDAO/daohaus-app/issues/1774) is no longer blocked
 - [DAOHaus + Harmony One Integration](https://github.com/HausDAO/daohaus-app/pull/1433)
 
 **[v3](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3A%22blocked%22)**
 
+2 issues blocked by [Helm setup](https://github.com/HausDAO/daohaus-monorepo/issues/196)
+
+- [Set up DAO Producer Job #194](https://github.com/HausDAO/daohaus-monorepo/issues/194)
 - [Set Up Bank Vault Consumer Job #195](https://github.com/HausDAO/daohaus-monorepo/issues/195)
 
 #### Specification
 
-- 
+- Details for summoner are in place
+- Have had some new components coming out of other issues
+- Speccing out Hub updates
 
 #### Design
 
-- 
+- UX is in a good place and shifting focus to UI and visual design
+- Finishing up extracting components for hub
+- Making some enhancements to existing components
+- Need to discuss technical feasibility of proposals
+- Hope to have a proposal prototype by end of week
+- Stretch goal to finish metanav app switcher
 
 #### Discovery
 
-- 
+- Plenty of work in the pipeline
+- Can handle issues that need to be prioritized
 
 ### Milestones
 
@@ -164,10 +198,11 @@ Are there any high priority bugs that need to be squashed this week?
     - Support with required [`haus-components`](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3A%22haus-components%22)
 - Key data infrastructure for [`hub`](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3Ahub)
 - Proposal design reviews
+- Documentation
 
 ### Other Projects
 
-- 
+- Santiago may explore Gnosis [Nomad](https://github.com/gnosis/zodiac-module-nomad) module to control safes across bridges
 
 ### Thoughts
 
@@ -186,6 +221,10 @@ Are there any high priority bugs that need to be squashed this week?
 
 #### This Week
 
+- [x] Share Planning notes in Magesmiths
+- [ ] Update [Warcamp Weekly](https://hackmd.io/WyrdFcbqRY24FdHjs4SlzA) slides
+- [ ] Create v2 issue to investigate issues with sorting
+- [ ] Clean up open issues in rage repo
 - [ ] Cleanup v2/v3 Discord channels
 - [ ] Refine design tasks on Kanban board
 
