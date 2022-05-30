@@ -217,6 +217,61 @@ Are there any high priority bugs that need to be squashed this week?
 
 ### Notes
 
+#### Retro Updates
+
+- Wanting to improve comms, especially around key infrastructure decisions
+    - Leveraging threads more
+    - Tagging Magesmiths after meetings to communicate, especially when meetings are async
+- Identified need to cleanup the v2/v3 Discord channels (particularly for ops)
+    - Would we want to create a Magesmiths category?
+- Taking time to review the Design tasks in the Kanban board and make split them up into more meaningful ways that represents the work needing to be done
+
+#### v2 Updates
+
+- Progress being made by the team
+- Exploring the UX around the Poster integration
+    - Would be using a transaction through the Poster contract (since it's a contract not an address)
+    - Thinking through this for v3 for Subgraph and data updates
+
+#### Website Updates
+
+- Updates happening last week
+- Website UX redesign ongoing (larger scale updates is a work in progress)
+- Currently there are 8 open issues
+
+#### v3 Updates
+
+- 13 issues closed last week
+- Currently 77 open issues
+- Becoming more precise, so more issues are being opened
+- Things are moving along, and the goal is to continue moving things through the process
+- **DAOhaus Connect** is in good shape -- we're closing out the remaining issues but we'll be in a spot where we don't need to add more issues (until we discover anything coming out of our use in the apps) 
+- **Component Library** is also moving along but there are some more tickets that need specced
+    - Been making progress on the tickets
+    - Working on some import order for the component library spec
+    - Cleaning up some of the theming and styles -- now that the colors are more flushed 
+- **Hub** -- progress on key infrastructure and now that this in place we can move forward with data processing and UI work
+    - Leveraging Helm Charts to share our Kubernetes Cluster
+        - Using best practices from the start since others will be using it
+        - Taking more time than creating for only our own use
+    - Ceramic Node set up and UI updates will be next on the list
+    -  Design has started abstracted components from the Hub into the Pattern Library
+    -  Aim to have the Helm Chart package wrapped up soon and then moving into the jobs implementation
+-  **Summoner Form** has a PR ready for review
+    -  29 files, needs review
+-  Moving forward with current contract
+-  **Data SDK** moving forward to and will be pairing up with work on the Summoner
+-  Thread going about Pagination ideas
+-  **Contracts and Subgraphs** -- other fuzzing options besides Scribble are being explored
+    -  Won't be doing more updates until after audit
+    -  Potential issue: Gnosis UI not going to support how we create safes anymore, and this impacts several things
+        -  Could potentially mean a change to the v3 contract
+        -  Need to use their verified factory and all minions and v3 will need this update
+            -  Need to redeploy subgraphs and tweak the data
+    -  Gnosis Nomad extension is similar to the cross-chain minion -- opens up bridging between chains that Safe works on
+        -  Could control safes on a different chain
+    -  UX is similar to ours
+
 ### ToDo
 
 #### This Week
