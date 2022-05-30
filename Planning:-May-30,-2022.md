@@ -1,5 +1,9 @@
 ## Agenda
 
+### Retro 
+
+<img width="961" alt="retro-results" src="https://user-images.githubusercontent.com/522182/171019222-57e336c9-3654-4baa-9780-38b69a2efd70.png">
+
 ### v2: [Robot Apartments](https://github.com/orgs/HausDAO/projects/4/views/2)
 
 #### [daohaus-app](https://github.com/HausDAO/daohaus-app/)
@@ -182,7 +186,8 @@ Are there any high priority bugs that need to be squashed this week?
 
 #### This Week
 
--
+- [ ] Cleanup v2/v3 Discord channels
+- [ ] Refine design tasks on Kanban board
 
 #### Last Week
 
