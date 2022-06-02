@@ -24,6 +24,8 @@
 
 #### [uberhaus-features](https://github.com/HausDAO/daohaus-app/milestone/4)
 
+#### [Lit Integration Boost](https://github.com/HausDAO/daohaus-app/issues/1774)
+
 ### v3
 
 ### [DAOhaus Connect](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3A%22daohaus-connect%22)
