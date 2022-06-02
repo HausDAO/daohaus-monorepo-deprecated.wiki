@@ -50,8 +50,8 @@
 
 ## Priorities
 
-- Discord updates
-- Design board cleanup and issues for WIP
+- Cleanup v2/v3 Discord channels
+- Refine design tasks on Kanban board
 
 ### Next Week
 
