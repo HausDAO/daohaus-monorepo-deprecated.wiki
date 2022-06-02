@@ -17,5 +17,6 @@
 - **gnosisFallbackLibrary**: 0xf48f2b2d2a534e402487b3ee7c18c33aec0fe5e4
 - **tributeEscrow**: 0x328F80e44592E017B1745B0B574dBaB0c8DFc5f0
 
+## [Fuzzing](https://github.com/HausDAO/daohaus-monorepo/wiki/Fuzzing)
 
 ## [Audits](https://github.com/HausDAO/daohaus-monorepo/wiki/Audits)
