@@ -304,8 +304,8 @@ Wen?
 
 #### This Week
 
-- [ ] Share Planning notes in Magesmiths
-- [ ] Update [Warcamp Weekly](https://hackmd.io/eeyeEZeJTYu5ee61QiCY0A) slides
+- [x] Share Planning notes in Magesmiths
+- [x] Update [Warcamp Weekly](https://hackmd.io/eeyeEZeJTYu5ee61QiCY0A) slides
 - [ ] Cleanup v2/v3 Discord channels
 - [ ] Refine design tasks on Kanban board
 - [ ] Create a new v2 project for Migrating off of Graph Hosted Service
