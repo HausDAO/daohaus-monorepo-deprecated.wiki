@@ -216,6 +216,52 @@ Wen?
 
 ### Notes
 
+#### v2 Notes
+
+- What can our roadmap be to get off The Graph's hosted service?
+    - Being sunset, so what would we need to do to move off this?
+    - Maybe once Hub and Summon are done we can have a team work on the best route moving forward for this
+    - We can participate as an Indexer or host our own infrastructure -- there is some shared learnings from our Kubernetes infrastructure we've implmented for our Ceramic node
+- Are we at the point where we can start using Dework for bounties?
+
+#### v3 Notes
+
+- How are we going to handle multiple vaults in Baal?
+- Move the light/dark switcher from being within *DAOhaus Connect* to a *Global Nav* project that we can prioritize and group
+    - Do we need to prioritize the mobile views right now?
+- Align on our breakpoints that we need
+    - Related: Should we pivot to a mobile-first approach?
+    - Hub mobile layout is ready and can implement mobile-first UI -- the current UI is very early so we could do mobile first for this for the Alpha version
+    - Biggest consideration for this would be for Core UI
+- Gnosis Safe doesn't have an optimized mobile UI but instead have a mobile app
+    - Clicking on a safe then opens up the native app instead of opening an optimized mobile UI for their website
+- Hub moving along
+    - Initial Helm definitions are done
+    - Ceramic Node set up
+    - Producer and Consumer Jobs in good shape
+    - In place for the Hub UI updates this week
+    - Stretch goal would be getting back to the UI in place for this week -- [additional Hub tickets needed](https://hackmd.io/o6cznx0CSi-8dBTDiJmpTw?view)
+    - Can split into generic components that can be added to the component library
+- Summoner:
+    - Working on internal form logic and validation
+    - Looking at `react-hook-form` and `yup`
+    - Determining where we want to do validation with our forms
+        - Some validation at the component and form level (and also some on blur and some on submit)
+    - Once this is in place, how could we systemize it so we don't need to repeatedly do this?
+    - Additionally, we'll want to revisit polling rages to determine polling strategy
+- Data and SDK
+    - Polling, pagination in progress
+- Proposal Prototype:
+    - Begin testing the [Figma Prototype](https://www.figma.com/proto/9lCwprCNaoAmUDmiMQpFEA/DAOhaus-v3?page-id=4140%3A39050&node-id=4420%3A50523&viewport=492%2C732%2C0.05&scaling=scale-down-width&starting-point-node-id=4420%3A50523&hide-ui=1) and provide feedback via comments
+- Design:
+    - Working on proposals prototype and the transactions modals
+    - Continuing to work on the pattern library and focusing on adding design links for some of the component library cards
+- Testing:
+    - Once apps are ready to test we'll need/want to formulate a testing plan
+    - Document what needs to be done and who is doing it
+    - There will be something ready for Summoner by the end of the week so if we can create a first version of the testing approach we can then try out and iterate
+    - Time to begin putting some of our QA plans in place and then refine as we go
+
 ### ToDo
 
 #### This Week
