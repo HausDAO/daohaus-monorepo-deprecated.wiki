@@ -4,17 +4,30 @@ Application state is a core challenge we investigated when considering the v3 ar
 
 One of the core decisions we find ourselves facing is whether or not we need to leverage a state management library such as [Redux](https://redux.js.org/) or if we're able to use React hook solutions such as context, state, and reducers. 
 
-## Context and Redux
+## To Redux or Not: When to Choose Redux
 
-## When to Choose Redux
-
-To redux or not?
+When looking at our apps, we initially asked the following questions:
 - How often will our state change?
-- Update state in chunks based on actions such as polling
-- How would complex queries for things such as proposals change things, and where would we want this to live?
-    - How would redux help here?
+  - Will our state mainly update in chunks based on actions such as polling?
+- How would complex queries for things such as proposals change things, and where would we want this to live? Would Redux help here?
+
+We'll be evaluating our state needs for each app. We referenced the [When Should I Use Redux? section](https://redux.js.org/faq/general#when-should-i-use-redux) of the Redux docs and evaluated each bullet point listed below:
+
+- "You have large amounts of application state that are needed in many places in the app"
+- "The app state is updated frequently"
+- "The logic to update that state may be complex"
+- "The app has a medium or large-sized codebase, and might be worked on by many people"
+- "You need to see how that state is being updated over time"
+
+We've turned this list into a rubric where we evaluate our state needs for each app as it's being architected and revisiting if state needs change to meet these criteria. In general, we're aiming to reach for `context` first and then add in Redux when it makes sense.
+
+Additionally, we've seen that Redux makes the most sense when working with "high write" applications where lots of data is being written that can impact the application state.
+
+[to be continued]
 
 ## Digging Deeper
+
+*This section is our raw notes from our discussion thread and conversations*:
 
 - Context is great for "low write, high read" since it triggers when things are updated
 - Redux is better for "higher write" use cases
@@ -39,7 +52,7 @@ To redux or not?
     - Distributed stores -- how does this work with Redux?
     - One Redux store per app -- working with a single store still works with this approach
 
-## Layering in Context
+## Approach 1: Layering in Context
 
 - Sprinkle in different Contexts as needed in a modular way
 - What if we have to pivot on a moments notice? Would having modular Contexts work?
