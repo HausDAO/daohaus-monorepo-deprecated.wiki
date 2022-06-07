@@ -12,6 +12,7 @@
 - [SDK](https://github.com/HausDAO/daohaus-monorepo/wiki/Resources#sdk)
 - [Figma](https://github.com/HausDAO/daohaus-monorepo/wiki/Resources#figma)
 - [HackMD](https://github.com/HausDAO/daohaus-monorepo/wiki/Resources#hackmd)
+- [State Management](https://github.com/HausDAO/daohaus-monorepo/wiki/State-Management)
 
 ## [Projects](https://github.com/HausDAO/daohaus-monorepo/wiki/Projects)
 
