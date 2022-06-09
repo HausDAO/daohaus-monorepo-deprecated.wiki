@@ -1,0 +1,122 @@
+## Agenda
+
+- How are we doing?
+- Open Discussion (comments, questions, and concerns)
+- Close out open issues in Done
+- Review [Milestones](https://github.com/HausDAO/daohaus-monorepo/milestones)
+- Priorities for Next Week
+
+## Discussion
+
+### This Week's Priorities
+
+- Get Summoner done and testable
+- Finish speccing out Hub
+- Finish Core UI proposal prototype
+- Cleanup v2/v3 Discord channels
+- Refine design tasks on Kanban board
+- Estimate expected completion dates with project leads
+
+## Updates
+
+### [v2](https://github.com/HausDAO/daohaus-app/milestones)
+
+- i'll try to get back in on a couple fo bugs next week when v2 safe minion ships
+
+#### [Bugs](https://github.com/HausDAO/daohaus-app/issues?q=is%3Aissue+is%3Aopen+label%3Abug)
+
+#### [gnosis-safe-v2](https://github.com/HausDAO/daohaus-app/milestone/5)
+
+- Close to deploying, waiting on a subgraph to sync
+
+#### [poster-boost-ux](https://github.com/HausDAO/daohaus-app/milestone/2)
+
+- Are we spending too much time with this boost?
+- Is it in a good place?
+
+#### [remove-allies](https://github.com/HausDAO/daohaus-app/milestone/1)
+
+- Need to QA test proposals all the way to execution
+- Can deploy after we get some feedback
+
+#### [Lit Integration Boost](https://github.com/HausDAO/daohaus-app/issues/1774)
+
+#### [uberhaus-features](https://github.com/HausDAO/daohaus-app/milestone/4)
+
+#### [metaposter](https://github.com/HausDAO/daohaus-app/milestone/3)
+
+- On back burner for the time being
+
+### v3
+
+### [DAOhaus Connect](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3A%22daohaus-connect%22)
+
+- 
+
+### [HAUS Components](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3A%22haus-components%22)
+
+-
+
+### [SDK](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3A%22haus-data%22)
+
+- working through pagination stuff, taking a little while to try and get it right, but not holding anyone up 
+
+### [Hub](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3Ahub)
+
+- @jp 🌱  and i did some top-notch spec-ing and a little planning with keating
+- waiting a few more design updates from ven
+- keating is wrapping the first indexer job soon and should get back into UI dev
+- opened the chance to bring in an extra dev in the next week or 2 if we need to
+
+### [Summoner](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3Asummoner)
+
+- big pr this week for form validation, transaction work next
+- ought to be testable next week?
+
+### [Core UI](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3A%22core-ui%22)
+
+- good session with @adrienne reviewing the remaining discovery tickets
+- also did some implementation discovery on non-ragequitable vaults
+
+### [Contracts](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3Acontracts) and [Subgraphs](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3Asubgraphs)
+
+- How do we want to handle fixing the issues identified in fuzzing?
+
+## Specification
+
+-
+
+## Design
+
+- 
+
+## Issues
+
+- 
+
+## Opportunities
+
+## Priorities
+
+### Next Week
+
+### This Week
+
+- Get Summoner done and testable
+- Finish speccing out Hub
+- Finish Core UI proposal prototype
+- Cleanup v2/v3 Discord channels
+- Refine design tasks on Kanban board
+- Estimate expected completion dates with project leads
+
+## [Blockers](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3Ablocked)
+
+- 
+
+## Questions
+
+- How can we clean up the Specification and Discovery columns?
+
+## ToDo
+
+## Notes
