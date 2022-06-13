@@ -181,6 +181,28 @@ Are there any high priority bugs that need to be squashed this week?
 
 #### v3 Notes
 
+- Absolute Paths issue (#37) can be closed as we've moved pretty far along on the relative paths trajectory
+- Move in the Radio component and then update any color inconsistencies via #143
+- Producer jobs are encountering issues with esmodules in node, working to resolve
+- Paginated queries coming along -- after this, the SDK will be in a good spot and ready for adding docs
+    - Will be some additional lessons learned when integrating with Hub
+- Design using default styles of indigo and amber in Summoner Alpha App as filling out the DAOhaus styles
+    - After moving into the other apps this theme is the default brand and would potentially fit more with Hub
+    - Switching the Summoner theme with the crimson theme used in Hub
+    - This coincides with updates being worked on in #143 for identifying and switching themes
+    - Use default theme for building alpha -> switch to the custom styling before alpha release
+- What does it mean for our packages to be considered done for Alpha?
+    - Deployment to Skynet with subdomains
+        - What, where, how looks like for deployment by end of the month (discussion point for Dragons this week)
+    - npm releases for our packages such as component library and SDK?
+- What do we want to call our tokens? 
+    - This is used throughout Summoner, our docs, and all other apps so we'll want to align on this
+    - `voting stake` and `non-voting stake` are accurate and are what we're currently using
+        - Do we want to move forward with this?
+    - Check that this is matched in the proofreading doc
+    - Get all the options we have and create a survey to align around the terms
+- After pagination we should start documenting our SDK and also likely other Alpha versions such as the component library
+
 ### ToDo
 
 #### This Week
