@@ -5,6 +5,10 @@
 
 ### v2: [Robot Apartments](https://github.com/orgs/HausDAO/projects/4/views/2)
 
+- A lot of testing needs to be done
+- Need to merge open PRs
+- Should prioritize decentralization work and start sunsetting old infra
+
 #### [daohaus-app](https://github.com/HausDAO/daohaus-app/)
 
 - [Pulse](https://github.com/HausDAO/daohaus-app/pulse)
@@ -34,23 +38,46 @@ Are there any high priority bugs that need to be squashed this week?
 
 #### [Bugs](https://github.com/HausDAO/daohaus-app/issues?q=is%3Aissue+is%3Aopen+label%3Abug)
 
-- Open PR for [Bug: navbar lags when switching to DAO #1862](https://github.com/HausDAO/daohaus-app/issues/1862)
+- Open PR for navbar lags when switching to DAO [#1862](https://github.com/HausDAO/daohaus-app/issues/1862)
+- Jord will work on TX Builder not handling arrays in certain instances [#1789](https://github.com/HausDAO/daohaus-app/issues/1789) this week or next
 
 #### [gnosis-safe-v2](https://github.com/HausDAO/daohaus-app/milestone/5)
 
-#### [poster-boost-ux](https://github.com/HausDAO/daohaus-app/milestone/2)
+- Subgraph synced
+- Needs testing
+
+#### Poster
+
+##### [boost-ux](https://github.com/HausDAO/daohaus-app/milestone/2)
+
+- Current work is done
+- Add thoughts to [Remove Publish and Ratify proposal #1895](https://github.com/HausDAO/daohaus-app/discussions/1895) discussion thread
+- Need to add issues for documentation
+
+##### [metaposter](https://github.com/HausDAO/daohaus-app/milestone/3)
+
+- Using Poster to replace meta data storage
+- Need to have a meeting this week to discuss
+
+##### [Tabula interface](https://discord.com/channels/709210493549674598/712067747957440563/983405925933150318)
+
+- For publishing
 
 #### [Lit Integration Boost](https://github.com/HausDAO/daohaus-app/issues/1774)
+
+- Brian is talking with Keating and Lit team
 
 #### [remove-allies](https://github.com/HausDAO/daohaus-app/milestone/1)
 
 - Jeremy taking lead on QA testing of proposals all the way to execution
 
+#### Graph Hosted Service
+
+- Need to understand our options for graph revenue
+
 #### [uberhaus-features](https://github.com/HausDAO/daohaus-app/milestone/4)
 
-#### [metaposter](https://github.com/HausDAO/daohaus-app/milestone/3)
-
-#### Graph Hosted Service
+- Project is just a placeholder
 
 #### [daohaus-website](https://github.com/HausDAO/daohaus-website)
 
@@ -108,9 +135,12 @@ Are there any high priority bugs that need to be squashed this week?
 
 <img width="1117" alt="rage-open-issues" src="https://user-images.githubusercontent.com/522182/173380149-0490c0f9-785d-4e1f-9cce-5a88ccdb4f78.png">
 
+Close out Use absolute paths instead of relative paths [#37](https://github.com/HausDAO/daohaus-rage/issues/37) as won't fix
+
 #### [Review](https://github.com/orgs/HausDAO/projects/3/views/3)
 
-- 
+- Create Summon Transaction[#163](https://github.com/HausDAO/daohaus-monorepo/issues/163)
+- Create Radio Component[#28](https://github.com/HausDAO/daohaus-monorepo/issues/28)
 
 #### Development
 
@@ -118,15 +148,33 @@ Are there any high priority bugs that need to be squashed this week?
 
 ##### [`haus-components`](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3A%22haus-components%22)
 
+- Color system should be done today
+- Move to toast next
+- Then to viewports
+
 ##### [`hub`](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3Ahub)
+
+- Jobs data stuff is taking longer than expected
+- Running into some ECMAScript modules node issues with Set up DAO Producer Job[#194](https://github.com/HausDAO/daohaus-monorepo/issues/194)
+- Keating could use some help if anyone is familiar with ESM
 
 ##### [`summoner`](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3Asummoner)
 
+- Summoner transaction is going in
+- Should have all issues done by the end of week
+- Need a Typescript sync
+
 ##### [`haus-data`](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3A%22haus-data%22)
+
+- Making progress on pagination
+- Should move into documentation
 
 ##### [`contracts`](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3Acontracts) and [`subgraphs`](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3Asubgraphs)
 
-- How do we want to handle the fuzzing results?
+- Brian and Dekan will sync on handling the fuzzing results
+- Some of the results related to Gnosis do not need to be addressed
+- May want to consider aligning the names of functions and events with [OpenZeppelin](https://www.openzeppelin.com/) and Compound's Governor Bravo
+- Ping Bill on Quantstamp audit
 
 ##### [`core-ui`](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3A%22core-ui%22)
 
@@ -145,9 +193,20 @@ Are there any high priority bugs that need to be squashed this week?
 
 #### Specification
 
+- Need to add some additional details
+
 #### Design
 
+- Default brand indigo should be used for Hub
+- Summoner should be crimson
+- Working on stripping down proposals
+- Will prioritize breakpoints
+- Trying to finish alpha apps to switch into production mode
+
 #### Discovery
+
+- Need to prioritize issues this week
+- Figure out what done is for alpha versions
 
 ### Milestones
 
@@ -174,6 +233,7 @@ Are there any high priority bugs that need to be squashed this week?
 #### Opportunities
 
 - Testing plan
+- Support from DevRel on documentation
 
 ### Notes
 
@@ -207,14 +267,22 @@ Are there any high priority bugs that need to be squashed this week?
 
 #### This Week
 
+- [x] Share Planning notes in Magesmiths
+- [ ] Update [Warcamp Weekly](https://hackmd.io/m52gdPuERNajQEakgbb_cQ) slides
+- [ ] Update Milestones
+- [ ] Create discussion thread about naming tokens
+- [ ] Schedule meeting about naming tokens
+- [ ] Schedule meeting to discuss what done looks like for the alpha versions of these projects
+    - What needs to be done to publish?
+    - How much documentation do we need?
+- [ ] Cleanup v2/v3 Discord channels
+
 #### Last Week
 
 - [x] Share Planning notes in Magesmiths
 - [x] Update [Warcamp Weekly](https://hackmd.io/eeyeEZeJTYu5ee61QiCY0A) slides
-- [ ] Cleanup v2/v3 Discord channels
 - [x] Refine design tasks on Kanban board
 - [x] Create a new v2 project for Migrating off of Graph Hosted Service
-- [ ] Start discussion thread related to Light/Dark mode
+- [x] Start discussion thread related to [Light/Dark mode](https://github.com/HausDAO/daohaus-monorepo/discussions/261)
 - [ ] Start discussion thread related to Mobile First
 - [ ] Report issues from fuzzing on the [HausDAO/Baal](https://github.com/HausDAO/Baal) repo
-
