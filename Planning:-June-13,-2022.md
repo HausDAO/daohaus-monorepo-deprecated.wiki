@@ -24,7 +24,7 @@
 
 - 17 Brian
 - 6 Sam
-- Plor
+- 2 Plor
 
 ##### Total
 
