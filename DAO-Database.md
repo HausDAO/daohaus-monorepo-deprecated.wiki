@@ -1,5 +1,3 @@
-## v3
-
 ### Overview
 
 Specification for a riduclously simple DAO managed database utilizing Poster contracts and the daohaus v3 subgraph. 
