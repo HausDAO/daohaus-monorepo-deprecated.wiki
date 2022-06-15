@@ -1,6 +1,6 @@
 # Overview
 
-Specification for a riduclously simple DAO managed database utilizing Poster contracts and the daohaus v3 subgraph. 
+Specification for a ridiculously simple DAO managed database utilizing Poster contracts and the daohaus v3 subgraph. 
 
 # Features
 
@@ -9,12 +9,12 @@ Specification for a riduclously simple DAO managed database utilizing Poster con
 - only updated by DAO members
     - validations levels: loot holder, share holder, ratified by proposal
 
-**2. Flexible and extendbale db tables and fields**
+**2. Flexible and extendable db tables and fields**
 - this spec will define the schema for basic DAO profile metadata
 
 **3. Store a history of data updates**
 
-# Specifcation
+# Specification
 
 ## Writing data
 
@@ -66,7 +66,7 @@ DAO profile record:
 ```
 
 #### `string calldata tag`
-String with dot notation that will aid subgraph indexing and parsing. These are emited as indexed params so they are not human readible in events and subgraph mappings.
+String using dot notation that will aid subgraph indexing and parsing. These are emitted as indexed params so they are not human readable in events and subgraph mappings.
 
 Format: `<app: daohaus>.<pemission level>.<target table>`
 
@@ -83,10 +83,9 @@ We will only have one target table at alpha stage used for DAO profile.
 DAO profile record tag: `daohaus.shares.daoProfile`
 
 
-#### Indexing data
+## Indexing data
 
 The daohaus v3 subgraph will subscribe the the `NewPost` event and map valid data into Record entities.
-
 
 
 ```gql
@@ -101,13 +100,10 @@ type Record @entity {
   content: String!
 }
 ```
-- 
-- content type will always be json for these alpha records, but adding for future flexibility
-
 
 ##### validation
 - only defined tags will be indexed
-- permission level validationperformed in the mapping based on permission level in tag
+- permission level validation performed in the mapping based on permission level in tag
     - mapping will lookup share/loot holders or ensure the msg.sender is the daos safe address
 - validate content string is json and has a dao property with a valid dao address
 
@@ -139,10 +135,6 @@ example:
  }
 
 ```
-
-**TODO: discuss adding a entity per table type to store the most recent data snapshot in additon to the historical record history**
-- ie) single DaoProfile entity updated each time a new record comes in
-- might eliminate confusion for clients not aware of how to query for the latest data
 
 ### Reference
 
