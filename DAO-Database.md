@@ -1,8 +1,8 @@
-### Overview
+# Overview
 
 Specification for a riduclously simple DAO managed database utilizing Poster contracts and the daohaus v3 subgraph. 
 
-### Features
+# Features
 
 **1. Enable DAOs to own metadata**
 - stored in contract events and the daohaus subgraph and esily queried with other dao data
@@ -14,9 +14,9 @@ Specification for a riduclously simple DAO managed database utilizing Poster con
 
 **3. Store a history of data updates**
 
-### Specifcation
+# Specifcation
 
-#### Writing data
+## Writing data
 
 Writing DAO data will be done through the post function in the poster contract on that DAOs network. Poster has been deployed at `0x000000000000cd17345801aa8147b8D3950260FF` on most networks.
 
