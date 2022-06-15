@@ -63,7 +63,7 @@ DAO profile record:
 - all fields will be interpreted as strings unless indicated as an object with contentType
   - ie) avatarImg should be a ipfs hash
 - future types could include markdown, encoded hash, arweave hash
-```
+
 
 #### `string calldata tag`
 String using dot notation that will aid subgraph indexing and parsing. These are emitted as indexed params so they are not human readable in events and subgraph mappings.
@@ -118,7 +118,7 @@ type Record @entity {
 - content: json from post - event.params.content
 
 
-### Reading data
+## Reading data
 Record entities can be looked up by dao address + table. Sorting by the createdAt field, descending will return the most recent snapshot of the table's data.
 
 example:
