@@ -20,7 +20,6 @@ Specification for a riduclously simple DAO managed database utilizing Poster con
 
 Writing DAO data will be done through the post function in the poster contract on that DAOs network. Poster has been deployed at `0x000000000000cd17345801aa8147b8D3950260FF` on most networks.
 
-
 ```solidity
 contract Poster {
 
@@ -32,9 +31,9 @@ contract Poster {
 }
 ```
 
-#### post function arguments
+### post function arguments
 
-##### string calldata content
+#### `string calldata content`
 Json string with relevant key/values for the type of record.
 
 DAO profile record:
@@ -45,7 +44,10 @@ DAO profile record:
     "description": "tester",
     "longDescription": "some long description",
     "purpose": "Products",
-    "avatarImg": "QmWLh8vCksEhmPQsyS6BgXtytkBAmtoJ68qpiTuJx47u22"
+    "avatarImg": {
+        content: "QmWLh8vCksEhmPQsyS6BgXtytkBAmtoJ68qpiTuJx47u22",
+        contentType: 'ipfs'
+    },
     "links": {
         "website": "",
         "twitter": "",
@@ -58,27 +60,12 @@ DAO profile record:
 }
 ```
 - 'dao' is a required field on all posts and will be used for lookup in the subgraph mappings
-- all fields will be intrpreted as strings unless indicated
-- avatarImg should be a ipfs hash
-- links will be a json string of link key/value pairs
-
-**TODO: discuss including content type in fields**
-- types could include string, ipfs, markdown, nested json
-- downside is it adds more overhead
-```json=
-{
-    "name": {
-        content: '0x0',
-        contentType: 'string'
-    },
-    "avatarImg": {
-        content: "QmWLh8vCksEhmPQsyS6BgXtytkBAmtoJ68qpiTuJx47u22",
-        contentType: 'ipfs'
-    }
-}
+- all fields will be interpreted as strings unless indicated as an object with contentType
+  - ie) avatarImg should be a ipfs hash
+- future types could include markdown, encoded hash, arweave hash
 ```
 
-##### string calldata tag
+#### `string calldata tag`
 String with dot notation that will aid subgraph indexing and parsing. These are emited as indexed params so they are not human readible in events and subgraph mappings.
 
 Format: `<app: daohaus>.<pemission level>.<target table>`
