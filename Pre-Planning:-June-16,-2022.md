@@ -6,6 +6,13 @@
 - Review [Milestones](https://github.com/HausDAO/daohaus-monorepo/milestones)
 - Priorities for Next Week
 
+Define 'deployment' for each alpha product and what we'll target for end of June
+
+- libs (ui/data/commons)
+- apps (summon/hub)
+- storybook for ui
+- not sure what else - maybe some level of docs even if just in GitHub READMEs
+
 ## Discussion
 
 ### This Week's Priorities
@@ -51,6 +58,10 @@
 ## Specification
 
 ## Design
+
+- Helle is working on components, we need to pull some of them out of the backlog. Don’t think much is needed for spec aside from the Figma link
+- Ven pulled some tickets in, so what’s in the design column is accurate 
+- adrienne started to sketch out the rest of the DAO ui this week to think about it more holistically with existing components getting built: https://www.figma.com/file/9lCwprCNaoAmUDmiMQpFEA/DAOhaus-v3?node-id=5359%3A118119 if curious
 
 ## Issues
 
