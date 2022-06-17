@@ -10,6 +10,11 @@ We use the Moloch.sol contracts for managing a DAO treasury and governance platf
 
 ## [Quantstamp](https://quantstamp.com/)
 
+From Bill on June 17
+
+- $70k cash
+- or $60k in HAUS
+
 Bill and Tae have contacts
 
 Request submitted on March 15, 2022
