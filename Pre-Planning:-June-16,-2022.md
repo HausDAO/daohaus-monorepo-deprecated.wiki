@@ -15,6 +15,17 @@ Define 'deployment' for each alpha product and what we'll target for end of June
 
 ## Discussion
 
+- Try not to feel critical
+- Does not seem we are truly reflecting
+- Kali is shipping
+- Our contracts are not done
+- We need all hands on deck to ship this
+- Would a separate server help us focus?
+
+## [Dragon Power](https://miro.com/app/board/uXjVOsEycwA=/?share_link_id=167039766382)
+
+<img width="1324" alt="miro" src="https://user-images.githubusercontent.com/522182/174307943-35fc2056-fdb5-4638-8953-aeb93c5250ba.png">
+
 ### This Week's Priorities
 
 - Summoner
