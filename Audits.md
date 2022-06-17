@@ -14,6 +14,7 @@ From Bill on June 17
 
 - $70k cash
 - or $60k in HAUS
+- They said they could actually start in next week or two
 
 Bill and Tae have contacts
 
