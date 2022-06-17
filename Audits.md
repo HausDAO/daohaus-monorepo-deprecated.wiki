@@ -12,7 +12,7 @@ We use the Moloch.sol contracts for managing a DAO treasury and governance platf
 
 From Bill on June 17
 
-- $70k cash
+- $90k cash
 - or $60k in HAUS
 - They said they could actually start in next week or two
 
