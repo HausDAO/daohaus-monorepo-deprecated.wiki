@@ -218,7 +218,49 @@ Is there any documentation that needs to be removed?
 
 #### v2 Notes
 
+- New community contributor last week
+- #1915 high priority issue that needs some deeper investigation
+- **Gnosis Safe v2**
+    - Complete, but we may want additional documentation support
+- **Poster Boost**
+    - Complete, but we will want additional documentation to clarity how it works
+- **Lit Integration**
+    - Working with the Lit team, still in progress to resolve the identified issues (auth and populating modals with our DAO data via the params)
+    - Should be able to wrap this up once these are resolved
+- **Graph hosted service **
+    - Identify our options and elevate this in priority
+
+
 #### v3 Notes
+
+- Lots of progress on Summoner -- there is a video of the demo available
+- Several issues reviewed and merged at the tail end of the week
+- Development:
+    - DAOhaus Connect and Summoner mobile views will be merged in later today
+    - Global Navbar is in Design stage
+- **DAOhaus Components**:
+    - Refactored to match all our designs and styles
+    - Backlog -- refactor to use the new `<Label/>` component
+- **Hub**
+    - Moving along -- producer and consumer jobs in progress and watching a NX PR 
+- **Summoner**
+    - Tooltips are getting focus on tabbing -- this is likely intended behavior for keyboard accessibility
+    - Each input with a tooltip gets focus before getting into the next field
+- **Contracts**
+    - Fuzzing changes have been merged in
+
+##### Design
+
+- Core UI prototype updates
+- Global Nav UX and UI design
+    - Layout components to be updated with the new breakpoints
+- Start to show the decentralization and compositional elements of our apps -- SDK and component library being used (as we update modularly)
+
+##### Discovery & Dragons
+
+- Spent time investigating what *done* means for each of our packages and apps for our Alpha releases
+    - README, licenses, docs (initial usage), some require NPM publishing
+- Additional conversations around publishing, deploying, and versioning would be good for us to dive into 
 
 ### ToDo
 
