@@ -16,6 +16,7 @@
 - [HackMD](https://github.com/HausDAO/daohaus-monorepo/wiki/Resources#hackmd)
 - [State Management](https://github.com/HausDAO/daohaus-monorepo/wiki/State-Management)
 - [DAO Database](https://github.com/HausDAO/daohaus-monorepo/wiki/DAO-Database)
+- [Semantic Versioning](https://semver.org/)
 
 ## [Projects](https://github.com/HausDAO/daohaus-monorepo/wiki/Projects)
 
