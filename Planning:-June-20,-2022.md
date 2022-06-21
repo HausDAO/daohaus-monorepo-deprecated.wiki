@@ -35,11 +35,12 @@
 
 Are there any high priority bugs that need to be squashed this week?
 
+- Bug: WSOD on Proposal List Page due to bad minion action[#1915](https://github.com/HausDAO/daohaus-app/issues/1915)
+
 #### [gnosis-safe-v2](https://github.com/HausDAO/daohaus-app/milestone/5)
 
 - 💥
-
-Is there any documentation required?
+- Should add documentation around the upgrade path
 
 #### Poster
 
@@ -60,7 +61,8 @@ What do we need to do for documentation?
 
 #### [Lit Integration Boost](https://github.com/HausDAO/daohaus-app/issues/1774)
 
-- Brian is talking with Keating and Lit team
+- Problems with authentication and populating modal with DAO addresses
+- Waiting on a response from the Lit team
 
 #### [remove-allies](https://github.com/HausDAO/daohaus-app/milestone/1)
 
@@ -70,6 +72,7 @@ Is there any documentation that needs to be removed?
 
 #### [Replace Graph Hosted Service](https://github.com/HausDAO/daohaus-app/milestone/6)
 
+- Coming up by EOM
 - What are our options?
 - Are there revenue opportunities here?
 - Could this be one of our offerings?
@@ -132,6 +135,9 @@ Is there any documentation that needs to be removed?
 
 #### [Review](https://github.com/orgs/HausDAO/projects/3/views/3)
 
+- Have had a few issues with deployment
+- PRs look good
+- Will merge and make sure CI is working
 - Implement Dao Database Structure for Initial Dao metadata[#265](https://github.com/HausDAO/daohaus-monorepo/issues/265)
 - Create useViewport Hook[#229](https://github.com/HausDAO/daohaus-monorepo/issues/229)
 - Create DAOhaus Connect: Mobile Views[#234](https://github.com/HausDAO/daohaus-monorepo/issues/234)
@@ -143,18 +149,28 @@ Is there any documentation that needs to be removed?
 
 ##### [`haus-components`](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3A%22haus-components%22)
 
-- Color system
-- Toasts
+- Color system is done
+- Working on Toasts now
+- Should Rowdy work on the hook too?
 - Viewports
+- Some components may need to be refactored
+- Breakpoints are ready for review
 
 ##### [`hub`](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3Ahub)
 
-- ECMAScript modules node issues with Set up DAO Producer Job[#194](https://github.com/HausDAO/daohaus-monorepo/issues/194)
-- Keating could use some help if anyone is familiar with ESM
+- Fixed Ceramic issues causing build errors
+- Current blocked waiting on merge from NX team
+- UI elements should be in a PR today
+- All that is left is the profile view
 
 ##### [`summoner`](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3Asummoner)
 
-- Need a Typescript sync
+- Had hack session last Friday
+- Resolved issues with build and tests failing
+- Has PRs that need to be merged
+- Should create issue to address tooltip focus when tabbing
+- 90% is type safe. Diminishing returns on the remaining 10%
+- Adding prefix to comments for stuff that needs to be refactored
 
 ##### [`haus-data`](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3A%22haus-data%22)
 
@@ -163,8 +179,9 @@ Is there any documentation that needs to be removed?
 
 ##### [`contracts`](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3Acontracts) and [`subgraphs`](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3Asubgraphs)
 
-- Fuzzing
-- Consider aligning the names of functions and events with [OpenZeppelin](https://www.openzeppelin.com/) and Compound's Governor Bravo
+- All Fuzzing changes have been merged
+- May want to add ignore statements to the Gnosis specific issues
+- Not necessary to align the names of functions and events with [OpenZeppelin](https://www.openzeppelin.com/) and Compound's Governor Bravo. Not a priority for DAOstar.
 - Quantstamp ready to audit (90K cash or 60K HAUS)
 - dao database subgraph work is done. doing some more legwork on json-schema definition/documentation https://json-schema.org/
 
@@ -185,6 +202,9 @@ Is there any documentation that needs to be removed?
 
 #### Design
 
+- Global navigation
+- Light mode/dark mode switch
+
 #### Discovery
 
 ##### [Dragon Power](https://miro.com/app/board/uXjVOsEycwA=/?share_link_id=167039766382)
@@ -197,6 +217,9 @@ Is there any documentation that needs to be removed?
 
 ### Priorities for This Week
 
+- Get order of merges sorted for summoner
+- Clear blockers for hub
+
 ### Other Projects
 
 - Gnosis [Nomad](https://github.com/gnosis/zodiac-module-nomad) module to control safes across bridges
@@ -204,6 +227,7 @@ Is there any documentation that needs to be removed?
 ### Thoughts
 
 - 2 weeks left
+- Need to spend some time organizing wiki
 
 #### Issues
 
