@@ -13,6 +13,7 @@ Rages are about testing new ideas, tools and processes fast! They are about lear
 - [Baal CLI](https://hackmd.io/@daohaus/B1IltXsmc) (HackMD)
 - [Haus SDK Spec](https://hackmd.io/wtDwRLeVTsepeDjeiQ0lyg?view) (HackMD)
 - [Minion Safe WalletConnect](https://hackmd.io/@Dekan/ryb01HnV9) (HackMD)
+- [Nomad Cross Chain Safe](https://hackmd.io/@n9WpQ-q1Sb6BlpsaQLuvLQ/ryN-LDzOc/edit)
 
 ## Rages Needed (As of 3/17/2022)
 
