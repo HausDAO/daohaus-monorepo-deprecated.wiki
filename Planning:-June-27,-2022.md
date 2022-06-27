@@ -83,9 +83,9 @@ This is the last week in this alpha push!!!
 
 #### Done
 
-<img width="294" alt="invisible-suburbs-this" src="https://user-images.githubusercontent.com/522182/174626038-47999da5-d3dc-449a-95b2-85984ea0471d.png">
+<img width="246" alt="invisible-suburbs-this" src="https://user-images.githubusercontent.com/522182/176010999-19ae9256-695a-4dc8-903d-ae0969176f2a.png">
 
-<img width="272" alt="invisible-suburbs-last" src="https://user-images.githubusercontent.com/522182/173379284-63dd4b39-a91c-4e94-a055-a99fd5c82ac7.png">
+<img width="294" alt="invisible-suburbs-last" src="https://user-images.githubusercontent.com/522182/174626038-47999da5-d3dc-449a-95b2-85984ea0471d.png">
 
 #### [`daohaus-monorepo`](https://github.com/HausDAO/daohaus-monorepo/)
 
