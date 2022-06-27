@@ -53,6 +53,7 @@
 #### Other 
 
 - Deprecate Rinkeby/Kovan Support and Add Goerli[#1911](https://github.com/HausDAO/daohaus-app/issues/1911)
+- Do we need comms around these updates?
 
 #### [daohaus-website](https://github.com/HausDAO/daohaus-website)
 
@@ -119,29 +120,56 @@ This is the last week in this alpha push!!!
 
 #### [Review](https://github.com/orgs/HausDAO/projects/3/views/3)
 
+Clear it out!
+
+- Define Review Process[#32](https://github.com/HausDAO/daohaus-monorepo/issues/32)
 - Refactor out TXBuilder into feature lib[#302](https://github.com/HausDAO/daohaus-monorepo/issues/302)
 - Summoner Toasts[#63](https://github.com/HausDAO/daohaus-monorepo/issues/63)
 
 #### Development
 
+- Focus on the domain stuff and NPM in a jam on Wednesday
+
 ##### [`daohaus-connect`](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3A%22daohaus-connect%22)
 
+- Some global stuff is causing crashes
+- May have to fix before publishing packages
+- Create issue to add support for Safari
+
 ##### [`haus-components`](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3A%22haus-components%22)
+
+- A lot of refactoring is required to leverage the gains as we move into Core UI
 
 ##### [`hub`](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3Ahub)
 
 - Current blocked waiting on merge from NX team
+- This is a bigger issue on their end and we should come back to this later
+- We can use the SDK for now
+- Current set-up should allow us to do flexible queries
+- 10 issues `ready-for-dev`
+- Issues have been split up into meaningful chunks
+- Keating, Jord and JP will meet to determine how to break up this week's work
 
 ##### [`summoner`](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3Asummoner)
 
 ##### [`haus-data`](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3A%22haus-data%22)
 
+- Close on pagination
+- Needs some refactoring
+- May break up profile and query
+- We have single proposal and member queries
+
 ##### [`contracts`](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3Acontracts) and [`subgraphs`](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3Asubgraphs)
+
+- Factory is working for safe upgrade
+- Need to spike with Santiago
+- Should be ready for audit
+- May consider doing Hacken with MolochMystics funds and saving Quantstamp for later
 
 ##### [`core-ui`](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3A%22core-ui%22)
 
 - Jord is raging
-- Do we need a jam session this week for planning?
+- We should jam next week
 
 ##### `blocked`
 
@@ -157,15 +185,16 @@ This is the last week in this alpha push!!!
 
 #### Specification
 
-- Get everything in spec `ready-for-dev`
+- `ready-for-dev`
 - Prioritize column
 
 #### Design
 
-- Global navigation
-- Light mode/dark mode switch
+- Is displaying lists as cards a consistent pattern we will use on mobile?
 
 #### Discovery
+
+- Should identify the patterns between Core UI, Hub and Summoner to determine what can be abstracted in builders
 
 ##### [Dragon Power](https://miro.com/app/board/uXjVOsEycwA=/?share_link_id=167039766382)
 
@@ -193,6 +222,7 @@ This is the last week in this alpha push!!!
 
 #### Opportunities
 
+- Start working on a QA checklist
 - Testing plan
 
 ### Notes
