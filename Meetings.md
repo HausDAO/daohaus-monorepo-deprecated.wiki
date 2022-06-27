@@ -72,6 +72,7 @@ To help us focus and have time to get shit done Magesmiths boycott meetings on W
 
 ### Planning
 
+- [June 20, 2022](https://github.com/HausDAO/daohaus-monorepo/wiki/Planning:-June-20,-2022)
 - [June 13, 2022](https://github.com/HausDAO/daohaus-monorepo/wiki/Planning:-June-13,-2022)
 - [June 6, 2022](https://github.com/HausDAO/daohaus-monorepo/wiki/Planning:-June-6,-2022)
 - [May 30, 2022](https://github.com/HausDAO/daohaus-monorepo/wiki/Planning:-May-30,-2022)
