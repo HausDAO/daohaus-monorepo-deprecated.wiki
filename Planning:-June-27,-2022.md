@@ -173,7 +173,7 @@ This is the last week in this alpha push!!!
 
 ### Milestones
 
-<img width="1247" alt="milestones" src="https://user-images.githubusercontent.com/522182/174630347-d67289ff-afdc-4c79-b15f-bdb7cefcdaf5.png">
+<img width="1241" alt="milestones" src="https://user-images.githubusercontent.com/522182/175996119-1a34613a-2a56-4eeb-b576-c4071800266d.png">
 
 ### Priorities for This Week
 
