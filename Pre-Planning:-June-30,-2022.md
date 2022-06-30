@@ -39,11 +39,7 @@
 
 ### [DAOhaus Connect](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3A%22daohaus-connect%22)
 
-<img width="783" alt="daohaus-connect" src="https://user-images.githubusercontent.com/522182/175438492-51eb3c23-ff48-4871-a2ed-c408e185584b.png">
-
 ### [HAUS Components](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3A%22haus-components%22)
-
-<img width="783" alt="haus-components" src="https://user-images.githubusercontent.com/522182/175438556-10525c7f-71ee-4433-8a41-13c43daf6ba9.png">
 
 ### [SDK](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3A%22haus-data%22)
 
