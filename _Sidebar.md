@@ -8,7 +8,6 @@
 - [NPM](https://github.com/HausDAO/daohaus-monorepo/wiki/NPM)
 - [Contracts](https://github.com/HausDAO/daohaus-monorepo/wiki/Contracts)
 - [Subgraphs](https://github.com/HausDAO/daohaus-monorepo/wiki/Resources#subgraphs)
-- [Database](https://github.com/HausDAO/daohaus-monorepo/wiki/DAO-Database)
 - [Components](https://github.com/HausDAO/daohaus-monorepo/wiki/Components)
 - [Libraries](https://github.com/HausDAO/daohaus-monorepo/wiki/Resources#libraries)
 - [SDK](https://github.com/HausDAO/daohaus-monorepo/wiki/Resources#sdk)
