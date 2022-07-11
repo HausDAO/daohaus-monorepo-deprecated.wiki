@@ -19,7 +19,7 @@ Each of these is currently published on `npm` (mostly as alpha releases). The cu
 
 ## When to Update
 
-- When we merge a feature or fix branch into our `develop` branch (or even directly into `master` in the case of a critical fix) the version needs to be bumped in the `package.json`.
+- When we merge a feature or fix branch into our `develop` branch (or even directly into `master` in the case of a critical fix) the version needs to be bumped in the affected package's `package.json`.
 - Once the version has been updated the package will publish to `npm` when merged into `master`
 - Version bumps can be done on a separate PR indicating this
 
