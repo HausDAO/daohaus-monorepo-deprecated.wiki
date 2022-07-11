@@ -14,6 +14,7 @@
 - [Figma](https://github.com/HausDAO/daohaus-monorepo/wiki/Resources#figma)
 - [HackMD](https://github.com/HausDAO/daohaus-monorepo/wiki/Resources#hackmd)
 - [State Management](https://github.com/HausDAO/daohaus-monorepo/wiki/State-Management)
+- [Versioning Process for Deployed npm Packages](https://github.com/HausDAO/daohaus-monorepo/wiki/Versioning-Process-for-Deployed-npm-Packages)
 - [DAO Database](https://github.com/HausDAO/daohaus-monorepo/wiki/DAO-Database)
 - [Semantic Versioning](https://semver.org/)
 
