@@ -17,6 +17,7 @@
 - [Versioning Process for Deployed npm Packages](https://github.com/HausDAO/daohaus-monorepo/wiki/Versioning-Process-for-Deployed-npm-Packages)
 - [DAO Database](https://github.com/HausDAO/daohaus-monorepo/wiki/DAO-Database)
 - [Semantic Versioning](https://semver.org/)
+- [Testing](https://github.com/HausDAO/daohaus-monorepo/wiki/Testing)
 
 ## [Projects](https://github.com/HausDAO/daohaus-monorepo/wiki/Projects)
 
