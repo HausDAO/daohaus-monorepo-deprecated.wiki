@@ -55,6 +55,12 @@ To help us focus and have time to get shit done Magesmiths boycott meetings on W
 
 ### Pre Planning
 
+#### RFP 001
+
+- [July 14, 2022](https://github.com/HausDAO/daohaus-monorepo/wiki/Pre-Planning:-July-14,-2022)
+
+#### Q2 2022
+
 - [June 30, 2022](https://github.com/HausDAO/daohaus-monorepo/wiki/Pre-Planning:-June-30,-2022)
 - [June 23, 2022](https://github.com/HausDAO/daohaus-monorepo/wiki/Pre-Planning:-June-23,-2022)
 - [June 16, 2022](https://github.com/HausDAO/daohaus-monorepo/wiki/Pre-Planning:-June-16,-2022)
@@ -72,6 +78,8 @@ To help us focus and have time to get shit done Magesmiths boycott meetings on W
 - [March 24, 2022](https://github.com/HausDAO/daohaus-monorepo/wiki/Pre-Planning:-March-24,-2022)
 
 ### Planning
+
+### Q2 2022
 
 - [June 20, 2022](https://github.com/HausDAO/daohaus-monorepo/wiki/Planning:-June-20,-2022)
 - [June 13, 2022](https://github.com/HausDAO/daohaus-monorepo/wiki/Planning:-June-13,-2022)
@@ -93,4 +101,3 @@ To help us focus and have time to get shit done Magesmiths boycott meetings on W
 - [May 3, 2022](https://github.com/HausDAO/daohaus-monorepo/wiki/Component-Sync:-May-3,-2022)
 - [April 26, 2022](https://github.com/HausDAO/daohaus-monorepo/wiki/Component-Sync:-April-26,-2022)
 - [April 5, 2022](https://github.com/HausDAO/daohaus-monorepo/wiki/Component-Sync:-April-5,-2022)
-
