@@ -1,6 +1,6 @@
 ## Priorities
 
-- Unstructured work
+- Free-for-all next week
 - Focus on toolbox (Software Development Kit, Component Library, Decentralized Infrastructure)
 - Get issues stubbed out so we can prioritize and plan
 - Extract as many components as possible
