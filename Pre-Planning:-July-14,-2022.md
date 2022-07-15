@@ -35,11 +35,19 @@
 
 #### [nomad](https://github.com/HausDAO/daohaus-app/milestone/8)
 
+<img width="1233" alt="nomad" src="https://user-images.githubusercontent.com/522182/179310736-8c9800b5-dcaa-422d-adb6-8c70181d71a3.png">
+
 #### [metaposter](https://github.com/HausDAO/daohaus-app/milestone/3)
+
+<img width="1233" alt="metaposter" src="https://user-images.githubusercontent.com/522182/179310783-54e263dd-6d1e-49c5-9e65-e6dfa09ab9c8.png">
 
 #### [testnet-transition](https://github.com/HausDAO/daohaus-app/milestone/9)
 
+<img width="1233" alt="testnet-transition" src="https://user-images.githubusercontent.com/522182/179310837-e29a6f3c-26e8-4c01-9088-fc6b5342705a.png">
+
 #### [Bugs](https://github.com/HausDAO/daohaus-app/issues?q=is%3Aissue+is%3Aopen+label%3Abug)
+
+<img width="1233" alt="bugs" src="https://user-images.githubusercontent.com/522182/179310888-61c78755-d342-4846-bfc2-b4ba252ee94a.png">
 
 #### Other 
 
