@@ -36,9 +36,17 @@ Are there any high priority bugs that need to be squashed this week?
 
 ##### [testnet-transition](https://github.com/HausDAO/daohaus-app/milestone/9)
 
+- In good shape for Goerli
+- Do we want to add support for Sepolia?
+
 ##### [metaposter](https://github.com/HausDAO/daohaus-app/milestone/3)
 
+- PR in from a community contributor for Poster docs
+- Deprioritized for now to focus on v3 work
+
 ##### [nomad](https://github.com/HausDAO/daohaus-app/milestone/8)
+
+- PR in from Santiago
 
 ### v3: [Spectral Nations](https://github.com/orgs/HausDAO/projects/18/views/1) v. [Invisible Suburbs](https://github.com/orgs/HausDAO/projects/3/views/3)
 
@@ -50,14 +58,14 @@ Inception and Implementation
 - Focus on toolbox (Software Development Kit, Component Library, Decentralized Infrastructure)
 - Get issues stubbed out so we can prioritize and plan
 - Extract as many components as possible
-- Strip Core UI to bar essentials
+- Strip Core UI to bare essentials
 
 #### Done
 
 <img width="346" alt="invisible-suburbs-this" src="https://user-images.githubusercontent.com/522182/179547482-e190e3d2-9351-4012-a5d7-41ad033f66bb.png">
 
-- [ ] Close out open issues
-- [ ] Archive all issues tagged with `july-18`
+- [x] Close out open issues
+- [x] Archive all issues tagged with `july-18`
 
 #### [`daohaus-monorepo`](https://github.com/HausDAO/daohaus-monorepo/)
 
@@ -82,13 +90,16 @@ Inception and Implementation
 
 ##### Total
 
--125 Open Issues
+- 125 Open Issues
 
 #### Milestones
 
 <img width="822" alt="milestones" src="https://user-images.githubusercontent.com/522182/179549142-9b871d88-d170-4386-b5ac-2a132c5d80e9.png">
 
 #### [Review](https://github.com/orgs/HausDAO/projects/3/views/3)
+
+- Heavy load in Review
+- Will sync on review after Planning
 
 #### Development
 
@@ -98,7 +109,23 @@ Inception and Implementation
 
 ##### [infra-beta](https://github.com/HausDAO/daohaus-monorepo/milestone/12)
 
+- Have a branch shared with Hacken for audit
+- Added ragequit native token
+- Need issue for subgraph updates
+
 ##### [core-ui-beta](https://github.com/HausDAO/daohaus-monorepo/milestone/3)
+
+#### Other
+
+- Santiago created Summon for Safe App factory for deploying from safes on Gnosis
+
+##### [testing-alpha](https://github.com/HausDAO/daohaus-monorepo/milestone/13)
+
+- Need to put some effort this week into defining testing plan
+
+##### [docs-beta](https://github.com/HausDAO/daohaus-monorepo/milestone/14)
+
+- Have MVP of [toolbox docs](https://hackmd.io/@daohaus/V3Docs-Index)
 
 ##### `blocked`
 
@@ -108,7 +135,7 @@ Inception and Implementation
 
 **[v3](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3A%22blocked%22)**
 
-- 
+- Deploy Sage Storybook[#36](https://github.com/HausDAO/daohaus-monorepo/issues/36)
 
 #### Specification
 
@@ -127,6 +154,8 @@ Inception and Implementation
 - Having a lot of problems with the build
 
 #### Opportunities
+
+- How do we get Santiago involved in v3?
 
 ### Notes
 
