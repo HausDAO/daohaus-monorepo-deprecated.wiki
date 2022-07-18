@@ -36,6 +36,14 @@ We don't have any set styleguide in place for commit messages, but we try to kee
   - One of the most important pieces of information in the template is if you've installed specific packages. Noting this (and any other instructions for reviewers) will help streamline our process!
   - Here is a [link to our PR template](https://github.com/HausDAO/daohaus-monorepo/blob/develop/.github/pull_request_template.md).
 
+## Merging PRs
+- when merging from `branchx` into `develop`, use **Squash and merge**. This allows changes to be represented in one commit.
+- when merging from `develop` into `master`, use standard **merge**. This maintains the changes as one commit per change in the master branch.
+
+**IMPORTANT NOTE**
+our github wide settings on the UI are set to default to merge with **Squash and Merge**. In order to avoid this on master, make sure you use the dropdown arrow to switch to standard **merge**
+
+![Screen Shot 2022-07-18 at 3 15 41 PM](https://user-images.githubusercontent.com/5998100/179618675-7aa89157-9d5b-4ae9-8f27-ea6d9a21323d.png)
 
 ## Review
 
