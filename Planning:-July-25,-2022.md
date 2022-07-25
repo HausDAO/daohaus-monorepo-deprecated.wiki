@@ -99,7 +99,6 @@ Inception and Implementation
 
 #### [Review](https://github.com/orgs/HausDAO/projects/3/views/3)
 
-- Heavy load in Review
 - Fix Build Issue on Component Library Storybook[#398](https://github.com/HausDAO/daohaus-monorepo/issues/398)
 - Deploy Sage Storybook[#36](https://github.com/HausDAO/daohaus-monorepo/issues/36)
 - Create the DAO Context[#303](https://github.com/HausDAO/daohaus-monorepo/issues/303)
@@ -144,6 +143,8 @@ Which cards do we want to pull in this week?
 - Update Subgraphs and SDK with new Baal[#462](https://github.com/HausDAO/daohaus-monorepo/issues/462)
 
 #### Specification
+
+- Dragon team working to get all cards with Milestones specced and ready for Dev
 
 #### Design
 
