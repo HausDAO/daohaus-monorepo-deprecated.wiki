@@ -165,7 +165,7 @@ Which cards do we want to pull in this week?
 
 #### Opportunities
 
-- 
+- Do we want to continue doing Camp Fire Demos?
 
 ### Notes
 
