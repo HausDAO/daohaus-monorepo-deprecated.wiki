@@ -148,6 +148,8 @@ Which cards do we want to pull in this week?
 
 #### Design
 
+- Hoping to get Core UI scaled back designs ready for Specification by end of this week
+
 #### Discovery
 
 ##### [Dragon Power](https://miro.com/app/board/uXjVOsEycwA=/?share_link_id=167039766382)
