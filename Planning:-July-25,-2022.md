@@ -42,7 +42,9 @@ Are there any high priority bugs that need to be squashed this week?
 
 ##### [nomad](https://github.com/HausDAO/daohaus-app/milestone/8)
 
-- 
+- Nomad boost integration [#1932](https://github.com/HausDAO/daohaus-app/pull/1932)
+- Santiago found a few issues that need to be addressed
+- Needs a Loom demo recorded to help with review and testing
 
 ### v3: [Spectral Nations](https://github.com/orgs/HausDAO/projects/18/views/1) v. [Invisible Suburbs](https://github.com/orgs/HausDAO/projects/3/views/3)
 
@@ -63,7 +65,7 @@ Inception and Implementation
 <img width="346" alt="invisible-suburbs-previous" src="https://user-images.githubusercontent.com/522182/179547482-e190e3d2-9351-4012-a5d7-41ad033f66bb.png">
 
 - [x] Close out open issues
-- [ ] Archive all issues tagged with `july-25`
+- [x] Archive all issues tagged with `july-25`
 
 #### [`daohaus-monorepo`](https://github.com/HausDAO/daohaus-monorepo/)
 
@@ -110,9 +112,19 @@ Which cards do we want to pull in this week?
 
 ##### [sdk-beta](https://github.com/HausDAO/daohaus-monorepo/milestone/10)
 
+- Having to do additional work on FormBuilder[#406](https://github.com/HausDAO/daohaus-monorepo/issues/406)
+- React Hook is different
+- Validation is really buggy
+- Not really happy with the available options
+    - May need to version back to v2 but that does not have good TS support 
+- Will work on TX Builder after Form Builder
+
 ##### [component-library-beta](https://github.com/HausDAO/daohaus-monorepo/milestone/11)
 
 ##### [infra-beta](https://github.com/HausDAO/daohaus-monorepo/milestone/12)
+
+- Add ticket to figure out [Continuous Deployment](https://github.com/HausDAO/daohaus-monorepo/issues/504)
+- Hacken ready for audit. Need documentation and payment
 
 ##### [core-ui-beta](https://github.com/HausDAO/daohaus-monorepo/milestone/3)
 
@@ -120,7 +132,8 @@ Which cards do we want to pull in this week?
 
 ##### Gnosis Safe Summon App
 
-- 
+- Gnosis Safe Summon App: Update baal factory address[#491](https://github.com/HausDAO/daohaus-monorepo/issues/491)
+- Gnosis Safe Summon App: Add some Daohaus Branding[#488](https://github.com/HausDAO/daohaus-monorepo/issues/488)
 
 ##### [testing-alpha](https://github.com/HausDAO/daohaus-monorepo/milestone/13)
 
@@ -148,6 +161,7 @@ Which cards do we want to pull in this week?
 
 #### Design
 
+- Working on design review of Summon and Hub apps
 - Hoping to get Core UI scaled back designs ready for Specification by end of this week
 
 #### Discovery
@@ -161,11 +175,19 @@ Which cards do we want to pull in this week?
 
 #### Issues
 
-- 
+- Would not mind having each library as a separate milestone
 
 #### Opportunities
 
 - Do we want to continue doing Camp Fire Demos?
+    - Good ritual
+    - Requires a lot to prepare
+    - Not getting a good turnout
+    - How can we have a lightweight version that aligns better with our releases? 
+    - How can we leverage our following?
+    - How can we improve our process and documentation to improve preparation? (Loom videos)
+- Can we standardize Loom demos to show how features work or the steps required to reproduce bugs?
+- MCON workshop
 
 ### Notes
 
