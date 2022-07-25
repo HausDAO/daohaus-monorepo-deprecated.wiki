@@ -5,6 +5,7 @@ Moloch! Moloch! Robot apartments! **invisible suburbs**! skeleton treasuries! bl
 ## DAOhaus App Version 3 (v3)
 
 - [NPM](https://www.npmjs.com/search?q=daohaus)
+- [Storybook](https://storybook.daohaus.fun/)
 - [Summoner](https://summon.daohaus.fun/)
 - [Hub](https://hub.daohaus.fun/)
 
