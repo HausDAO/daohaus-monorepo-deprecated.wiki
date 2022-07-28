@@ -1,8 +1,19 @@
 ## Priorities
 
+- Resolve our ops issues
+- Get work on Invisible Suburbs moved to Done
+- Finish up FormBuilder and move to ProposalBuilder
+- Keep pumping out components
+
+## Discussion
+
+- Still have work that is not Done from this week
+- Have enough in Ready for Monday
+- Can start jamming on core-ui specification
+- Will need to incorporate a way to include the results of testing in our planning
 - Making progress
 - In good shape for next week
-- Amount of work is doable
+- Amount of work seems doable
 
 ## Boards
 
@@ -21,13 +32,6 @@
 - [core-ui-beta](https://github.com/HausDAO/daohaus-monorepo/milestone/3)
 - [testing-alpha](https://github.com/HausDAO/daohaus-monorepo/milestone/13)
 - [docs-beta](https://github.com/HausDAO/daohaus-monorepo/milestone/14)
-
-## Discussion
-
-- Still have work that is not Done from this week
-- Have enough in Ready for Monday
-- Can start jamming on core-ui specification
-- Will need to incorporate a way to include the results of testing in our planning
 
 ## Updates
 
