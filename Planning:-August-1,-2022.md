@@ -56,7 +56,10 @@ Inception and Implementation
 
 #### Priorities
 
-- 
+- Resolve our ops issues
+- Get work on Invisible Suburbs moved to Done
+- Finish up FormBuilder and move to ProposalBuilder
+- Keep pumping out components
 
 #### Done
 
