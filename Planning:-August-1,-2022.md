@@ -177,11 +177,11 @@ Which cards do we want to pull in this week?
 
 ### Thoughts
 
-- 
+- Still a lot of work in progress from last week
+- Need to start incorporating Bugs from testing 
 
 #### Issues
 
-- Still a lot of work in progress from last week
 - OPs issues. Do we still need to swarm?
 - Bump to React 18
 - 5 weeks to MCON
