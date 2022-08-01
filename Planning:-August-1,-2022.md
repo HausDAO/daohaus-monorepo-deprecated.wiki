@@ -184,6 +184,8 @@ Which cards do we want to pull in this week?
 
 #### Opportunities
 
+- Trying to get wxDai payments out today
+
 ### Notes
 
 ### ToDo
