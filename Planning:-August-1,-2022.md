@@ -179,6 +179,7 @@ Which cards do we want to pull in this week?
 #### Issues
 
 - OPs issues. Do we still need to swarm?
+- Bump to React 18
 - 5 weeks to MCON
 
 #### Opportunities
