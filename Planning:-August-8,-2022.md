@@ -160,10 +160,11 @@ Which cards do we want to pull in this week?
 #### Specification
 
 - Bunch of Core UI components
+- Sam and Jord need to jam
 
 #### Design
 
-- 
+- Incorporating feedback on Core UI
 
 #### Discovery
 
@@ -191,10 +192,14 @@ Which cards do we want to pull in this week?
 
 - Ops issues are still an ongoing game of Whac-A-Mole
 - 4 weeks to MCON
+- Still creating more new issues than we are finishing
+- Run the risk of getting everything close but nothing done
 
 #### Opportunities
 
+- Undercommit then help each other when we have spare cycles
 - Help with OPs
+- Let's try to stay focused and collaborate
 
 ### Notes
 
