@@ -36,14 +36,15 @@ Are there any high priority bugs that need to be squashed this week?
 
 ##### [testnet-transition](https://github.com/HausDAO/daohaus-app/milestone/9)
 
-- 
+- Bug: Moloch Token Boost not working on Goerli [#2003](https://github.com/HausDAO/daohaus-app/issues/2003)
+
 ##### [metaposter](https://github.com/HausDAO/daohaus-app/milestone/3)
 
 - 
 
 ##### [thegraph-replace](https://github.com/HausDAO/daohaus-app/milestone/6)
 
-- Meeting this week to discuss our options
+- Meeting on Tuesday at 13:00 CDT to discuss our options
 
 ##### [nomad](https://github.com/HausDAO/daohaus-app/milestone/8)
 
@@ -110,29 +111,29 @@ Inception and Implementation
 #### [Review](https://github.com/orgs/HausDAO/projects/3/views/3)
 
 - Create Modal Component[#231](https://github.com/HausDAO/daohaus-monorepo/issues/231)
-- SDK: Library Re-Org Specification[#490](https://github.com/HausDAO/daohaus-monorepo/issues/490)
+- Multi TX Functionality, Helpers and BuilderFn.[#602](https://github.com/HausDAO/daohaus-monorepo/issues/602)
 
 #### Development
 
 ##### [sdk-beta](https://github.com/HausDAO/daohaus-monorepo/milestone/10)
 
-- SDK: Library Re-Org Specification[#490](https://github.com/HausDAO/daohaus-monorepo/issues/490)
-- FormBuilder is done. Still a few outstanding TS issues
-- Moving to TransactionBuilder
+- Found a big chunk of stuff we did not create issues for with TX Builder
+- Working on gas estimation
+- TX Builder has a lot going on. Should do a group review to discuss and kick off testing
 
 ##### [component-library-beta](https://github.com/HausDAO/daohaus-monorepo/milestone/11)
 
-- Hopefully Rowdy can complete Create MemberCard Component[#429](https://github.com/HausDAO/daohaus-monorepo/issues/429) before going OOO
+- Create MemberCard Component[#429](https://github.com/HausDAO/daohaus-monorepo/issues/429) needs feedback from team on how we are handling the drop-down
 
 ##### [infra-beta](https://github.com/HausDAO/daohaus-monorepo/milestone/12)
 
-- Set Up Bank Vault Consumer Job[#195](https://github.com/HausDAO/daohaus-monorepo/issues/195)
-- Figure out Continuous Deployment for Helm Charts[#504](https://github.com/HausDAO/daohaus-monorepo/issues/504)
+- Set Up Bank Vault Consumer Job[#195](https://github.com/HausDAO/daohaus-monorepo/issues/195) is close. Wrapping up some build stuff
+- Got a strategy in mind to Figure out Continuous Deployment for Helm Charts[#504](https://github.com/HausDAO/daohaus-monorepo/issues/504)
 
 ##### [core-ui-beta](https://github.com/HausDAO/daohaus-monorepo/milestone/3)
 
-- Sam wanting to get into the ready only views this week
-- There are still components that need to be prioritized before we start building forms
+- Got some views in last week
+- Have some questions about how we want to handle tables
 
 #### ToDo
 
@@ -142,6 +143,11 @@ Which cards do we want to pull in this week?
 - [v3 Testing](https://github.com/orgs/HausDAO/projects/20)
 
 #### Other
+
+- Have been having some issues with Jest
+- Should we be using the Vite testing suite?
+- Version changes are working. Will update the wiki with prefixes required for semantic versioning
+- Meeting with Auryn on Wednesday
 
 ##### Hacken Audit
 
@@ -156,7 +162,6 @@ Which cards do we want to pull in this week?
 
 **[v3](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3A%22blocked%22)**
 
-
 #### Specification
 
 - Bunch of Core UI components
@@ -164,7 +169,9 @@ Which cards do we want to pull in this week?
 
 #### Design
 
-- Incorporating feedback on Core UI
+- Perfecting stuff
+- Incorporating feedback on Core UI proposal discussion
+- Reviewing Storybook components
 
 #### Discovery
 
@@ -176,6 +183,7 @@ Which cards do we want to pull in this week?
 
 - First pass at Summoner testing last week
 - Identified 7 new issues
+- Spin up some apps in testing this week
 
 ##### [docs-beta](https://github.com/HausDAO/daohaus-monorepo/milestone/14)
 
