@@ -39,6 +39,7 @@ We don't have any set styleguide in place for commit messages, but we try to kee
 ## Merging PRs
 - when merging from `<branch-x>` into `develop`, use **Squash and merge**. This allows changes to be represented in one commit.
 - when merging from `develop` into `master`, use standard **merge**. This maintains the changes as one commit per change in the master branch.
+  * [make sure to run the `CI Release` workflow](https://github.com/HausDAO/daohaus-monorepo/wiki/Versioning-Process-for-Deployed-npm-Packages#release-ci-workflow) before merging into master so our libraries bump to the correct version
 
 **IMPORTANT NOTE**
 our github wide settings on the UI are set to default to merge with **Squash and Merge**. In order to avoid this on master, make sure you use the dropdown arrow to switch to standard **merge**
