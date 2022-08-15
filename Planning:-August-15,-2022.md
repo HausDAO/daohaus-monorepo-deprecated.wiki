@@ -28,6 +28,9 @@
 
 Are there any high priority bugs that need to be squashed this week?
 
+- Plor still has issues with Local Dev: SafeSDK error when running locally[#2006](https://github.com/HausDAO/daohaus-app/issues/2006)
+- Need some eyes on Bug: cancel minion available for non-proposer[#1981](https://github.com/HausDAO/daohaus-app/issues/1981)
+
 #### v2 Projects
 
 <img width="1219" alt="daohaus-app-projects" src="https://user-images.githubusercontent.com/522182/184654049-69e5c934-4a03-4222-b982-fcd5bc309166.png">
@@ -42,10 +45,12 @@ Are there any high priority bugs that need to be squashed this week?
 
 ##### [thegraph-replace](https://github.com/HausDAO/daohaus-app/milestone/6)
 
-- Sent some questions and concerns over to The Graph after our meeting last week.
+- Sent some questions and concerns over to The Graph after our meeting last week
+- Sam completed KYC forms for grant
 
 ##### [nomad](https://github.com/HausDAO/daohaus-app/milestone/8)
 
+- In QA
 - Review and prioritize potential UX improvements
 
 ### v3: [Spectral Nations](https://github.com/orgs/HausDAO/projects/18/views/1) v. [Invisible Suburbs](https://github.com/orgs/HausDAO/projects/3/views/3)
@@ -89,7 +94,6 @@ Inception and Implementation
 - 8 🤖 Moloch Bot
 - 7 Keating
 - 7 Travis
-- 3 Spencer
 - 2 Santiago
 - 1 Spencer
 - 1 JP
@@ -104,6 +108,8 @@ Inception and Implementation
 
 #### [Review](https://github.com/orgs/HausDAO/projects/3/views/3)
 
+Swarm after Planning
+
 - Multi TX Functionality, Helpers and BuilderFn.[#602](https://github.com/HausDAO/daohaus-monorepo/issues/602)
 - Allow TXBuilder to consume UI effects (toasts) for success and error[#420](https://github.com/HausDAO/daohaus-monorepo/issues/420)
 - Implement Search Application State in TXBuilder[#418](https://github.com/HausDAO/daohaus-monorepo/issues/418)
@@ -117,19 +123,24 @@ Inception and Implementation
 
 ##### [sdk-beta](https://github.com/HausDAO/daohaus-monorepo/milestone/10)
 
--
+- Jord will build forms this week to test out TX Builder
+- JP will work on some docs and testing on FormBuilder
+- Jam on Forms and Transactions in this weeks pairing session
 
 ##### [component-library-beta](https://github.com/HausDAO/daohaus-monorepo/milestone/11)
 
--
+- Jord will hop on TributePicker[#569](https://github.com/HausDAO/daohaus-monorepo/issues/569) and PaymentInput(Specialized, Wraps TokenPicker)[#571](https://github.com/HausDAO/daohaus-monorepo/issues/571)
+- Create DropdownButton Component[#114](https://github.com/HausDAO/daohaus-monorepo/issues/114) Rowdy will verify this is complete and move it to Review
+- Brian would like to get into some components this week
 
 ##### [infra-beta](https://github.com/HausDAO/daohaus-monorepo/milestone/12)
 
-- 
+- In review
+- Figure out Continuous Deployment for Helm Charts[#504](https://github.com/HausDAO/daohaus-monorepo/issues/504) is not a high priority
 
 ##### [core-ui-beta](https://github.com/HausDAO/daohaus-monorepo/milestone/3)
 
-- 
+- Create DAO Member Profile Read Only View[#513](https://github.com/HausDAO/daohaus-monorepo/issues/513) - Keating
 
 #### ToDo
 
@@ -144,7 +155,14 @@ Inception and Implementation
 
 ##### Hacken Audit
 
-- Audit should be in progress
+- Audit results came in today
+- Low score on docs
+- No critical issues
+- A high-priority DOS issue
+- Some superficial issues related to public variables
+- Basic clean-up
+- Have 10 days to make the changes
+- Brian and Dekan will spend time on these updates this week
 
 ##### `blocked`
 
@@ -161,7 +179,9 @@ Inception and Implementation
 
 #### Design
 
-- 
+- Working on getting the forms into specification
+- Reviewing epics
+- May have some new issues related to proposals
 
 #### Discovery
 
@@ -169,6 +189,7 @@ Inception and Implementation
 
 - Prioritize last two weeks
 - Figure out how to organize upcoming RFPs
+- May just continue current way of working through September
 
 ##### [testing-alpha](https://github.com/HausDAO/daohaus-monorepo/milestone/13)
 
@@ -181,8 +202,10 @@ Inception and Implementation
 
 ### Thoughts
 
+- Ops is in a better place
 - Still a lot of work in progress
-- Afraid we may not make our milestones for MCON
+- Feeling a little better about our milestones
+- Unsure what may slip for MCON
 
 #### Issues
 
@@ -194,4 +217,9 @@ Inception and Implementation
 
 ### Notes
 
+- Should not be importing the Storybook files into the index. Brian has a PR in to remove
+
 ### ToDo
+
+- Jam on Forms and Transactions in this weeks pairing session
+- Spend some time diving into current privacy events and responsibilities of open-source developers in legal issues
