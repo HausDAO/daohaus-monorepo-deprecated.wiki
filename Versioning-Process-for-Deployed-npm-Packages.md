@@ -44,12 +44,10 @@ We now have a [release workflow](https://github.com/HausDAO/daohaus-monorepo/act
 
 This workflow currently runs on [`workflow_dispatch`](https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows#workflow_dispatch), meaning it is triggered manually from the cli or actions interface:
 
-from the UI:
+#### from the UI:
 <img width="1165" alt="Screen Shot 2022-08-15 at 12 05 56 PM" src="https://user-images.githubusercontent.com/5998100/184690882-fea3972b-e8f5-4620-99f9-d18665ebe505.png">
 
-from the cli:
-
-#### Run CI task
+#### from the CI, run CI task
 ```
 > gh workflow list
 
@@ -65,7 +63,7 @@ Nx migrate  active  31137376
 To see runs for this workflow, try: gh run list --workflow=ci_release.yml
 ```
 
-#### view ci tasks
+#### from the CI, view ci tasks
 ```
 gh workflow view
 
