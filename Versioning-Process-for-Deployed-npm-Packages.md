@@ -45,6 +45,9 @@ We now have a [release workflow](https://github.com/HausDAO/daohaus-monorepo/act
 #### shot from Release task `Version Bump` event:
 <img width="609" alt="Screen Shot 2022-08-15 at 12 16 55 PM" src="https://user-images.githubusercontent.com/5998100/184692521-f92d0d5d-35ad-41db-8a4e-40007e8910fd.png">
 
+Once this workflow completes, we must open the pr the `moloch bot` created against develop:
+
+<img width="1330" alt="Screen Shot 2022-08-15 at 12 20 17 PM" src="https://user-images.githubusercontent.com/5998100/184692851-3d973fcf-ca69-4147-90b4-714d5b157db0.png">
 
 This workflow currently runs on [`workflow_dispatch`](https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows#workflow_dispatch), meaning it is triggered manually from the cli or actions interface:
 
