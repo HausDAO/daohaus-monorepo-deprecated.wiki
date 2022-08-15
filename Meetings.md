@@ -85,6 +85,8 @@ To help us focus and have time to get shit done Magesmiths boycott meetings on W
 
 #### RFP 001
 
+- [August 15, 2022](https://github.com/HausDAO/daohaus-monorepo/wiki/Planning:-August-15,-2022)
+- [August 8, 2022](https://github.com/HausDAO/daohaus-monorepo/wiki/Planning:-August-8,-2022)
 - [August 1, 2022](https://github.com/HausDAO/daohaus-monorepo/wiki/Planning:-August-1,-2022)
 - [July 25, 2022](https://github.com/HausDAO/daohaus-monorepo/wiki/Planning:-July-25,-2022)
 - [July 18, 2022](https://github.com/HausDAO/daohaus-monorepo/wiki/Planning:-July-18,-2022)
