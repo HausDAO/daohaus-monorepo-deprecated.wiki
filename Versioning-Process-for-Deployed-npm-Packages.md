@@ -48,6 +48,8 @@ from the UI:
 <img width="1165" alt="Screen Shot 2022-08-15 at 12 05 56 PM" src="https://user-images.githubusercontent.com/5998100/184690882-fea3972b-e8f5-4620-99f9-d18665ebe505.png">
 
 from the cli:
+
+#### Run CI task
 ```
 > gh workflow list
 
@@ -63,7 +65,7 @@ Nx migrate  active  31137376
 To see runs for this workflow, try: gh run list --workflow=ci_release.yml
 ```
 
-**view ci tasks**
+#### view ci tasks
 ```
 gh workflow view
 
