@@ -31,3 +31,62 @@ Each of these is currently published on `npm` (mostly as alpha releases). The cu
 - 3) The `develop` branch is merged into `master` which kicks off the `npm` publish script
 
 If the version hasn't been bumped before step #3 the publish will fail, and the build will fail
+
+## Release CI Workflow
+
+We now have a [release workflow](https://github.com/HausDAO/daohaus-monorepo/actions/workflows/ci_release.yml) that can be run before develop is merged into master. this release is based on [`@jscutlery/semver`]() and adds [semantic versioning](https://semver.org/) to our commit message flow through `commitlintrc.json`. The current commit lint settings turn **off** the semantic versioning message restrictions currently until we are ready to turn them on. This workflow will do the following:
+
+1) calculates new version of each lib (based on tagging) 
+2) creates/updates a changelog.md file
+3) update package.json
+4) adds the tag to the current version (will consist of changes from the latest commit on develop vs the latest commit on master)
+5) creates a release
+
+This workflow currently runs on [`workflow_dispatch`](https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows#workflow_dispatch), meaning it is triggered manually from the cli or actions interface:
+
+from the UI:
+<img width="1165" alt="Screen Shot 2022-08-15 at 12 05 56 PM" src="https://user-images.githubusercontent.com/5998100/184690882-fea3972b-e8f5-4620-99f9-d18665ebe505.png">
+
+from the cli:
+```
+> gh workflow list
+
+Ci branch   active  24259143
+Ci branch   active  24259950
+CI Release  active  32026227
+CI Test     active  31780132
+Nx migrate  active  31137376
+
+> gh workflow run 'CI Release' --ref develop
+
+✓ Created workflow_dispatch event for develop at develop
+To see runs for this workflow, try: gh run list --workflow=ci_release.yml
+```
+
+**view ci tasks**
+```
+gh workflow view
+
+? Select a workflow  [Use arrows to move, type to filter]
+  Ci branch (ci_develop.yaml)
+  Ci branch (ci_master.yaml)
+> CI Release (ci_release.yml)
+  CI Test (ci_test.yml)
+  Nx migrate (nx-migrate.yml)
+
+# hit enter
+
+CI Release - ci_release.yml
+ID: 32026227
+
+Total runs 12
+Recent runs
+✓  removing pr open command, add commitlint  CI Release  ci-add-nrwl-upgrade  workflow_dispatch  2834400559
+X  chore: login                              CI Release  ci-add-nrwl-upgrade  workflow_dispatch  2828945616
+X  chore: i hate ci                          CI Release  ci-add-nrwl-upgrade  workflow_dispatch  2828693850
+X  chore: gdi                                CI Release  ci-add-nrwl-upgrade  workflow_dispatch  2828688499
+X  chore: freaking permissions?!@?           CI Release  ci-add-nrwl-upgrade  workflow_dispatch  2828677978
+
+To see more runs for this workflow, try: gh run list --workflow ci_release.yml
+To see the YAML for this workflow, try: gh workflow view ci_release.yml --yaml
+```
