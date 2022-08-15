@@ -42,6 +42,10 @@ We now have a [release workflow](https://github.com/HausDAO/daohaus-monorepo/act
 4) adds the tag to the current version (will consist of changes from the latest commit on develop vs the latest commit on master)
 5) creates a release
 
+#### shot from Release task `Version Bump` event:
+<img width="609" alt="Screen Shot 2022-08-15 at 12 16 55 PM" src="https://user-images.githubusercontent.com/5998100/184692521-f92d0d5d-35ad-41db-8a4e-40007e8910fd.png">
+
+
 This workflow currently runs on [`workflow_dispatch`](https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows#workflow_dispatch), meaning it is triggered manually from the cli or actions interface:
 
 #### from the UI:
