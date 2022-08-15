@@ -9,22 +9,20 @@
 
 - [Pulse](https://github.com/HausDAO/daohaus-app/pulse)
 
-<img width="921" alt="daohaus-app" src="https://user-images.githubusercontent.com/522182/183451480-9a3847de-0644-482f-9107-261dd2424685.png">
+<img width="933" alt="daohaus-app" src="https://user-images.githubusercontent.com/522182/184653690-3f38bc41-6512-421e-8aad-b89d186447e8.png">
 
 ##### Last Week
 
-- 3 New Issues
-- 1 Issue Closed
-
-Bug: funding minion through proposal regression[#1986](https://github.com/HausDAO/daohaus-app/issues/1986)
+- 1 New Issues
+- 0 Issue Closed
 
 **Commits**
 
-- 1 Sam
+- None
 
 ##### Total
 
-- 38 Open Issues
+- 39 Open Issues
 
 #### [Bugs](https://github.com/HausDAO/daohaus-app/issues?q=is%3Aissue+is%3Aopen+label%3Abug)
 
@@ -32,11 +30,11 @@ Are there any high priority bugs that need to be squashed this week?
 
 #### v2 Projects
 
-<img width="1221" alt="daohaus-app-projects" src="https://user-images.githubusercontent.com/522182/183452203-de9224f5-77c4-4873-8c99-60e480a08cfa.png">
+<img width="1219" alt="daohaus-app-projects" src="https://user-images.githubusercontent.com/522182/184654049-69e5c934-4a03-4222-b982-fcd5bc309166.png">
 
 ##### [testnet-transition](https://github.com/HausDAO/daohaus-app/milestone/9)
 
-- Bug: Moloch Token Boost not working on Goerli [#2003](https://github.com/HausDAO/daohaus-app/issues/2003)
+- 
 
 ##### [metaposter](https://github.com/HausDAO/daohaus-app/milestone/3)
 
@@ -44,11 +42,10 @@ Are there any high priority bugs that need to be squashed this week?
 
 ##### [thegraph-replace](https://github.com/HausDAO/daohaus-app/milestone/6)
 
-- Meeting on Tuesday at 13:00 CDT to discuss our options
+- Sent some questions and concerns over to The Graph after our meeting last week.
 
 ##### [nomad](https://github.com/HausDAO/daohaus-app/milestone/8)
 
-- Hack
 - Review and prioritize potential UX improvements
 
 ### v3: [Spectral Nations](https://github.com/orgs/HausDAO/projects/18/views/1) v. [Invisible Suburbs](https://github.com/orgs/HausDAO/projects/3/views/3)
@@ -57,101 +54,97 @@ Inception and Implementation
 
 #### Priorities
 
-- Get work on Invisible Suburbs moved to Done
-  - Probably took in too much new work last week
-  - Difficult to plan the upcoming weeks with so much still on the board
-- Finish up TXBuilder
-- Keep pumping out components
-- Ops issues
+- Finish current work in progress
 
 #### Done
 
 ##### Last Week
 
-<img width="283" alt="invisible-suburbs-last" src="https://user-images.githubusercontent.com/522182/183454918-f079d1da-d660-49bc-a940-c944806ac022.png">
+<img width="344" alt="invisible-suburbs-last" src="https://user-images.githubusercontent.com/522182/184656593-2bf4b43d-bb94-4f76-af30-17f8ff43cec1.png">
 
 ##### Previous Week
 
-<img width="345" alt="invisible-suburbs-previous" src="https://user-images.githubusercontent.com/522182/182175732-6690add9-3c77-45fc-bca3-ccd0b3cc4cbc.png">
+<img width="283" alt="invisible-suburbs-previous" src="https://user-images.githubusercontent.com/522182/183454918-f079d1da-d660-49bc-a940-c944806ac022.png">
 
 - [x] Close out open issues
-- [x] Archive all issues tagged with `aug-8`
+- [x] Archive all issues tagged with `aug-15`
 
 #### [`daohaus-monorepo`](https://github.com/HausDAO/daohaus-monorepo/)
 
 - [Pulse](https://github.com/HausDAO/daohaus-monorepo/pulse)
 
-<img width="930" alt="daohaus-monorepo-insights" src="https://user-images.githubusercontent.com/522182/183455126-9d66ea27-9048-49a5-9f6f-e371bcc5d578.png">
+<img width="936" alt="daohaus-monorepo-insights" src="https://user-images.githubusercontent.com/522182/184657772-b5b3218f-9402-482e-9ea0-90b0b49153c8.png">
 
 ##### Last Week
 
-- 19 New Issues
-- 24 Issues Closed
+- 14 New Issues
+- 13 Issues Closed
 
 **Commits**
 
-- 44 Brian
-- 13 Sam
+- 37 Brian
+- 36 Jord
+- 16 Sam
+- 16 Rowdy
+- 8 🤖 Moloch Bot
 - 7 Keating
+- 7 Travis
 - 3 Spencer
-- 3 Rowdy
-- 3 JP
-- 3 Jord
-- 1 Santiago
-- 1 Travis
+- 2 Santiago
+- 1 Spencer
+- 1 JP
 
 ##### Total
 
-- 134 Open Issues
+- 137 Open Issues
 
 #### Milestones
 
-<img width="1228" alt="milestones" src="https://user-images.githubusercontent.com/522182/183456155-d0cd338f-e8f5-47a1-a743-8e497a7260c2.png">
+<img width="1099" alt="milestones" src="https://user-images.githubusercontent.com/522182/184658519-aaeeac74-c1e3-4ede-b126-a2da3ab73f6b.png">
 
 #### [Review](https://github.com/orgs/HausDAO/projects/3/views/3)
 
-- Create Modal Component[#231](https://github.com/HausDAO/daohaus-monorepo/issues/231)
 - Multi TX Functionality, Helpers and BuilderFn.[#602](https://github.com/HausDAO/daohaus-monorepo/issues/602)
+- Allow TXBuilder to consume UI effects (toasts) for success and error[#420](https://github.com/HausDAO/daohaus-monorepo/issues/420)
+- Implement Search Application State in TXBuilder[#418](https://github.com/HausDAO/daohaus-monorepo/issues/418)
+- ABI Fetcher/Cache Utils[#403](https://github.com/HausDAO/daohaus-monorepo/issues/403)
+- Fix circular dependency issue between common and contract utility libraries[#640](https://github.com/HausDAO/daohaus-monorepo/issues/640)
+- Image Link Input[#573](https://github.com/HausDAO/daohaus-monorepo/issues/573)
+- Create App Switcher Component[#405](https://github.com/HausDAO/daohaus-monorepo/issues/405)
+- Create MemberCard Component[#429](https://github.com/HausDAO/daohaus-monorepo/issues/429)
 
 #### Development
 
 ##### [sdk-beta](https://github.com/HausDAO/daohaus-monorepo/milestone/10)
 
-- Found a big chunk of stuff we did not create issues for with TX Builder
-- Working on gas estimation
-- TX Builder has a lot going on. Should do a group review to discuss and kick off testing
+-
 
 ##### [component-library-beta](https://github.com/HausDAO/daohaus-monorepo/milestone/11)
 
-- Create MemberCard Component[#429](https://github.com/HausDAO/daohaus-monorepo/issues/429) needs feedback from team on how we are handling the drop-down
+-
 
 ##### [infra-beta](https://github.com/HausDAO/daohaus-monorepo/milestone/12)
 
-- Set Up Bank Vault Consumer Job[#195](https://github.com/HausDAO/daohaus-monorepo/issues/195) is close. Wrapping up some build stuff
-- Got a strategy in mind to Figure out Continuous Deployment for Helm Charts[#504](https://github.com/HausDAO/daohaus-monorepo/issues/504)
+- 
 
 ##### [core-ui-beta](https://github.com/HausDAO/daohaus-monorepo/milestone/3)
 
-- Got some views in last week
-- Have some questions about how we want to handle tables
+- 
 
 #### ToDo
 
-Which cards do we want to pull in this week?
+~~Which cards do we want to pull in this week?~~
 
 - [Spectral Nations](https://github.com/orgs/HausDAO/projects/18/views/1)
 - [v3 Testing](https://github.com/orgs/HausDAO/projects/20)
 
 #### Other
 
-- Have been having some issues with Jest
-- Should we be using the Vite testing suite?
-- Version changes are working. Will update the wiki with prefixes required for semantic versioning
-- Meeting with Auryn on Wednesday
+- 
 
 ##### Hacken Audit
 
-- Audit begins on August 12th
+- Audit should be in progress
 
 ##### `blocked`
 
@@ -164,49 +157,39 @@ Which cards do we want to pull in this week?
 
 #### Specification
 
-- Bunch of Core UI components
-- Sam and Jord need to jam
+- 5 issues need specification
 
 #### Design
 
-- Perfecting stuff
-- Incorporating feedback on Core UI proposal discussion
-- Reviewing Storybook components
+- 
 
 #### Discovery
 
 ##### [Dragon Power](https://miro.com/app/board/uXjVOsEycwA=/?share_link_id=167039766382)
 
-- Spend our time last week with Core UI
+- Prioritize last two weeks
+- Figure out how to organize upcoming RFPs
 
 ##### [testing-alpha](https://github.com/HausDAO/daohaus-monorepo/milestone/13)
 
-- First pass at Summoner testing last week
-- Identified 7 new issues
-- Spin up some apps in testing this week
+- Addressing bugs identified with Summoner
+- First pass at Hub testing last week
 
 ##### [docs-beta](https://github.com/HausDAO/daohaus-monorepo/milestone/14)
 
-- Iterated on Decentralized Infrastructure section on [Docs site](https://staging-haus-toolbox.vercel.app/)
+- Iterated on SDK section on [Docs site](https://staging-haus-toolbox.vercel.app/)
 
 ### Thoughts
 
-- Still a lot of work in progress from last week
-- wxDAI payments went out last Monday
-- Status of HAUS?
-- SDK re-org is looking good
+- Still a lot of work in progress
+- Afraid we may not make our milestones for MCON
 
 #### Issues
 
-- Ops issues are still an ongoing game of Whac-A-Mole
-- 4 weeks to MCON
-- Still creating more new issues than we are finishing
-- Run the risk of getting everything close but nothing done
+- 3 weeks to MCON
 
 #### Opportunities
 
-- Undercommit then help each other when we have spare cycles
-- Help with OPs
 - Let's try to stay focused and collaborate
 
 ### Notes
