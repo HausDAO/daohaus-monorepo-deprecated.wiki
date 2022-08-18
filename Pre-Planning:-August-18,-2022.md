@@ -126,6 +126,7 @@
 
 - How can we get components pumping out faster?
 - Do we need to review the milestones and add or remove issues?
+- Are we cool with sending out the September Google form?
 
 ## Priorities
 
