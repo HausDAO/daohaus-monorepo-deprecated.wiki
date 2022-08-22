@@ -28,15 +28,18 @@
 
 Are there any high priority bugs that need to be squashed this week?
 
+- Sam is gonna jump on Bug: QA infura key inactive[#2007](https://github.com/HausDAO/daohaus-app/issues/2007)
 - Need some eyes on Bug: cancel minion available for non-proposer[#1981](https://github.com/HausDAO/daohaus-app/issues/1981) [jordang7](https://github.com/jordang7)
 
 #### v2 Projects
+
+- Should we create a proposal for v2 in September?
 
 <img width="1113" alt="daohaus-app-projects" src="https://user-images.githubusercontent.com/522182/185955717-686f300f-620e-42fa-99bc-294c90181b33.png">
 
 ##### [testnet-transition](https://github.com/HausDAO/daohaus-app/milestone/9)
 
-- 
+- Need to make this a priority with the merge coming soon
 
 ##### [metaposter](https://github.com/HausDAO/daohaus-app/milestone/3)
 
@@ -117,11 +120,12 @@ Inception and Implementation
 
 ##### [sdk-beta](https://github.com/HausDAO/daohaus-monorepo/milestone/10)
 
-- 
+- JP and Sam will jam on Create DAOhaus App Starter Templates[#500](https://github.com/HausDAO/daohaus-monorepo/issues/500) during testing
 
 ##### [component-library-beta](https://github.com/HausDAO/daohaus-monorepo/milestone/11)
 
-- 
+- Jord is close on Create Specialized PaymentInput Component to Wrap TokenPicker[#571](https://github.com/HausDAO/daohaus-monorepo/issues/571)
+- Jord said Create Base Warning Atom and UnlockToken Molecule Components[#572](https://github.com/HausDAO/daohaus-monorepo/issues/572) was built in TributePicker
 
 ##### [infra-beta](https://github.com/HausDAO/daohaus-monorepo/milestone/12)
 
@@ -129,7 +133,7 @@ Inception and Implementation
 
 ##### [core-ui-beta](https://github.com/HausDAO/daohaus-monorepo/milestone/3)
 
--
+- Sam will have a PR soon for Create DAO Member Profile Read Only View[#513](https://github.com/HausDAO/daohaus-monorepo/issues/513)
 
 #### ToDo
 
@@ -209,9 +213,14 @@ Inception and Implementation
 
 ### Notes
 
-- 
+- Do we want to start testing on Gnosis Chain?
+- Do we need a place to load up all the forms?
+- Keating out this week
+- Rowdy off from his day job
 
 #### ToDo
 
+- Add daily meeting for standup at 10:00 CDT
+- Create issues to update and deploy subgraphs
 - Complete [Magesmith's September Budgeting](https://forms.gle/iHKdJDohoXuwdmX98) form
 - Coordinape allocations
