@@ -5,6 +5,8 @@
 
 ### v2: [Robot Apartments](https://github.com/orgs/HausDAO/projects/4/views/2)
 
+Need to figure out what we can get done in September
+
 #### [daohaus-app](https://github.com/HausDAO/daohaus-app/)
 
 - [Pulse](https://github.com/HausDAO/daohaus-app/pulse)
@@ -30,7 +32,7 @@ Are there any high priority bugs that need to be squashed this week?
 
 - Sam is gonna jump on Bug: QA infura key inactive[#2007](https://github.com/HausDAO/daohaus-app/issues/2007)
 
-#### [v2 Milestones](https://github.com/HausDAO/daohaus-app/milestones
+#### [v2 Milestones](https://github.com/HausDAO/daohaus-app/milestones)
 
 <img width="1107" alt="daohaus-app-milestones" src="https://user-images.githubusercontent.com/522182/187240255-d3170b04-1d16-4356-803c-3e68661b32ff.png">
 
@@ -44,11 +46,14 @@ Are there any high priority bugs that need to be squashed this week?
 
 ##### [thegraph-replace](https://github.com/HausDAO/daohaus-app/milestone/6)
 
-- 
+- Need to follow up on the KYC status
+- Concerned about not getting GRT tokens from grant
+- Will need to publish the subgraph deployed in the studio
 
 ##### [nomad](https://github.com/HausDAO/daohaus-app/milestone/8)
 
 - In QA
+- Blocked by Bug: QA infura key inactive[#2007](https://github.com/HausDAO/daohaus-app/issues/2007)
 - Review and prioritize potential UX improvements
 
 ### v3: [Spectral Nations](https://github.com/orgs/HausDAO/projects/18/views/1) v. [Invisible Suburbs](https://github.com/orgs/HausDAO/projects/3/views/3)
@@ -102,23 +107,29 @@ Inception and Implementation
 - Proposal list filter, search and load more[#714](https://github.com/HausDAO/daohaus-monorepo/issues/714)
 - Base proposal card[#717](https://github.com/HausDAO/daohaus-monorepo/issues/717)
 
+Will jam on reviews after Planning meeting
+
 #### Development
 
 ##### [sdk-beta](https://github.com/HausDAO/daohaus-monorepo/milestone/10)
 
-- 
+- UI packages are not getting dependencies with NPM installs
+- Create DAOhaus App Starter Templates[#500](https://github.com/HausDAO/daohaus-monorepo/issues/500) is a high priority this week. Keating will jump in to help JP. Brian will support.
+- Will proceed with Update Baal in subgraph and apps and add gnosis chain[#707](https://github.com/HausDAO/daohaus-monorepo/issues/707) once we get the results from the Hacken audit
 
 ##### [component-library-beta](https://github.com/HausDAO/daohaus-monorepo/milestone/11)
 
-- 
+- Create Voting Bar Component[#619](https://github.com/HausDAO/daohaus-monorepo/issues/619) and Create Global Banner + Beta Notice Component[#97](https://github.com/HausDAO/daohaus-monorepo/issues/97) are ready to go
+- Rowdy is gonna knock these out!
 
 ##### [infra-beta](https://github.com/HausDAO/daohaus-monorepo/milestone/12)
 
-- 
+- Keating will work on Create Infra Guide[#737](https://github.com/HausDAO/daohaus-monorepo/issues/737)
+- Sam will work on Poster transactions do not create a transaction record[#712](https://github.com/HausDAO/daohaus-monorepo/issues/712)
 
 ##### [core-ui-beta](https://github.com/HausDAO/daohaus-monorepo/milestone/3)
 
-- 
+- 18 open issues
 
 #### ToDo
 
@@ -144,7 +155,7 @@ Inception and Implementation
 
 **[v3](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3A%22blocked%22)**
 
-- Update Tooltip bg Color[#543](https://github.com/HausDAO/daohaus-monorepo/issues/543)
+- 
 
 #### Specification
 
@@ -168,8 +179,8 @@ Inception and Implementation
 
 ##### [testing-alpha](https://github.com/HausDAO/daohaus-monorepo/milestone/13)
 
-- Focus on squashing existing issues rather than finding new bugs
-- Addressing bugs identified with Summoner and Hub
+- Need all hands helping with testing admin interfaces and proposals this week
+- Brian has been getting his squash on
 - Building Vite starter to test SDK
 
 ##### [docs-beta](https://github.com/HausDAO/daohaus-monorepo/milestone/14)
