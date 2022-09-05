@@ -65,6 +65,18 @@ Inception and Implementation
 
 #### Done
 
+| Iteration      | Issues Closed |
+| -------------- | ------------- |
+| [july-18](https://github.com/HausDAO/daohaus-monorepo/issues?q=label%3Ajuly-18+is%3Aclosed)     | 12        |
+| [july-25](https://github.com/HausDAO/daohaus-monorepo/issues?q=label%3Ajuly-25+is%3Aclosed)     | 11        |
+| [aug-1](https://github.com/HausDAO/daohaus-monorepo/issues?q=label%3Aaug-1+is%3Aclosed)      | 13        |
+| [aug-8](https://github.com/HausDAO/daohaus-monorepo/issues?q=label%3Aaug-8+is%3Aclosed)      | 17.       |
+| [aug-15](https://github.com/HausDAO/daohaus-monorepo/issues?q=label%3Aaug-15+is%3Aclosed)     | 11        |
+| [aug-22](https://github.com/HausDAO/daohaus-monorepo/issues?q=label%3Aaug-22+is%3Aclosed)     | 20        |
+| [aug-29](https://github.com/HausDAO/daohaus-monorepo/issues?q=label%3Aaug-29+is%3Aclosed)     | 20        |
+| [sep-5](https://github.com/HausDAO/daohaus-monorepo/issues?q=label%3Asep-5+is%3Aclosed)      | 46        |
+| **Total**         | **150**   |
+
 ##### Last Week
 
 <img width="297" alt="invisible-suburbs-last" src="https://user-images.githubusercontent.com/522182/188498358-898d1a64-ccc0-47a2-a32d-375d2f94be7a.png">
