@@ -26,9 +26,7 @@
 
 - [Pulse](https://github.com/HausDAO/daohaus-app/pulse)
 
-<img width="917" alt="image" src="https://user-images.githubusercontent.com/522182/189693326-450f8206-fd64-4b8a-9f57-635f760c25df.png">
-
-<img width="936" alt="daohaus-app" src="https://user-images.githubusercontent.com/522182/188497553-180e1bf0-40b5-487a-82a9-63613fb8d887.png">
+<img width="917" alt="daohaus-app" src="https://user-images.githubusercontent.com/522182/189693326-450f8206-fd64-4b8a-9f57-635f760c25df.png">
 
 ##### Last Week
 
@@ -41,7 +39,7 @@
 
 #### [Bugs](https://github.com/HausDAO/daohaus-app/issues?q=is%3Aissue+is%3Aopen+label%3Abug)
 
-Are there any high priority bugs that need to be squashed this week?
+- iOS wallet connect white screen [#2013](https://github.com/HausDAO/daohaus-app/issues/2013)
 
 #### [v2 Milestones](https://github.com/HausDAO/daohaus-app/milestones)
 
@@ -49,15 +47,19 @@ Are there any high priority bugs that need to be squashed this week?
 
 ##### [testnet-transition](https://github.com/HausDAO/daohaus-app/milestone/9)
 
-- 
+- Merge this week
+- Advantage to adding Sepolia support would be for cross-chain testing
 
 ##### [thegraph-replace](https://github.com/HausDAO/daohaus-app/milestone/6)
 
-- 
+- Need to re-upload some of the KYC docs
+- Send Bill the services agreement to sign
+- Most active subgraph on the Gnosis Chain
+- Need to determine what would be required to update our v2 graphs similar to how we are handling v3
 
 ##### [nomad](https://github.com/HausDAO/daohaus-app/milestone/8)
 
-- 
+- Infura keys have been updated so we can proceed with testing and UX reviews
 
 ### v3: [Spectral Nations](https://github.com/orgs/HausDAO/projects/18/views/1) v. [Invisible Suburbs](https://github.com/orgs/HausDAO/projects/3/views/3)
 
@@ -66,6 +68,7 @@ Inception and Implementation
 #### Priorities
 
 - Clean up this HAUS
+- Get starter templates working
 - Admin testing
 
 #### Done
@@ -97,7 +100,7 @@ Inception and Implementation
 
 - [Pulse](https://github.com/HausDAO/daohaus-monorepo/pulse)
 
-<img width="917" alt="daohaus-monorepo-insights" src="https://user-images.githubusercontent.com/522182/188498579-996e5f1a-235d-45c3-8fc6-a3f254ee4be5.png">
+<img width="911" alt="daohaus-monorepo-insights" src="https://user-images.githubusercontent.com/522182/189716762-4d70dd0a-0860-4dfd-988f-32787656abcb.png">
 
 ##### Last Week
 
@@ -125,10 +128,18 @@ Inception and Implementation
 ##### [sdk-beta](https://github.com/HausDAO/daohaus-monorepo/milestone/10)
 
 - Create DAOhaus App Starter Templates[#500](https://github.com/HausDAO/daohaus-monorepo/issues/500)
+    - This is the most important thing to figure out
+    - JP will coordinate a time to jam
 
 ##### [component-library-beta](https://github.com/HausDAO/daohaus-monorepo/milestone/11)
 
-- 
+- [12 open issues](https://github.com/HausDAO/daohaus-monorepo/labels/haus-components)
+- Where do we want to take it?
+- What is the impact of losing Adrienne?
+- Take inventory
+- Review Storybook to align with Figma
+- Work on refining
+- Improve documentation
 
 ##### [infra-beta](https://github.com/HausDAO/daohaus-monorepo/milestone/12)
 
@@ -143,10 +154,16 @@ Inception and Implementation
 
 #### ToDo
 
-~~Which cards do we want to pull in this week?~~
+Boards
 
 - [Spectral Nations](https://github.com/orgs/HausDAO/projects/18/views/1)
 - [v3 Testing](https://github.com/orgs/HausDAO/projects/20)
+
+Which cards do we want to pull in this week?
+
+- Build Rage Quit Feature and Form[#672](https://github.com/HausDAO/daohaus-monorepo/issues/672)
+- Build Delegate Feature and Form[#671](https://github.com/HausDAO/daohaus-monorepo/issues/671)
+- Build Wallet Connect Proposal Form[#160](https://github.com/HausDAO/daohaus-monorepo/issues/160)
 
 #### Other
 
@@ -165,8 +182,7 @@ Inception and Implementation
 
 #### Ready
 
-- Build Rage Quit Feature and Form[#672](https://github.com/HausDAO/daohaus-monorepo/issues/672)
-- Build Delegate Feature and Form[#671](https://github.com/HausDAO/daohaus-monorepo/issues/671)
+- 
 
 #### Specification
 
@@ -174,7 +190,6 @@ Inception and Implementation
 
 #### Design
 
-- Build Wallet Connect Proposal Form[#160](https://github.com/HausDAO/daohaus-monorepo/issues/160)
 - Epic: Proposal Detail View[#119](https://github.com/HausDAO/daohaus-monorepo/issues/119)
 - Epic: Proposal List View[#115](https://github.com/HausDAO/daohaus-monorepo/issues/115)
 
@@ -192,6 +207,11 @@ Inception and Implementation
 
 <img width="1233" alt="docs-beta" src="https://user-images.githubusercontent.com/522182/189698648-00e9e4d0-5e59-42a3-a742-dddaed409e8f.png">
 
+- JP has a PR ready with the features section
+- Updates to Getting Started blocked by the starter template issues with package dependencies
+- Can include some information from Jord's workshop in the Getting Started section
+- Need to get feedback from the team on making improvements
+
 ### Issues
 
 - Only 3 weeks left in the September bid
@@ -200,16 +220,33 @@ Inception and Implementation
 
 ### Opportunities
 
-- 
+- Do we need full-time DevOps?
+    - Support Clubhouse
+    - Build CLI to launch apps like Create Next App
+    - Do some cool stuff with NX Generators
+    - Maintaining tools
+    - Supporting community
+    - Creating new use cases
+    - DevRel
+- Should we go back to Webpack
+    - Tried and true
 
 ### Thoughts
 
-- 
+- Getting starter templates working is our most important priority
 
 ### Notes
 
-- 
+- Rowdy OOO September 18 - 28
 
 #### ToDo
 
-- 
+- Schedule sessions to plan work streams
+    - DAO Toolbox
+    - Component Library
+    - What else needs to be planned?
+- Prioritize the Spectral Nations backlog
+- Get enough issues on Spectral Nations ready for next week
+- Rescope v2 Milestones
+- Rescope v3 Milestones
+- Testing Admin
