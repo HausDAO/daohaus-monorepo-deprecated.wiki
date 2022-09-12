@@ -243,7 +243,9 @@ Which cards do we want to pull in this week?
 
 - Schedule sessions to plan work streams
     - DAO Toolbox
-    - Component Library
+    - Component Library (v3 Component Sync)
+    - MolochPackV3
+    - NX Power Session
     - What else needs to be planned?
 - Prioritize the Spectral Nations backlog
 - Get enough issues on Spectral Nations ready for next week
