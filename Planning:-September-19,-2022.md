@@ -7,7 +7,7 @@
 
 #### Key Results and Activities
 
-- Represent DAO at MCON
+- [x] Represent DAO at MCON
 - Prepare DAO Toolbox for v1 Release (DevOps, Testing, Documentation)
 - Prepare Summon, Hub and Admin for Handoff to Project Teams (Features, Testing, Fixes)
 - Build WalletConnect Proposal
@@ -15,18 +15,29 @@
 - Complete Testnet Transition
 - Create Mainnet Subgraph Migration Plan
 
-### v2: [Robot Apartments](https://github.com/orgs/HausDAO/projects/4/views/2)
+## Prepare DAO Toolbox for v1 Release (DevOps, Testing, Documentation)
 
-#### September
+## Prepare Summon, Hub and Admin for Handoff to Project Teams (Features, Testing, Fixes)
 
-- [testnet-transition](https://github.com/HausDAO/daohaus-app/milestone/9)
+## Build WalletConnect Proposal
+
+## Design and Scope Transaction Builder Library and App
+
+## Complete [testnet-transition](https://github.com/HausDAO/daohaus-app/milestone/9)
+
+## Create Mainnet Subgraph Migration Plan
+
 - [thegraph-replace](https://github.com/HausDAO/daohaus-app/milestone/6)
+
+---
+
+### v2: [Robot Apartments](https://github.com/orgs/HausDAO/projects/4/views/2)
 
 #### [daohaus-app](https://github.com/HausDAO/daohaus-app/)
 
 - [Pulse](https://github.com/HausDAO/daohaus-app/pulse)
 
-<img width="917" alt="daohaus-app" src="https://user-images.githubusercontent.com/522182/189693326-450f8206-fd64-4b8a-9f57-635f760c25df.png">
+<img width="921" alt="daohaus-app" src="https://user-images.githubusercontent.com/522182/191047468-92f41ce6-efb8-4762-b9fb-d7bc76a8cedf.png">
 
 ##### Last Week
 
@@ -43,11 +54,11 @@
 
 #### [v2 Milestones](https://github.com/HausDAO/daohaus-app/milestones)
 
-<img width="1108" alt="daohaus-app-milestones" src="https://user-images.githubusercontent.com/522182/189693582-d6811e35-cd44-4c2c-8989-cb412f312f91.png">
+<img width="1231" alt="daohaus-app-milestones" src="https://user-images.githubusercontent.com/522182/191047965-a659b720-a69f-4aab-8c5b-ff51d247f502.png">
 
 ##### [testnet-transition](https://github.com/HausDAO/daohaus-app/milestone/9)
 
-- Merge this week
+- We merged
 - Advantage to adding Sepolia support would be for cross-chain testing
 
 ##### [thegraph-replace](https://github.com/HausDAO/daohaus-app/milestone/6)
@@ -71,75 +82,52 @@ Inception and Implementation
 - Get starter templates working
 - Admin testing
 
-#### Done
-
-| Iteration      | Issues Closed |
-| -------------- | ------------- |
-| [july-18](https://github.com/HausDAO/daohaus-monorepo/issues?q=label%3Ajuly-18+is%3Aclosed)     | 12        |
-| [july-25](https://github.com/HausDAO/daohaus-monorepo/issues?q=label%3Ajuly-25+is%3Aclosed)     | 11        |
-| [aug-1](https://github.com/HausDAO/daohaus-monorepo/issues?q=label%3Aaug-1+is%3Aclosed)      | 13        |
-| [aug-8](https://github.com/HausDAO/daohaus-monorepo/issues?q=label%3Aaug-8+is%3Aclosed)      | 17        |
-| [aug-15](https://github.com/HausDAO/daohaus-monorepo/issues?q=label%3Aaug-15+is%3Aclosed)     | 11        |
-| [aug-22](https://github.com/HausDAO/daohaus-monorepo/issues?q=label%3Aaug-22+is%3Aclosed)     | 20        |
-| [aug-29](https://github.com/HausDAO/daohaus-monorepo/issues?q=label%3Aaug-29+is%3Aclosed)     | 20        |
-| [sep-5](https://github.com/HausDAO/daohaus-monorepo/issues?q=label%3Asep-5+is%3Aclosed)      | 46        |
-| **Total**         | **150**   |
-
 ##### Last Week
 
-<img width="272" alt="invisible-suburbs-last" src="https://user-images.githubusercontent.com/522182/189694220-e2bdf786-f3f2-4a58-90c8-1b065fcac1c5.png">
+<img width="299" alt="invisible-suburbs-last" src="https://user-images.githubusercontent.com/522182/191048591-1e58657b-f765-44bc-b707-5aa6fb570b2c.png">
 
 ##### Previous Week
 
-<img width="297" alt="invisible-suburbs-previous" src="https://user-images.githubusercontent.com/522182/188498358-898d1a64-ccc0-47a2-a32d-375d2f94be7a.png">
+<img width="272" alt="invisible-suburbs-previous" src="https://user-images.githubusercontent.com/522182/189694220-e2bdf786-f3f2-4a58-90c8-1b065fcac1c5.png">
 
 - [x] Close out open issues
-- [x] Archive all issues tagged with `sep-12`
+- [x] Archive all issues tagged with `sep-19`
 
 #### [`daohaus-monorepo`](https://github.com/HausDAO/daohaus-monorepo/)
 
 - [Pulse](https://github.com/HausDAO/daohaus-monorepo/pulse)
 
-<img width="911" alt="daohaus-monorepo-insights" src="https://user-images.githubusercontent.com/522182/189716762-4d70dd0a-0860-4dfd-988f-32787656abcb.png">
+<img width="922" alt="daohaus-monorepo-insights" src="https://user-images.githubusercontent.com/522182/191050597-9e9b79da-03c6-4cc0-9744-8155437f8066.png">
 
 ##### Last Week
 
-- 4 New Issues
-- 4 Issues Closed
-- 9 Authors
-- 9 Commits to Develop
-- 19 Commits to All Branches
+- 18 New Issues
+- 8 Issues Closed
+- 8 Authors
+- 12 Commits to Develop
+- 32 Commits to All Branches
 
 ##### Total
 
-- 106 Open Issues
+- 117 Open Issues
 
 #### [v3 Milestones](https://github.com/HausDAO/daohaus-monorepo/milestones)
 
-<img width="823" alt="v3-milestones" src="https://user-images.githubusercontent.com/522182/189696799-61bd7d0b-1a86-4c88-9c48-2faf53abd0dc.png">
+<img width="1107" alt="v3-milestones" src="https://user-images.githubusercontent.com/522182/191051054-e21f57f1-b68e-432e-b909-c5943090fdc3.png">
 
 #### [Review](https://github.com/orgs/HausDAO/projects/3/views/3)
 
-- Tabula Forms MCON[#747](https://github.com/HausDAO/daohaus-monorepo/issues/747)
-- Create Proposal Offering Component[#684](https://github.com/HausDAO/daohaus-monorepo/issues/684)
+- [Mobile Proposal Page#803](https://github.com/HausDAO/daohaus-monorepo/issues/803)
 
 #### Development
 
 ##### [sdk-beta](https://github.com/HausDAO/daohaus-monorepo/milestone/10)
 
 - Create DAOhaus App Starter Templates[#500](https://github.com/HausDAO/daohaus-monorepo/issues/500)
-    - This is the most important thing to figure out
-    - JP will coordinate a time to jam
 
 ##### [component-library-beta](https://github.com/HausDAO/daohaus-monorepo/milestone/11)
 
-- [12 open issues](https://github.com/HausDAO/daohaus-monorepo/labels/haus-components)
-- Where do we want to take it?
-- What is the impact of losing Adrienne?
-- Take inventory
-- Review Storybook to align with Figma
-- Work on refining
-- Improve documentation
+[12 open issues](https://github.com/HausDAO/daohaus-monorepo/labels/haus-components)
 
 ##### [infra-beta](https://github.com/HausDAO/daohaus-monorepo/milestone/12)
 
@@ -147,9 +135,10 @@ Inception and Implementation
 
 ##### [core-ui-beta](https://github.com/HausDAO/daohaus-monorepo/milestone/3)
 
-- Hook up the global navigation components[#796](https://github.com/HausDAO/daohaus-monorepo/issues/796)
 - Create Voting Card Component Organism[#696](https://github.com/HausDAO/daohaus-monorepo/issues/696)
-- Disable Processing Proposals Button if proposal is not Ready[#822](https://github.com/HausDAO/daohaus-monorepo/issues/822)
+- Hook up the global navigation components[#796](https://github.com/HausDAO/daohaus-monorepo/issues/796)
+- [Build Rage Quit Feature and Form#672](https://github.com/HausDAO/daohaus-monorepo/issues/672)
+- [Action Data Decode#833](https://github.com/HausDAO/daohaus-monorepo/issues/833)
 - Action Data Display[#404](https://github.com/HausDAO/daohaus-monorepo/issues/404)
 
 #### ToDo
@@ -161,9 +150,6 @@ Boards
 
 Which cards do we want to pull in this week?
 
-- Build Rage Quit Feature and Form[#672](https://github.com/HausDAO/daohaus-monorepo/issues/672)
-- Build Delegate Feature and Form[#671](https://github.com/HausDAO/daohaus-monorepo/issues/671)
-- Build Wallet Connect Proposal Form[#160](https://github.com/HausDAO/daohaus-monorepo/issues/160)
 
 #### Other
 
@@ -190,8 +176,7 @@ Which cards do we want to pull in this week?
 
 #### Design
 
-- Epic: Proposal Detail View[#119](https://github.com/HausDAO/daohaus-monorepo/issues/119)
-- Epic: Proposal List View[#115](https://github.com/HausDAO/daohaus-monorepo/issues/115)
+- Can we get design help with testing?
 
 #### Discovery
 
@@ -201,35 +186,18 @@ Which cards do we want to pull in this week?
 
 ##### [testing-alpha](https://github.com/HausDAO/daohaus-monorepo/milestone/13)
 
-<img width="1233" alt="testing-alpha" src="https://user-images.githubusercontent.com/522182/189698530-45093b54-825c-41fa-affd-2d6303993d26.png">
+<img width="1107" alt="testing-alpha" src="https://user-images.githubusercontent.com/522182/191054114-9b20f693-80ff-453e-9cc7-b3b8eed0180d.png">
 
 ##### [docs-beta](https://github.com/HausDAO/daohaus-monorepo/milestone/14)
 
-<img width="1233" alt="docs-beta" src="https://user-images.githubusercontent.com/522182/189698648-00e9e4d0-5e59-42a3-a742-dddaed409e8f.png">
-
-- JP has a PR ready with the features section
-- Updates to Getting Started blocked by the starter template issues with package dependencies
-- Can include some information from Jord's workshop in the Getting Started section
-- Need to get feedback from the team on making improvements
+<img width="1107" alt="docs-beta" src="https://user-images.githubusercontent.com/522182/191054263-3f3c5373-8c59-4e9f-9bb7-2ffe9344f493.png">
 
 ### Issues
 
-- Only 3 weeks left in the September bid
-- Going to take a little time to get back up to speed
-- Testing Admin will be a PITA
+- 2 weeks left in the September bid
+- A lot of testing remains
 
 ### Opportunities
-
-- Do we need full-time DevOps?
-    - Support Clubhouse
-    - Build CLI to launch apps like Create Next App
-    - Do some cool stuff with NX Generators
-    - Maintaining tools
-    - Supporting community
-    - Creating new use cases
-    - DevRel
-- Should we go back to Webpack
-    - Tried and true
 
 ### Thoughts
 
@@ -240,15 +208,3 @@ Which cards do we want to pull in this week?
 - Rowdy OOO September 18 - 28
 
 #### ToDo
-
-- Schedule sessions to plan work streams
-    - DAO Toolbox
-    - Component Library (v3 Component Sync)
-    - MolochPackV3
-    - NX Power Session
-    - What else needs to be planned?
-- Prioritize the Spectral Nations backlog
-- Get enough issues on Spectral Nations ready for next week
-- Rescope v2 Milestones
-- Rescope v3 Milestones
-- Testing Admin
