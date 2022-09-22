@@ -1,5 +1,14 @@
 ## Discussion
 
+- Possibility of getting some feedback from NX consulting
+- Added [boring](https://github.com/HausDAO/daohaus-monorepo/milestone/16) milestone for us to track what was not previously scoped
+- Do we need to combine Hub and Admin?
+- Finish existing milestones
+- Jord tackling a lot of the basic mobile view updates that will make improvements across multiple forms
+- Form builder and transaction builder could be a stand alone app
+- Continue testing and bug fixin'
+- Should spend more time on design feedback in Dragons
+
 ## Boards
 
 - [Spectral Nations](https://github.com/orgs/HausDAO/projects/18/views/1): Inception
@@ -74,6 +83,8 @@
 ## Questions
 
 ## Priorities
+
+- Finish up the Milestones
 
 ### Next Week
 
