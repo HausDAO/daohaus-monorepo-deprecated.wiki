@@ -4,6 +4,7 @@
 
 - [Roadmap](https://docs.google.com/document/d/1oZypPzqHVaJecdtTpAhgYG5D9o3iZKGX7H6CRfzkSOA/)
 - [GitHub](https://github.com/HausDAO/daohaus-monorepo/wiki/GitHub)
+- [Infrastructure Guide](https://github.com/HausDAO/daohaus-monorepo/wiki/Infrastructure-Guide)
 - [Local Development Environment](https://github.com/HausDAO/daohaus-monorepo/wiki/Local-Development-Environment)
 - [NPM](https://github.com/HausDAO/daohaus-monorepo/wiki/NPM)
 - [Contracts](https://github.com/HausDAO/daohaus-monorepo/wiki/Contracts)
