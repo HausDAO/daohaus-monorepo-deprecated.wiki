@@ -46,7 +46,7 @@ Let's look at an example from the Hub app package:
 
 We utilize `dependsOn` and `configurations` in certain project's `project.json`s. Let's take a look at an example from the `ui` library.
 
-```json
+```
   "build": {
       "outputs": ["{options.outputPath}"],
       "executor": "@nrwl/workspace:run-commands",
@@ -71,11 +71,8 @@ We utilize `dependsOn` and `configurations` in certain project's `project.json`s
     - Can stack commands on top of each other 
       - In the example from the `ui` library, in order to run `build`, `vite-build` and `build-storybook` need to run first
       - Any commands listed in the `dependsOn` array need to run successfully *first* before the project's `build` command will run
-  - `configurations`
-    - We don't currently leverage this much, but this adds a subcommand (in the example, within `storybook`)
-    - We use this in the `build-storybook` comamnd in the `project.json` from the `ui` library:
 
-```json
+```
     "build-storybook": {
       "executor": "@nrwl/storybook:build",
       "outputs": ["{options.outputPath}"],
@@ -95,11 +92,16 @@ We utilize `dependsOn` and `configurations` in certain project's `project.json`s
       }
     },
 ```
+  - `configurations`
+    - We don't currently leverage this much, but this adds a subcommand (in the example, within `storybook`)
+    - We use this in the `build-storybook` comamnd in the `project.json` from the `ui` library
  - `nx run ui: build-storybook:ci`
       - Inheret all the config and also overwrite the `quiet` config value in the initial build command
 - Can add configurations within each command -- such as subgraph parameters
     - Rinkeby as the key and then the options for the specific blockchain
 - We'd want to chain the commands (such as `build`) that are used in our CI flows
+
+## CI Actions
 - `nx affected:command`
 - If your code has changed relative to the base branch (BASE), then it'll run the connected command for each step
   - Every app/library should have a `lint`, `test`, and `build` command and a build command
