@@ -1,27 +1,57 @@
 ## Monorepo Setup
 
-- `workspace.json`
-    - Maps to all of the projects -- allows `nx` to know what to reference wh en we do something such as `nx run ui:build` -- the name is included here
-    - Referenced in the `tsconfig` as well for the library names
+Our monorepo is scaffolded with `nx`. The [nx documentation](https://nx.dev/) has a lot of useful content if you're looking for a more general overview. This section contains information for key files and commands that we utilize in our monorepo setup.
+
+### Key nx Monorepo Files
+
+Let's take a look at key files used in the `nx` monorepo setup.
+
+#### `workspace.json`
+  - Maps to all of the projects
+  - This is how`nx` knows what to reference when we run commands such as `nx run ui:build`
+    - The project name coming after `nx rn` needs to be included in this list, and the command after the colon must exist in that project's config!
+  - Referenced in each project's`tsconfig` as well
   - When generating a new app or library using our generators these are updated
-- `nx.json`
+
+#### `nx.json`
   - Global configuration for `nx`
-  - Don't need to touch this very often, but we did customize the `targetDefaults` 
-    - When running `build` this also runs `tsc` so that we're doing typescript checks since vite doesn't do this by default
-- Inside each library/app:
-  - `project.json`
-    - Similar to the scripts section of a `package.json` -- defines the commands and what they're executing (a plugin's executor)
-      - Going to the package GH page you'll see `executors.json` which define the arguments
-      - This is where we get the options from -- look at the `args`
-    - `dependsOn`
-      - Can stack commands on top of each other 
-      - "In order to run build, you need to execute vite-build for this package first."
-    - `configurations`
-      - We don't currently leverage this much, but this adds a subcommand (in the example, within `storybook`)
-        - Can add configurations within each command -- such as subgraph parameters
-        - Rinkeby as the key and then the options for the specific blockchain
-        - `nx run ui: build-storybook:ci`
-          - Inheret all the config and also overwrite the `quiet` config value in the initial build command
+  - Don't need to touch this very often, but we did customize the `targetDefaults`:
+```json 
+ "targetDefaults": {
+    "build": {
+      "dependsOn": ["^build", "tsc"]
+    }
+  },
+  ```
+  - When running `build` this also runs `tsc` so that we include TypeScript checks (`tsc`) since `vite` doesn't do this by default
+
+### Key App and Library Files
+
+Let's dive a step deeper and look at key files in each project (apps and libraries).
+
+#### `project.json`
+
+Each project has a `project.json` generated at the root. This is a similar to the scripts section of a `package.json` file. It defines the commands and what they're executing. This is typically a plugin's executor.
+
+Let's look at an example from the Hub app package:
+
+```json
+"targets": {
+    "build": {
+      "executor": "@nxext/vite:build",
+```
+- In this example, the Hub`build` command targets the `@nxext/vite:build` plugin's `build` executor and runs that when running `nx run hub-app:build`
+  - For a deeper understanding into what's going on behind the scenes, you can go to each plugin's code on GitHub and find the `executors.json` file which define the arguments for the executor
+    - These args are where we get the options used in the `project.json
+  - `dependsOn`
+    - Can stack commands on top of each other 
+    - "In order to run build, you need to execute vite-build for this package first."
+  - `configurations`
+    - We don't currently leverage this much, but this adds a subcommand (in the example, within `storybook`)
+      - Can add configurations within each command -- such as subgraph parameters
+      - Rinkeby as the key and then the options for the specific blockchain
+      - `nx run ui: build-storybook:ci`
+        - Inheret all the config and also overwrite the `quiet` config value in the initial build command
 - We'd want to chain the commands (such as `build`) that are used in our CI flows
 - `nx affected:command`
   - If your code has changed relative to the base branch (BASE), then it'll run the connected command for each step
