@@ -1,11 +1,3 @@
----
-tags: v3, infrastructure, ops, guide
----
-
-# Infrastructure Guide Walkthrough (9/21/22)
-
-- We should keep *consumers* of the guide in mind as we build this out
-
 ## Monorepo Setup
 
 Our monorepo is scaffolded with `nx`. The [nx documentation](https://nx.dev/) has a lot of useful content if you're looking for a more general overview. This section contains information for key files and commands that we utilize in our monorepo setup.
