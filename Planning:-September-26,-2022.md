@@ -18,52 +18,21 @@
 
 #### Prepare DAO Toolbox for v1 Release (DevOps, Testing, Documentation)
 
-- Need to get our toolbox to version 0.1
-- NPM cleanup
-- [Create MolochPackV3 Package#827](https://github.com/HausDAO/daohaus-monorepo/issues/827)
-- May want to create a video once we get the starter issues fixed
 
 #### Prepare Summon, Hub and Admin for Handoff to Project Teams (Features, Testing, Fixes)
 
-- Sam working on [Build Rage Quit Feature and Form#672](https://github.com/HausDAO/daohaus-monorepo/issues/672)
-- Jord working on [Action Data Decode#833](https://github.com/HausDAO/daohaus-monorepo/issues/833)
-- Jord would like an issue for each mobile view that needs to get built
-- Had some fun with testing proposals last week
-- Found a major issue with environment variables
-- Still working on quorum
-- Established a good process of documenting flows with screenshots on Miro [Dragon Power](https://miro.com/app/board/uXjVOsEycwA=/?share_link_id=573394089798) board
-- JP and Travis can sync up to get the issues from last week added
-- Sam can work on some fixes this week
-- RaidGuild Season 5 cohort summoned a v3 DAO and is testing and submitting issues
 
 #### Build WalletConnect Proposal
 
-- Santiago is working on this now
-- Unsure if we should show the transaction details prior to submitting proposal
-- Should keep the flow as close to current v2 as possible
-- Need to throw in raw data if it cannot be decoded
-- Related to [Action Data Decode#833](https://github.com/HausDAO/daohaus-monorepo/issues/833)
 
 #### Design and Scope Transaction Builder Library and App
 
-- Jord met with Helle last week
-- [Create Transaction Builder Form #861](https://github.com/HausDAO/daohaus-monorepo/issues/861)
 
 #### Complete [testnet-transition](https://github.com/HausDAO/daohaus-app/milestone/9)
 
-- Benefits of adding Sepolia not worth the costs
-- Need issue to deploy banner
 
 #### Create Mainnet Subgraph Migration Plan
 
-- [thegraph-replace](https://github.com/HausDAO/daohaus-app/milestone/6)
-- The Graph sent a test transaction
-- Notify community
-- Turn off Hosted Service and switch to Studio
-- Sam wants to get it done
-- When are we legally obligated to complete the transition
-- May save GRT if we delay
-- Plor will sketch out a plan on the wiki
 
 ### v2: [Robot Apartments](https://github.com/orgs/HausDAO/projects/4/views/2)
 
