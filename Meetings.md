@@ -92,7 +92,8 @@ To help us focus and have time to get shit done Magesmiths boycott meetings on W
 
 ### BID 002
 
-- September 19, 2022](https://github.com/HausDAO/daohaus-monorepo/wiki/Planning:-September-19,-2022)
+- [September 26, 2022](https://github.com/HausDAO/daohaus-monorepo/wiki/Planning:-September-26,-2022)
+- [September 19, 2022](https://github.com/HausDAO/daohaus-monorepo/wiki/Planning:-September-19,-2022)
 - [September 12, 2022](https://github.com/HausDAO/daohaus-monorepo/wiki/Planning:-September-12,-2022)
 - [September 5, 2022](https://github.com/HausDAO/daohaus-monorepo/wiki/Planning:-September-5,-2022)
 
