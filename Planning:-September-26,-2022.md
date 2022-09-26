@@ -4,6 +4,19 @@
 - v2
 - v3
 
+### Discussion
+
+- Have done great work
+- Made a ton of progress
+- Further along than we expected
+- A lot of work remains
+- Low on dev resources
+- Rushed hard over the last two months
+- Packages are not sound
+- Apps are untested
+- What do we need to do to release?
+- How do we maintain our code?
+
 ### [BID002 Product -- 69,269 DAI; $18,891 of HAUS #52](https://github.com/HausDAO/daohaus-rfp/issues/52)
 
 #### Key Results and Activities
@@ -11,28 +24,46 @@
 - [x] Represent DAO at MCON
 - Prepare DAO Toolbox for v1 Release (DevOps, Testing, Documentation)
 - Prepare Summon, Hub and Admin for Handoff to Project Teams (Features, Testing, Fixes)
-- Build WalletConnect Proposal
+- [x] Build WalletConnect Proposal
 - Design and Scope Transaction Builder Library and App
 - Complete Testnet Transition
 - Create Mainnet Subgraph Migration Plan
 
 #### Prepare DAO Toolbox for v1 Release (DevOps, Testing, Documentation)
 
+- Still waiting on [Create DAOhaus App Starter Templates#500](https://github.com/HausDAO/daohaus-monorepo/issues/500)
+- Then the packages need to be updated
+- Need feedback from builders
+- Jord would like to focus on this
 
 #### Prepare Summon, Hub and Admin for Handoff to Project Teams (Features, Testing, Fixes)
 
+- Continue our testing paths
+- Expose bugs
+- Grab a handful and smash
+- Need Transaction Builder and Notifications
+- Should we combine Hub and Admin? (2-3 days dedicated to improving experience)
 
 #### Build WalletConnect Proposal
 
+- Should almost be done
+- May need video
 
 #### Design and Scope Transaction Builder Library and App
 
+- Need to rage on Transaction Builder
+- Transaction Builder designs are ready
+- Jord has a document with his notes
 
 #### Complete [testnet-transition](https://github.com/HausDAO/daohaus-app/milestone/9)
 
+- Will turn of Rinkeby this week
+- Should not update Yeeter 
 
 #### Create Mainnet Subgraph Migration Plan
 
+- Create overview document
+- Test deploying to Studio from multisig
 
 ### v2: [Robot Apartments](https://github.com/orgs/HausDAO/projects/4/views/2)
 
@@ -64,6 +95,11 @@
 ##### [thegraph-replace](https://github.com/HausDAO/daohaus-app/milestone/6)
 
 ##### [nomad](https://github.com/HausDAO/daohaus-app/milestone/8)
+
+- How it is different?
+- What do we communicate about this?
+- Can we improve the experience?
+- Let's keep it on the shelf until we decide to bring it into v3
 
 ### v3: [Spectral Nations](https://github.com/orgs/HausDAO/projects/18/views/1) v. [Invisible Suburbs](https://github.com/orgs/HausDAO/projects/3/views/3)
 
@@ -171,6 +207,13 @@ Which cards do we want to pull in this week?
 
 <img width="983" alt="docs-beta" src="https://user-images.githubusercontent.com/522182/192322047-48399156-f622-413a-a09a-a1b9d7911533.png">
 
+- [Complete Docs Punch-Out List#775](https://github.com/HausDAO/daohaus-monorepo/issues/775)
+- [Write 'Form Builder' section#473](https://github.com/HausDAO/daohaus-monorepo/issues/473)
+- [Create a Page Demonstrating How To Build a Form with Legos#694](https://github.com/HausDAO/daohaus-monorepo/issues/694)
+- [Add Contributor Guidelines to Wiki/repo#116](https://github.com/HausDAO/daohaus-monorepo/issues/116)
+- [Add README for our Kubernetes Infrastructure#198](https://github.com/HausDAO/daohaus-monorepo/issues/198)
+- [Update Getting Started Page#465](https://github.com/HausDAO/daohaus-monorepo/issues/465)
+
 ### Issues
 
 - 1 weeks left in the September bid
@@ -178,12 +221,18 @@ Which cards do we want to pull in this week?
 
 ### Opportunities
 
+- Tooling Lead to mix maintenance and DevOps. Work on building out integrations
+
 ### Thoughts
 
 - Getting starter templates working is our most important priority
+- How are we going to pay people next month?
 
 ### Notes
 
 - Rowdy OOO September 18 - 28
 
 #### ToDo
+
+- Send spreadsheet about percentages for October
+- Have a follow-up Planning meeting for October Scope
