@@ -1,5 +1,7 @@
 October/November Product Bid
 
+Let's reap the benefits of our hard work.
+
 Where do we want to get these projects to?
 
 - Existential
