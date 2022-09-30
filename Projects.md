@@ -1,3 +1,9 @@
+## Bids
+
+- October/November
+- September [BID002](https://github.com/HausDAO/daohaus-rfp/issues/52)
+- July/August [BID001](https://github.com/HausDAO/daohaus-rfp/issues/7)
+
 ## Invisible Suburbs
 
 DAOhaus v3
