@@ -1,5 +1,10 @@
 October/November Product Bid
 
+Where do we want to get these projects to?
+
+- Existential
+- Closure
+
 ## Contracts
 
 - Deploy audit updates to supported networks
