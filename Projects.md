@@ -1,3 +1,5 @@
+[The v3 Harvest](https://github.com/HausDAO/daohaus-monorepo/wiki/The-v3-Harvest)
+
 ## Bids
 
 - October/November
