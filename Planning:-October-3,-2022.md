@@ -21,6 +21,12 @@
 - A little more sanity (more focus, sustainable pace)
 - Release these damn things (v1 Tools, v3 Apps)
 
+#### Priorities
+
+- More testing
+- Less backlog
+- Focus on fixing not adding
+
 ### [BID002 Product -- 69,269 DAI; $18,891 of HAUS #52](https://github.com/HausDAO/daohaus-rfp/issues/52)
 
 #### Key Results and Activities
@@ -28,10 +34,10 @@
 - [x] Represent DAO at MCON
 - Prepare DAO Toolbox for v1 Release (DevOps, Testing, Documentation)
 - Prepare Summon, Hub and Admin for Handoff to Project Teams (Features, Testing, Fixes)
-- [x] Build WalletConnect Proposal
-- Design and Scope Transaction Builder Library and App
-- Complete Testnet Transition
-- Create Mainnet Subgraph Migration Plan
+- [x] Build [WalletConnect Proposal](https://www.youtube.com/watch?v=80qHNRWG8VQ&feature=youtu.be)
+- [x] Design and Scope Transaction Builder Library and App: [Create Transaction Builder Form#861](https://github.com/HausDAO/daohaus-monorepo/issues/861)
+- [x] Complete Testnet Transition
+- [x] Create Mainnet Subgraph Migration Plan to [Transition plan off the graph hosted service](https://github.com/HausDAO/daohaus-app/wiki/Transition-plan-off-the-graph-hosted-service)
 
 #### Prepare DAO Toolbox for v1 Release (DevOps, Testing, Documentation)
 
@@ -78,10 +84,14 @@
 
 #### Create Mainnet Subgraph Migration Plan
 
-- Create overview document
+- [Transition plan off the graph hosted service](https://github.com/HausDAO/daohaus-app/wiki/Transition-plan-off-the-graph-hosted-service)
 - Test deploying to Studio from multisig
+- Provide some coverage while Sam moves
+- Start implementing plan in a few weeks
 
 ### v2: [Robot Apartments](https://github.com/orgs/HausDAO/projects/4/views/2)
+
+No more "v2 guy"
 
 #### [daohaus-app](https://github.com/HausDAO/daohaus-app/)
 
@@ -108,7 +118,11 @@
 
 ##### [testnet-transition](https://github.com/HausDAO/daohaus-app/milestone/9)
 
+- Will merge PRs today
+
 ##### [thegraph-replace](https://github.com/HausDAO/daohaus-app/milestone/6)
+
+- [Transition plan off the graph hosted service](https://github.com/HausDAO/daohaus-app/wiki/Transition-plan-off-the-graph-hosted-service)
 
 ##### [nomad](https://github.com/HausDAO/daohaus-app/milestone/8)
 
@@ -139,27 +153,29 @@ Inception and Implementation
 
 - [Pulse](https://github.com/HausDAO/daohaus-monorepo/pulse)
 
-<img width="933" alt="daohaus-monorepo-insights" src="https://user-images.githubusercontent.com/522182/193613357-f24b5c02-a5a0-44a3-9a6e-198d31b9ed5e.png">
+<img width="977" alt="daohaus-monorepo-insights" src="https://user-images.githubusercontent.com/522182/193639255-fea8078e-f7ba-48e9-a590-61f727dcd2a4.png">
 
 ##### Last Week
 
 - 14 New Issues
-- 17 Issues Closed
+- 18 Issues Closed
 - 9 Authors
-- 8 Commits to Develop
+- 10 Commits to Develop
 - 38 Commits to All Branches
 
 ##### Total
 
-- 122 Open Issues
+- 114 Open Issues
 
 #### [v3 Milestones](https://github.com/HausDAO/daohaus-monorepo/milestones)
 
-<img width="1235" alt="v3-milestones" src="https://user-images.githubusercontent.com/522182/193614092-d3458fe4-3409-46d7-94ed-f5baad135c5f.png">
+<img width="1239" alt="v3-milestones" src="https://user-images.githubusercontent.com/522182/193639503-3f129c93-2bc7-4c4d-8793-be26e93a7f1a.png">
 
 #### [Review](https://github.com/orgs/HausDAO/projects/3/views/3)
 
 - A metric shit ton
+- A lot has already been reviewed and needs to get moved to Done
+- There is one big PR that should close many of these issues
 
 #### Development
 
@@ -190,21 +206,24 @@ Which cards do we want to pull in this week?
 
 **[v3](https://github.com/orgs/HausDAO/projects/3/views/3?filterQuery=label%3A%22blocked%22)**
 
-- [Hub App Dao Card Button#844](https://github.com/HausDAO/daohaus-monorepo/issues/844)
-- [Hub: DAO Card Mobile View Improvements#661](https://github.com/HausDAO/daohaus-monorepo/issues/661)
-- [Make Minor Tweaks to Hub UI#539](https://github.com/HausDAO/daohaus-monorepo/issues/539)
+- 
 
 #### Ready
 
-- 
+- Wait on Proposal enhancements
 
 #### Specification
 
-- 
+- [pattern for code splitting routes#879](https://github.com/HausDAO/daohaus-monorepo/issues/879)
+- [Update Initialize tx on Summon#880](https://github.com/HausDAO/daohaus-monorepo/issues/880)
+- [Implement Member Cards across Core UI#725](https://github.com/HausDAO/daohaus-monorepo/issues/725)
 
 #### Design
 
-- 
+- [Show Offering on Proposal Cards and Details View#916](https://github.com/HausDAO/daohaus-monorepo/issues/916)
+- [Create Transaction Builder Form#861](https://github.com/HausDAO/daohaus-monorepo/issues/861)
+- [Admin is missing from App Switcher in other apps#863](https://github.com/HausDAO/daohaus-monorepo/issues/863)
+- [Add Transaction Overview to Proposal Cards and Details Views#930](https://github.com/HausDAO/daohaus-monorepo/issues/930)
 
 #### Discovery
 
@@ -216,6 +235,11 @@ Which cards do we want to pull in this week?
 ##### [testing-alpha](https://github.com/HausDAO/daohaus-monorepo/milestone/13)
 
 <img width="1235" alt="testing-alph" src="https://user-images.githubusercontent.com/522182/193616329-8a952292-0266-4d37-96b0-8605d069a1ac.png">
+
+Need testing on:
+
+- Expiration date
+- Mint new shares
 
 ##### [docs-beta](https://github.com/HausDAO/daohaus-monorepo/milestone/14)
 
@@ -230,6 +254,7 @@ Which cards do we want to pull in this week?
 
 ### Issues
 
+- No more v2 guy
 - New bid who dis?
 - All Hands on Deck
 
@@ -248,6 +273,6 @@ Which cards do we want to pull in this week?
 
 #### ToDo
 
-- [ ] Schedule testing session
+- [x] Schedule testing sessions
 - [ ] Figure out cadence
 - [ ] Create new projects
