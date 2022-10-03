@@ -17,8 +17,9 @@
         - Group grooming?
         - Separate planning?
         - Restore retros?
-- Release these damn things (v1 Tools, v3 Apps)
+- Divide and conquer
 - A little more sanity (more focus, sustainable pace)
+- Release these damn things (v1 Tools, v3 Apps)
 
 ### [BID002 Product -- 69,269 DAI; $18,891 of HAUS #52](https://github.com/HausDAO/daohaus-rfp/issues/52)
 
