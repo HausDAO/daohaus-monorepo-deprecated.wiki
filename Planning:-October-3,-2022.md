@@ -243,6 +243,8 @@ Which cards do we want to pull in this week?
 
 ### Notes
 
+- Sam is moving this week
+
 #### ToDo
 
 - [ ] Schedule testing session
