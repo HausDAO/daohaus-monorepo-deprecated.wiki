@@ -7,25 +7,18 @@
 
 ### Discussion
 
-- [The v3 Harvest](https://github.com/HausDAO/daohaus-monorepo/wiki/The-v3-Harvest) October
-- First Two Weeks
-    - Go hard
-    - Clear the boards (hard to change machine while it is running)
-    - Fixing on the Fly: Cross-functional testing jam session 
-    - Establish cadence for moving forward
-        - Daily standup?
-        - Group grooming?
-        - Separate planning?
-        - Restore retros?
-- Divide and conquer
-- A little more sanity (more focus, sustainable pace)
-- Release these damn things (v1 Tools, v3 Apps)
+- Jord squashed a ton of bugs last week
+- Travis did a lot of testing
+- Need to get some of the issues resolved before we do much more testing
+- A lot of contributors are MIA
+- Not committed to the plan of going hard for the first two weeks of this big
+- How do we want to handle falling short of commitments?
 
 #### Priorities
 
+- Continued focus on fixing what already exists not adding more
 - More testing
 - Less backlog
-- Focus on fixing not adding
 
 <!-- 
 
@@ -227,11 +220,20 @@ Which cards do we want to pull in this week?
 
 ### Issues
 
+- A lot of contributors are MIA
+- Not committed to the plan of going hard for the first two weeks of this big
+- Still having issues with accurately estimating gas on proposals
+
 ### Opportunities
 
 ### Thoughts
 
+- Continue powering through issues
+- Focus on splitting projects and backlog grooming in Dragons this week
+
 ### Notes
+
+- Dekan out on Thursday and Friday
 
 #### ToDo
 
