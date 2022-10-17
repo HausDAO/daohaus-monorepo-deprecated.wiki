@@ -6,13 +6,52 @@
 
 ### Discussion
 
-- 
+- Deprecated Invisible Suburbs board
+- All work is now on Spectral Nations
+
+#### [Tools](https://github.com/orgs/HausDAO/projects/18/views/9)
+
+- Schedule meeting to group and prioritize tomorrow at 10 CDT
+    - Exoskeleton
+    - Modularity
+
+#### [Apps](https://github.com/orgs/HausDAO/projects/18/views/7)
+
+#### This Week's Focus
+
+- Jord on [DAOhaus App Starter](https://github.com/HausDAO/daohaus-monorepo/issues/500)
+    - Good to have some fresh eyes on this
+    - Testing updated packages
+    - Stuck on excluding dependencies
+- Santiago on proposals
+- Rowdy on components
+- Sam is helping out with proposals, working on The Graph migration and updates after contract audit is complete
+
+#### Ops
+
+- Skynet is going away
+- May consider setting up a board for Ops related issues
+
+#### 💣 & 🌈
+
+- Testing is going well
+- Happy with the process
+- Starting to feel like a real app
+
+#### Sharing is Caring
+
+- Should start scheduling Campfire Demos when we reach milestones
+- Can start doing proposal walk-throughs soon
+- Walk-throughs can feed into user facing tutorials and docs
+- Might want to bring in Boilerrat to help with testing and demos
+- Will start doing Front End Masters style live workshops and editing them into videos
 
 #### Priorities
 
 - Organize tools workstream
 - Contract updates
 - Proposals
+- Components
 
 ### v2: [Robot Apartments](https://github.com/orgs/HausDAO/projects/4/views/2)
 
