@@ -11,6 +11,7 @@
 - Jord exploring monorepo redo
 - Helle designing multicall proposal builder
 - Got both [Tools](https://github.com/orgs/HausDAO/projects/18/views/6) and [Apps](https://github.com/orgs/HausDAO/projects/18/views/5) grouped and prioritized
+- Monorepo has been our biggest issue, will be good to get that weight off our shoulders
 
 #### Priorities
 
@@ -21,19 +22,26 @@
 
 #### [Tools](https://github.com/orgs/HausDAO/projects/18/views/9)
 
-- 
+- Jord cracked a nut
+- Monorepo rebuild is bundling properly
+- The local commands and peer dependencies were jacked up
 
 #### [Apps](https://github.com/orgs/HausDAO/projects/18/views/7)
 
-- 
+- Some issues blocked by contract updates
+- Some of the proposal enhancements are ready
 
 #### This Week's Focus
 
-- 
+- Contract updates
+- Monorepo updates
+- Proposals
+- Components
 
 #### Ops
 
-- 
+- Contract updates taking longer than expected
+- Waiting on Baal package
 
 ### v2: [Robot Apartments](https://github.com/orgs/HausDAO/projects/4/views/2)
 
@@ -180,7 +188,7 @@ Which cards do we want to pull in this week?
 
 ### Thoughts
 
-- 
+- Getting the contract updates deployed and the issues with this monorepo resolved should open the floodgates
 
 ### Notes
 
@@ -188,4 +196,4 @@ Which cards do we want to pull in this week?
 
 #### ToDo
 
-- 
+- [ ] Create Milestones for Apps and Tools
