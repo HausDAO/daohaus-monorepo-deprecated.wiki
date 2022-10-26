@@ -1,21 +1,71 @@
+## Ethereum Mainnet
+
+✅ Contract Source Code Verified on [Etherscan](https://etherscan.io/address/0xf020a55794DB5e065692F86a0Eb82197850a09b9)
+
+- Transaction Hash: `0xe086ee0b3a044cc54648dfd12c260679f6c8533a7509c627c9a282a6d9bd6969`
+- Block Number: 15796497
+
+### Factory
+
+- `BaalSummoner`: `0xf020a55794DB5e065692F86a0Eb82197850a09b9`
+
+### Singleton
+
+- `Baal`: `0xAce0A31d08671CE10a7c8232B14Dc5Ef6CD63534`
+- `Shares`: `0xADC05EFd6fC78028901deF7C2AC6f61AF0E4C8fb`
+- `Loot`: `0xacD725Cf8906dAD85Fda40a0D621DCE2C1F99563`
+
+### Minion
+
+- `TributeMinion`: `0x5c17BFBaB751C5ddF1Ff267acF8fF919537F39Cf`
+
+## Goerli Testnet
+
+✅ Contract Source Code Verified on [Etherscan](https://goerli.etherscan.io/address/0xf020a55794DB5e065692F86a0Eb82197850a09b9#code)
+
+- Transaction Hash: `0x630948c0917e75c703c835080623da2050ad29c94bb729c22e17bd8baeb5ab55`
+- Block Number: 7798376
+
+### Factory
+
+- `BaalSummoner`: `0xf020a55794DB5e065692F86a0Eb82197850a09b9`
+
+### Singleton
+
+- `Baal`: `0xAce0A31d08671CE10a7c8232B14Dc5Ef6CD63534`
+- `Shares`: `0xADC05EFd6fC78028901deF7C2AC6f61AF0E4C8fb`
+- `Loot`: `0xacD725Cf8906dAD85Fda40a0D621DCE2C1F99563`
+
+### Minion
+
+- `TributeMinion`: `0x5c17BFBaB751C5ddF1Ff267acF8fF919537F39Cf`
+
+## Gnosis Chain
+
+✅ Contract Source Code Verified on [GnosisScan](https://gnosisscan.io/address/0xf020a55794DB5e065692F86a0Eb82197850a09b9#code) and [Blockscout](https://blockscout.com/xdai/mainnet/address/0xf020a55794DB5e065692F86a0Eb82197850a09b9#code)
+
+- Transaction Hash: `0xa478593061f3607e2223af85ef5c68a162c6c35477817603addd3f982d0c7df6`
+- Block Number: 24659970
+
+### Factory
+
+- `BaalSummoner`: `0xf020a55794DB5e065692F86a0Eb82197850a09b9`
+
+### Singleton
+
+- `Baal`: `0xAce0A31d08671CE10a7c8232B14Dc5Ef6CD63534`
+- `Shares`: `0xADC05EFd6fC78028901deF7C2AC6f61AF0E4C8fb`
+- `Loot`: `0xacD725Cf8906dAD85Fda40a0D621DCE2C1F99563`
+
+### Minion
+
+- `TributeMinion`: `0x5c17BFBaB751C5ddF1Ff267acF8fF919537F39Cf`
+
 ## Repo
 
 - [baalZodiac](https://github.com/HausDAO/Baal/tree/feat/baalZodiac)
 
-## Docs
-
-- [TributeEscrow](https://github.com/HausDAO/daohaus-monorepo/wiki/TributeEscrow)
-
-## Goerli
-
-- **lootSingleton (template)**: 0x9391b6A7c55832a6802484dE054d81496D56545A
-- **sharesSingleton (template)**:  0xF69CF34FcB54f71fBD4fd83664F7Db6d4926dD34
-- **baalSingleton (template)**:  0x98B550caBec2602eE2c2259179d1A935777Ff257
-- **Baal Factory**: 0x93ac67998B80692366c537D3537ea6640fc65c97
-- **MultiSend**: 0xA238CBeb142c10Ef7Ad8442C6D1f9E89e07e7761
-- **Poster**: 0x000000000000cd17345801aa8147b8d3950260ff
-- **gnosisFallbackLibrary**: 0xf48f2b2d2a534e402487b3ee7c18c33aec0fe5e4
-- **tributeEscrow**: 0x328F80e44592E017B1745B0B574dBaB0c8DFc5f0
+## [Docs]((https://moloch.daohaus.fun/#networks))
 
 ## [Fuzzing](https://github.com/HausDAO/daohaus-monorepo/wiki/Fuzzing)
 
