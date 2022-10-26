@@ -4,7 +4,7 @@
 
 - [baalZodiac](https://github.com/HausDAO/Baal/tree/feat/baalZodiac)
 
-## [Docs]((https://moloch.daohaus.fun/#networks))
+## [Docs](https://moloch.daohaus.fun/#networks)
 
 ## [Fuzzing](https://github.com/HausDAO/daohaus-monorepo/wiki/Fuzzing)
 
