@@ -11,7 +11,7 @@
 - Need to add Apps and Tools milestones
 - Still need additional testing
 - Reviewed issues in Specification
-- Deprioritized Workbench for not
+- Deprioritized Workbench for now
 - Hopefully we can get the Multicall proposal in next week
 - Would be nice to start doing some workshops, how-to videos and Camp Fires
 - Schedule Multisig on Monday
