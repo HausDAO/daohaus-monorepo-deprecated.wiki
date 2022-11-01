@@ -12,6 +12,62 @@
 - Making progress on monorepo
 - Added Apps and Tools milestones
 
+#### Monorepo 
+
+##### Status
+
+- Libraries are publishable
+- Package sizes are much smaller
+- Fine tuning peer dependencies
+
+##### Benefits
+
+- More freedom, less bloat
+- Given us a way better understanding of how the monorepo works
+- We have been able to make it much simpler
+- Has decentralized our knowledge so it's not just one person holding the key
+- Has allowed us to lean into the basic Nx stuff without complicating it unnecessarily
+
+##### Issues
+
+- Code duplication
+- Loss of Git history
+- Archiving old infra
+- Storybook
+- Need to come to a decision on Old v. New
+- Stop app and tool work until we make our decision
+
+#### Hosting
+
+- Need to update the CI for Cloudflare
+- Would like to find a decentralized alternative
+    - [Armada](https://armadanetwork.com/)
+    - [ETH.LIMO](https://eth.limo/)
+    - [Dappnet ](https://dappnet.energy/) (local versions of apps)
+
+#### Contracts
+
+- Have some more summoner factory updates in progress
+- Somehow missed the forwarder address code
+- Protocol guild wants non-ragequitable vaults
+- Ameen not stoked on only using Gnosis Safe API
+- Going to make the contract upgradeable
+
+#### PRs
+
+- 1 Rowdy
+- 4 Santiago
+- Rowdy has a fast follow PR that touches 60 files
+- Sam merged 3 from Santiago and will review Member Cards
+
+#### Other
+
+- Should consider adding feature to import identity solutions like Karma
+- Capture their needs
+- Write an RFP
+
+---
+
 #### Priorities
 
 - Monorepo
