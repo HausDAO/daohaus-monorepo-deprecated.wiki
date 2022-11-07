@@ -5,9 +5,52 @@
 
 ### [Monorepo](https://github.com/HausDAO/monorepo/)
 
+- [`monorepo`](https://github.com/HausDAO/monorepo/) is in full effect
+- Have resolved the recurring issues that have been haunting us since July
+- Feeling way better
+- We all know Nx now
+- Much easier to build in the new repo
+- Publishing to NPM
+- Not auto-versioning
+- [`daohaus-monorepo-deprecated`](https://github.com/HausDAO/daohaus-monorepo-deprecated/) 🪦
+- Still have issues and wiki in the old repo
+
 ### Tools
 
+- Will be a 0 dot release not v1
+- Can start shilling at the end of month
+- Need feedback from external sources
+- Jord working on roadmap for Connect Rebuild and MolochPack
+- READMEs will inform DAO Toolbox doc updates
+- Having some issues with Create React App
+
 ### Apps
+
+- 4 issues in Proposals
+- Santiago can get started on Mulitcall Proposal Form
+- Can revisit workbench app in the future
+- 3 issues in Settings
+- 3 issues in Members
+- Sam and Travis will jam to discuss scoping non-ragequitable safes
+
+### Contracts
+
+- Dekan ready to deploy new factories
+- Do Goerli first and wait on Mainnet
+- Will need to update subgraphs again
+
+## Thoughts
+
+- Could have an estimation workshop to fill out older issues that do not get completed this month to open them up to the community
+- Be fun to start talking about future bids next week
+- Now we all become entrepreneurs
+- Jord is switching into DevRel and grant seeking mode
+- We gotta teach people how to use the tools
+- Spread the gospel
+
+## Questions
+
+- Do we want to do anything for the ETH Denver Hackathon?
 
 ---
 
@@ -23,23 +66,18 @@
 
 <img width="1233" alt="mono-mayhem" src="https://user-images.githubusercontent.com/522182/200353811-c6e2d739-d105-4c7a-86cb-9596c4824021.png">
 
-- 
-
 ### [Tools](https://github.com/orgs/HausDAO/projects/18/views/9)
 
 <img width="1233" alt="tools" src="https://user-images.githubusercontent.com/522182/200354727-a4a368b8-ee08-403f-a698-aa6315d385a4.png">
-
-- 
 
 ### [Apps](https://github.com/orgs/HausDAO/projects/18/views/7)
 
 <img width="1233" alt="apps" src="https://user-images.githubusercontent.com/522182/200354902-a3a5b959-2942-4440-9836-c53f705e8acf.png">
 
-- 
-
 ## This Week's Focus
 
-- 
+- OPs related issues
+- Multicall Transaction Form
 
 ## v2: [Robot Apartments](https://github.com/orgs/HausDAO/projects/4/views/2)
 
@@ -103,7 +141,6 @@
 - [Pulse](https://github.com/HausDAO/daohaus-monorepo-deprecated/pulse)
 
 <img width="927" alt="daohaus-monorepo-deprecated-insights" src="https://user-images.githubusercontent.com/522182/200359569-a1824e5a-05d1-4c52-bc94-164073adb51d.png">
-
 
 #### [v3 Milestones](https://github.com/HausDAO/daohaus-monorepo/milestones)
 
