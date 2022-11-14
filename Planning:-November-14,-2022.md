@@ -3,6 +3,16 @@
 
 ## Discussion
 
+### Contracts
+
+- Sam is getting closer on the factory updates
+- Vault stuff will cascade through everything
+- Most of the contract changes are in
+  - Biggest change is max total shares snapshot of total supply related to ragequit
+- Brian working on some signature related stuff
+- Will have Gnosis review the updates
+- Need to migrate WGMI again
+
 ### [Mono Mayhem](https://github.com/HausDAO/monorepo/milestone/1) (OPs)
 
 <img width="1258" alt="mono-mayhem" src="https://user-images.githubusercontent.com/522182/201715273-62023f07-4779-4a33-b35f-827d0dae6af4.png">
@@ -13,13 +23,22 @@
 
 ### [Tools](https://github.com/HausDAO/daohaus-monorepo-deprecated/milestone/19)
 
+- Connect rebuild is a doozy
+- Want to be able to use connect without the UI and narrow down the utilities
+  - Should consider Rainbow Kit
+- Will need to do some live testing
+- There are also some UI quirks that need to be worked out
+- Rowdy is updating drop-downs
+
 <img width="1258" alt="tools" src="https://user-images.githubusercontent.com/522182/201716128-50643bbe-452f-48f9-9a6c-66b1212bb963.png">
 
 ### [Apps](https://github.com/HausDAO/daohaus-monorepo-deprecated/milestone/18)
 
-<img width="1258" alt="apps" src="https://user-images.githubusercontent.com/522182/201716386-0f684252-5489-404d-9cf0-fd4645245702.png">
+- Santiago checking different scenarios for multicall proposal
+- Figuring out delete and reorder
+- Do not have design for difference in a contract address or EOA recipient
 
-## Contracts
+<img width="1258" alt="apps" src="https://user-images.githubusercontent.com/522182/201716386-0f684252-5489-404d-9cf0-fd4645245702.png">
 
 ## This Week's Focus
 
