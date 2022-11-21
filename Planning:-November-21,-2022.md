@@ -3,21 +3,43 @@
 
 ## Discussion
 
+- Got Rowdy and Jord's PRs merged
+- Santiago's is ready
+- Sam needs to wait on contract updates
+
+### Opportunities
+
+- PublicHaus would be a good way to test building a custom DAO interface
+- Need a good snapshot of the treasury
+- Keep December minimal with focus on go-to-market activities
+    - Website
+    - Documentation
+    - Articles
+    - Tutorials
+    - Workshops
+- Maybe do a hackathon in January
+
 ### Contracts
 
-- 
+- Made some good changes
+- Happy with where they are at
+- Waiting on final report
+- Need to freeze code
 
 ### [Mono Mayhem](https://github.com/HausDAO/monorepo/milestone/1) (OPs)
 
 <img width="1247" alt="mono-mayhem" src="https://user-images.githubusercontent.com/522182/203107084-28cfc6ce-e071-4006-8313-60c93050e4c5.png">
 
-- [Versioning roadmap#27](https://github.com/HausDAO/monorepo/issues/27)
+- [Versioning roadmap#27](https://github.com/HausDAO/monorepo/issues/27) Do we want automatic versioning with pre-commit hooks or should we figure out what needs to be done by doing it manually?
 - [Get React Icons Working with CRA and Next.js#12](https://github.com/HausDAO/monorepo/issues/12)
 - [6 `maybe`](https://github.com/HausDAO/monorepo/issues?q=is%3Aissue+is%3Aopen+label%3Amaybe)
 
 ### [Tools](https://github.com/HausDAO/daohaus-monorepo-deprecated/milestone/19)
 
-- 
+- Repurposed [Refactor moloch-v3-data#389](https://github.com/HausDAO/daohaus-monorepo-deprecated/issues/389)
+- Connect rebuild is done
+- Need to split some packages and make some form builder updates
+- Brian can help out making the libraries more generic and updating the starter templates
 
 <img width="1242" alt="tools" src="https://user-images.githubusercontent.com/522182/203109357-396aea64-603c-4a6b-a086-6e843c036c6a.png">
 
@@ -116,11 +138,3 @@ Which cards do we want to pull in this week?
 ## [Dragon Power](https://miro.com/app/board/uXjVOsEycwA=/?share_link_id=167039766382)
 
 - [BID007 Product -- 121,950 DAI; $29,850 of HAUS #58](https://github.com/HausDAO/daohaus-rfp/issues/58)
-
-## Issues
-
-## Opportunities
-
-## Thoughts
-
-## ToDo
