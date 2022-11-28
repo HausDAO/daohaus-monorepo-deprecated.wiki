@@ -1,3 +1,5 @@
+<img width="1524" alt="the-last-supper" src="https://user-images.githubusercontent.com/522182/204337944-5ae4643c-b5b3-4986-8223-0fe7783e89c9.png">
+
 - [BID007](https://github.com/HausDAO/daohaus-rfp/issues/58)
 - No Pre Planning last week
 
