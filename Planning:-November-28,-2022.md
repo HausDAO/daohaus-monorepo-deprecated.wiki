@@ -9,6 +9,10 @@
 
 ### Contracts
 
+- Have not heard anything else from Gnosis
+- Need to focus on grants before deploying to Celo, Optimism, Arbitrum and Polygon
+- 2 DAOs on old factories with funds in safes
+
 ### [Mono Mayhem](https://github.com/HausDAO/monorepo/milestone/1) (OPs)
 
 <img width="1254" alt="mono-mayhem" src="https://user-images.githubusercontent.com/522182/204323849-0f3299ed-3683-41a7-a356-e6432318c4e2.png">
@@ -21,22 +25,31 @@
 
 ### [Tools](https://github.com/HausDAO/daohaus-monorepo-deprecated/milestone/19)
 
--
+- Sam working on [Refactor moloch-v3-context#827](https://github.com/HausDAO/daohaus-monorepo-deprecated/issues/827)
+- Jord working on [Refactor Transaction Builder#1052](https://github.com/HausDAO/daohaus-monorepo-deprecated/issues/1052)
+- Rowdy working on [Get React Icons Working with CRA and Next.js#12](https://github.com/HausDAO/monorepo/issues/12)
+- [remove react-router from @daohaus/ui#971](https://github.com/HausDAO/daohaus-monorepo-deprecated/issues/971) requires re-writing the navigation. Icons are a higher priority.
+- [Enhance Dropdown#1032](https://github.com/HausDAO/daohaus-monorepo-deprecated/issues/1032) has been built but not propagated through the apps. Likely to cause some regressions.
 
-<img width="1232" alt="tools" src="https://user-images.githubusercontent.com/522182/204326080-bf60b09f-ebc7-4570-af7a-55f0d3abf8e9.png">
+<img width="1235" alt="tools" src="https://user-images.githubusercontent.com/522182/204348120-7e12b347-d989-4b99-a435-83499815fec5.png">
 
 ### [Apps](https://github.com/HausDAO/daohaus-monorepo-deprecated/milestone/18)
 
-- 
+- Santiago working on [Create Multicall Transaction Proposal Form#161](https://github.com/HausDAO/daohaus-monorepo-deprecated/issues/161)
+- Swarm on testing Multicall Transaction Proposal
+- Apps could use some polish
 
-<img width="1232" alt="apps" src="https://user-images.githubusercontent.com/522182/204326279-8126ae32-c3fd-4ee8-a7af-1827f662d3be.png">
+<img width="1235" alt="apps" src="https://user-images.githubusercontent.com/522182/204347451-5c694f82-55ac-40b8-a2d4-60fa17f028b6.png">
 
 ## This Week's Focus
 
-- Multicall Proposal
-- 9 Apps issues
-- 6 Tools issues
-- 4 Monorepo Mayhem issues
+- Head's down on Monday and Tuesday
+    - Multicall Proposal
+    - 8 Apps issues
+    - 7 Tools issues
+    - 4 Monorepo Mayhem issues
+- Test and Polish on Wednesday
+- Deploy on Thursday and Friday
 
 ## v2: [Robot Apartments](https://github.com/orgs/HausDAO/projects/4/views/2)
 
@@ -121,3 +134,9 @@ Which cards do we want to pull in this week?
 ## [Dragon Power](https://miro.com/app/board/uXjVOsEycwA=/?share_link_id=167039766382)
 
 - [BID007 Product -- 121,950 DAI; $29,850 of HAUS #58](https://github.com/HausDAO/daohaus-rfp/issues/58)
+
+## ToDo
+
+- [x] Create issue to [Refactor Transaction Builder#1052](https://github.com/HausDAO/daohaus-monorepo-deprecated/issues/1052)
+- [x] Schedule meeting for November payments
+- [x] Schedule testing and polish on Wednesday
