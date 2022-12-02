@@ -1,4 +1,4 @@
-October/November Product Bid
+October/November Product [BID007](https://github.com/HausDAO/daohaus-rfp/issues/58)
 
 Let's reap the benefits of our hard work.
 
@@ -6,6 +6,18 @@ Where do we want to get these projects to?
 
 - Existential
 - Closure
+
+## Milestones
+
+### Still In Progress
+
+- [Apps](https://github.com/HausDAO/daohaus-monorepo-deprecated/milestone/18)
+- [Tools](https://github.com/HausDAO/daohaus-monorepo-deprecated/milestone/19)
+- [Mono Mayhem](https://github.com/HausDAO/monorepo/milestone/1)
+
+### Done
+
+- [Harvest](https://github.com/HausDAO/daohaus-monorepo-deprecated/milestone/17)
 
 ## Contracts
 
