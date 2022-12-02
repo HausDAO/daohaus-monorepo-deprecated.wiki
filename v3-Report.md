@@ -1,3 +1,11 @@
+## [ETHDenver](https://www.ethdenver.com/ethdenver-2022) in February of 2022
+
+<img width="500" alt="gwei" src="https://user-images.githubusercontent.com/522182/205365823-518e59d5-00ab-4c64-bd3b-133fb1869d6e.png">
+
+## Contracts
+
+### Audits
+
 ## Issues
 
 ### [`daohaus-monorepo-deprecated`](https://github.com/HausDAO/daohaus-monorepo-deprecated/issues)
@@ -10,6 +18,44 @@
 - [Closed](https://github.com/HausDAO/daohaus-monorepo-deprecated/issues?q=is%3Aissue+is%3Aclosed): 525
 
 ## Contributors
+
+### [Moloch Mystics](https://github.com/Moloch-Mystics/Baal/graphs/contributors)
+
+- Ameen
+- Ross
+- Isaac
+- Dekan
+- Brian
+
+### DAOhaus
+
+#### Design
+
+- Avi
+- Adrienne
+- Ven
+
+#### [`monorepo`](https://github.com/HausDAO/monorepo/graphs/contributors)
+
+- Sam
+- Rowdy
+- Jord
+- Santiago
+- Brian
+
+#### [`daohaus-monorepo-deprecated`](https://github.com/HausDAO/daohaus-monorepo-deprecated/graphs/contributors)
+
+- Sam
+- Jord
+- Rowdy
+- Brian
+- Keating
+- JP
+- Spencer
+- Santiago
+- Ξ2T
+- Plor
+- Agnes
 
 ## Milestones
 
