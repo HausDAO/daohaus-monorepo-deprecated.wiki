@@ -2,7 +2,7 @@
 
 ## Bids
 
-- October/November
+- October/November [BID007](https://github.com/HausDAO/daohaus-rfp/issues/58)
 - September [BID002](https://github.com/HausDAO/daohaus-rfp/issues/52)
 - July/August [BID001](https://github.com/HausDAO/daohaus-rfp/issues/7)
 
