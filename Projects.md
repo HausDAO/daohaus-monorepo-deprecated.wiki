@@ -6,6 +6,11 @@
 - September [BID002](https://github.com/HausDAO/daohaus-rfp/issues/52)
 - July/August [BID001](https://github.com/HausDAO/daohaus-rfp/issues/7)
 
+## Milestones
+
+- [monorepo](https://github.com/HausDAO/monorepo/milestones)
+- [daohaus-monorepo-deprecated](https://github.com/HausDAO/daohaus-monorepo-deprecated/milestones)
+
 ## Boards
 
 - [Spectral Nations](https://github.com/orgs/HausDAO/projects/18/views/1) DAOhaus v3 Kanban Board
