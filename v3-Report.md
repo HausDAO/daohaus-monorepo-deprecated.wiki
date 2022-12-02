@@ -33,6 +33,11 @@ The Moloch you ♥️ +:
 - [Open](https://github.com/HausDAO/daohaus-monorepo-deprecated/issues): 80
 - [Closed](https://github.com/HausDAO/daohaus-monorepo-deprecated/issues?q=is%3Aissue+is%3Aclosed): 525
 
+### [`monorepo`](https://github.com/HausDAO/monorepo/issues)
+
+- [Open](https://github.com/HausDAO/monorepo/issues): 12
+- [Closed](https://github.com/HausDAO/monorepo/issues?q=is%3Aissue+is%3Aclosed): 10
+
 ## Contributors
 
 ### [Moloch Mystics](https://github.com/Moloch-Mystics/Baal/graphs/contributors)
