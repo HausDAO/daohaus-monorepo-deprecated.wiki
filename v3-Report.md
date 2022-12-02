@@ -86,9 +86,25 @@ The Moloch you ♥️ +:
 - [Tools](https://github.com/HausDAO/daohaus-monorepo-deprecated/milestone/19)
 - [Mono Mayhem](https://github.com/HausDAO/monorepo/milestone/1)
 
-### Done
+### Done (15)
 
-- [Harvest](https://github.com/HausDAO/daohaus-monorepo-deprecated/milestone/17)
+| Milestone | Issues Closed |
+| --------- | ------------- |
+| [harvest](https://github.com/HausDAO/daohaus-monorepo-deprecated/milestone/17)      | [22](https://github.com/HausDAO/daohaus-monorepo-deprecated/issues?q=is%3Aclosed+milestone%3Aharvest)          |
+| [docs-beta](https://github.com/HausDAO/daohaus-monorepo-deprecated/milestone/14)      | [25](https://github.com/HausDAO/daohaus-monorepo-deprecated/issues?q=is%3Aclosed+milestone%3Adocs-beta)          |
+| [boring](https://github.com/HausDAO/daohaus-monorepo-deprecated/milestone/16)      | [45](https://github.com/HausDAO/daohaus-monorepo-deprecated/issues?q=is%3Aclosed+milestone%3Aboring)          |
+| [sdk-beta](https://github.com/HausDAO/daohaus-monorepo-deprecated/milestone/10)      | [16](https://github.com/HausDAO/daohaus-monorepo-deprecated/issues?q=is%3Aclosed+milestone%3Asdk-beta)          |
+| [infra-beta](https://github.com/HausDAO/daohaus-monorepo-deprecated/milestone/12)      | [11](https://github.com/HausDAO/daohaus-monorepo-deprecated/issues?q=is%3Aclosed+milestone%3Ainfra-beta)          |
+| [testing-alpha](https://github.com/HausDAO/daohaus-monorepo-deprecated/milestone/13)      | [44](https://github.com/HausDAO/daohaus-monorepo-deprecated/issues?q=is%3Aclosed+milestone%3Atesting-alpha)          |
+| [daohaus-connect](https://github.com/HausDAO/daohaus-monorepo-deprecated/milestone/4)      | [12](https://github.com/HausDAO/daohaus-monorepo-deprecated/issues?q=is%3Aclosed+milestone%3Adaohaus-connect)          |
+| [core-ui-beta](https://github.com/HausDAO/daohaus-monorepo-deprecated/milestone/3)      | [51](https://github.com/HausDAO/daohaus-monorepo-deprecated/issues?q=is%3Aclosed+milestone%3Acore-ui-beta)          |
+| [component-library-beta](https://github.com/HausDAO/daohaus-monorepo-deprecated/milestone/11)      | [28](https://github.com/HausDAO/daohaus-monorepo-deprecated/issues?q=is%3Aclosed+milestone%3Acomponent-library-beta)          |
+| [hub-alpha](https://github.com/HausDAO/daohaus-monorepo-deprecated/milestone/2)      | [16](https://github.com/HausDAO/daohaus-monorepo-deprecated/issues?q=is%3Aclosed+milestone%3Ahub-alpha)          |
+| [summoner-alpha](https://github.com/HausDAO/daohaus-monorepo-deprecated/milestone/1)      | [13](https://github.com/HausDAO/daohaus-monorepo-deprecated/issues?q=is%3Aclosed+milestone%3Asummoner-alpha)          |
+| [haus-components](https://github.com/HausDAO/daohaus-monorepo-deprecated/milestone/7)      | [39](https://github.com/HausDAO/daohaus-monorepo-deprecated/issues?q=is%3Aclosed+milestone%3Ahaus-components)          |
+| [process-and-documentation](https://github.com/HausDAO/daohaus-monorepo-deprecated/milestone/8)      | [9](https://github.com/HausDAO/daohaus-monorepo-deprecated/issues?q=is%3Aclosed+milestone%3Aprocess-and-documentation)          |
+| [contracts-and-subgraphs](https://github.com/HausDAO/daohaus-monorepo-deprecated/milestone/5)      | [84](https://github.com/HausDAO/daohaus-monorepo-deprecated/issues?q=is%3Aclosed+milestone%3Acontracts-and-subgraphs)          |
+| [data-and-sdk-alpha](https://github.com/HausDAO/daohaus-monorepo-deprecated/milestone/6)      | [20](https://github.com/HausDAO/daohaus-monorepo-deprecated/issues?q=is%3Aclosed+milestone%3Adata-and-sdk-alpha)          |
 
 ## Other
 
