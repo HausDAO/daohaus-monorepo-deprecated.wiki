@@ -2,9 +2,25 @@
 
 <img width="500" alt="gwei" src="https://user-images.githubusercontent.com/522182/205365823-518e59d5-00ab-4c64-bd3b-133fb1869d6e.png">
 
+## Documentation
+
+- [Moloch v3](https://moloch.daohaus.fun/)
+- [DAO Toolbox](https://toolbox.daohaus.fun/)
+
 ## Contracts
 
-### Audits
+The Moloch you ♥️ +:
+
+- Tokens and transferability
+- Shamans and extensibility
+- Enhanced Gnosis integrations
+- Compound governance support
+
+### [Audits](https://github.com/HausDAO/daohaus-monorepo-deprecated/wiki/Audits)
+
+- Feedback from Gnosis
+- Hacken on [September 1, 2022](https://github.com/HausDAO/Baal/blob/feat/baalZodiac/audits/Hacken-02082022.pdf)
+- Quantstamp on [October 18, 2022](https://github.com/HausDAO/Baal/blob/feat/baalZodiac/audits/Quantstamp-10182022.pdf)
 
 ## Issues
 
@@ -21,7 +37,7 @@
 
 ### [Moloch Mystics](https://github.com/Moloch-Mystics/Baal/graphs/contributors)
 
-- Ameen
+- Ameen, ~ "Finally what I had originally hoped Moloch would be."
 - Ross
 - Isaac
 - Dekan
