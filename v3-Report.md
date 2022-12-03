@@ -115,3 +115,5 @@ The Moloch you ♥️ +:
 - Move issues to `monorepo`
 - Organize and prioritize Backlog
 - Create Kanban board for Maintenance
+- Close down projects and boards
+- Report to Warcamp
